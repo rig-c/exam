@@ -1,0 +1,1139 @@
+rig-parts build: runs/2026-12-30-gemini-4-carbon-medium-03-correct/config.json -> runs/2026-12-30-gemini-4-carbon-medium-03-correct/out, seam rule near-white, projection rule core, page edges free, pack shape polygon
+[assemble] rig-parts assemble: 22 part(s) on a 832x1216 rig (0.5 rig px per source px), seam rule near-white, projection rule core
+[assemble]   hair_back   head:back hair   211x524   @ 304,  94 op= 48129 vis=  5515 src=  1924/  1924 unproj= 3591 drift=    0 (0.0% of core) merged=18186 seam=42
+[assemble]   hairpin     full:headwear    77x65     @ 360, 270 op=  2029 vis=  1004 src=    59/   115 unproj=  945 drift=   56 (48.7% of core) merged=0 seam=117
+[assemble]   handwear_l  full:handwear-l  168x362   @ 483, 324 op= 19834 vis= 17609 src= 13411/ 13418 unproj= 4198 drift=   19 (0.1% of core) merged=0 seam=26
+[assemble]   shoes       full:footwear    136x116   @ 295,1085 op= 10944 vis= 10662 src=  7730/  7730 unproj= 2932 drift=    6 (0.1% of core) merged=0 seam=9
+[assemble]   legwear     full:legwear     238x484   @ 288, 621 op= 61562 vis= 30402 src= 25725/ 25725 unproj= 4677 drift=    0 (0.0% of core) merged=0 seam=13
+[assemble]   neck        head:neck        52x65     @ 396, 261 op=  2715 vis=  1789 src=  1233/  1235 unproj=  556 drift=   35 (2.8% of core) merged=0 seam=4
+[assemble]   bottomwear  full:bottomwear  325x326   @ 249, 486 op= 75233 vis= 66263 src= 38750/ 60740 unproj=27513 drift=21999 (36.2% of core) merged=0 seam=22338
+[assemble]   topwear     full:topwear     162x228   @ 345, 290 op= 29886 vis= 27587 src= 24331/ 24338 unproj= 3256 drift=  189 (0.8% of core) merged=0 seam=44
+[assemble]   handwear_r  full:handwear-r  143x374   @ 284, 312 op= 19543 vis= 18992 src= 14540/ 14624 unproj= 4452 drift=  148 (1.0% of core) merged=0 seam=274
+[assemble]   ear_r       head:ears-r      30x35     @ 343, 227 op=   548 vis=   146 src=     9/     9 unproj=  137 drift=    0 (0.0% of core) merged=0 seam=9
+[assemble]   ear_l       head:ears-l      23x42     @ 457, 195 op=   642 vis=   143 src=     2/    11 unproj=  141 drift=    9 (81.8% of core) merged=0 seam=40
+[assemble]   face        head:face        132x163   @ 332, 126 op= 16165 vis=  7315 src=  5384/  5391 unproj= 1931 drift=   28 (0.5% of core) merged=0 seam=83
+[assemble]   mouth       head:mouth       144x109   @ 405, 251 op=    50 vis=    50 src=     0/     0 unproj=   50 drift=    0 (no core) merged=0 seam=0
+[assemble]   eyewhite_r  head:eyewhite-r  31x27     @ 358, 218 op=   606 vis=   250 src=    44/    44 unproj=  206 drift=    0 (0.0% of core) merged=0 seam=0
+[assemble]   eyewhite_l  head:eyewhite-l  32x26     @ 423, 194 op=   618 vis=   233 src=    31/    52 unproj=  202 drift=   21 (40.4% of core) merged=0 seam=35
+[assemble]   iris_r      head:irides-r    22x22     @ 366, 219 op=   351 vis=   339 src=   130/   130 unproj=  209 drift=    2 (1.5% of core) merged=0 seam=7
+[assemble]   iris_l      head:irides-l    22x25     @ 424, 196 op=   424 vis=   386 src=   171/   173 unproj=  215 drift=    3 (1.7% of core) merged=0 seam=13
+[assemble]   lash_l      head:eyelash-l   48x27     @ 414, 188 op=   416 vis=   337 src=     0/     0 unproj=  337 drift=    0 (no core) merged=0 seam=3
+[assemble]   lash_r      head:eyelash-r   35x35     @ 355, 209 op=   365 vis=   365 src=     2/     2 unproj=  363 drift=    0 (0.0% of core) merged=0 seam=5
+[assemble]   brow_l      head:eyebrow-l   48x17     @ 405, 172 op=   435 vis=   255 src=    37/    37 unproj=  218 drift=    0 (0.0% of core) merged=0 seam=5
+[assemble]   brow_r      head:eyebrow-r   33x23     @ 347, 191 op=   347 vis=   150 src=    30/    30 unproj=  120 drift=    0 (0.0% of core) merged=0 seam=0
+[assemble]   hair_front  head:front hair  160x297   @ 315,  97 op= 19170 vis= 19170 src= 13432/ 13436 unproj= 5718 drift=    0 (0.0% of core) merged=1118 seam=67
+[assemble]   provenance: part "hair_back" (head:back hair) opaque 48129 = unchanged layer 27963 + hand 0 + automatic 20166; edits none; stages sourceProjection 1851, extend 18186, seamOverride 42, ghostCleanup 87
+[assemble]   provenance: part "hairpin" (full:headwear) opaque 2029 = unchanged layer 1724 + hand 0 + automatic 305; edits none; stages sourceProjection 65, seamOverride 117, ghostCleanup 123
+[assemble]   provenance: part "handwear_l" (full:handwear-l) opaque 19834 = unchanged layer 6088 + hand 0 + automatic 13746; edits none; stages sourceProjection 13411, seamOverride 26, ghostCleanup 309
+[assemble]   provenance: part "shoes" (full:footwear) opaque 10944 = unchanged layer 2977 + hand 0 + automatic 7967; edits none; stages sourceProjection 7726, seamOverride 9, ghostCleanup 232
+[assemble]   provenance: part "legwear" (full:legwear) opaque 61562 = unchanged layer 35320 + hand 0 + automatic 26242; edits none; stages sourceProjection 25573, seamOverride 13, ghostCleanup 656
+[assemble]   provenance: part "neck" (head:neck) opaque 2715 = unchanged layer 1454 + hand 0 + automatic 1261; edits none; stages sourceProjection 1235, seamOverride 4, ghostCleanup 22
+[assemble]   provenance: part "bottomwear" (full:bottomwear) opaque 75233 = unchanged layer 14071 + hand 0 + automatic 61162; edits none; stages sourceProjection 38570, seamOverride 22338, ghostCleanup 254
+[assemble]   provenance: part "topwear" (full:topwear) opaque 29886 = unchanged layer 5346 + hand 0 + automatic 24540; edits none; stages sourceProjection 24254, seamOverride 44, ghostCleanup 242
+[assemble]   provenance: part "handwear_r" (full:handwear-r) opaque 19543 = unchanged layer 4429 + hand 0 + automatic 15114; edits none; stages sourceProjection 14523, seamOverride 274, ghostCleanup 317
+[assemble]   provenance: part "ear_r" (head:ears-r) opaque 548 = unchanged layer 517 + hand 0 + automatic 31; edits none; stages sourceProjection 9, seamOverride 9, ghostCleanup 13
+[assemble]   provenance: part "ear_l" (head:ears-l) opaque 642 = unchanged layer 590 + hand 0 + automatic 52; edits none; stages sourceProjection 1, seamOverride 40, ghostCleanup 11
+[assemble]   provenance: part "face" (head:face) opaque 16165 = unchanged layer 10660 + hand 0 + automatic 5505; edits none; stages sourceProjection 5370, seamOverride 83, ghostCleanup 52
+[assemble]   provenance: part "mouth" (head:mouth) opaque 50 = unchanged layer 46 + hand 0 + automatic 4; edits none; stages ghostCleanup 4
+[assemble]   provenance: part "eyewhite_r" (head:eyewhite-r) opaque 606 = unchanged layer 551 + hand 0 + automatic 55; edits none; stages sourceProjection 43, ghostCleanup 12
+[assemble]   provenance: part "eyewhite_l" (head:eyewhite-l) opaque 618 = unchanged layer 553 + hand 0 + automatic 65; edits none; stages sourceProjection 20, seamOverride 35, ghostCleanup 10
+[assemble]   provenance: part "iris_r" (head:irides-r) opaque 351 = unchanged layer 212 + hand 0 + automatic 139; edits none; stages sourceProjection 130, seamOverride 7, ghostCleanup 2
+[assemble]   provenance: part "iris_l" (head:irides-l) opaque 424 = unchanged layer 231 + hand 0 + automatic 193; edits none; stages sourceProjection 172, seamOverride 13, ghostCleanup 8
+[assemble]   provenance: part "lash_l" (head:eyelash-l) opaque 416 = unchanged layer 400 + hand 0 + automatic 16; edits none; stages seamOverride 3, ghostCleanup 13
+[assemble]   provenance: part "lash_r" (head:eyelash-r) opaque 365 = unchanged layer 350 + hand 0 + automatic 15; edits none; stages sourceProjection 2, seamOverride 5, ghostCleanup 8
+[assemble]   provenance: part "brow_l" (head:eyebrow-l) opaque 435 = unchanged layer 381 + hand 0 + automatic 54; edits none; stages sourceProjection 37, seamOverride 5, ghostCleanup 12
+[assemble]   provenance: part "brow_r" (head:eyebrow-r) opaque 347 = unchanged layer 307 + hand 0 + automatic 40; edits none; stages sourceProjection 30, ghostCleanup 10
+[assemble]   provenance: part "hair_front" (head:front hair) opaque 19170 = unchanged layer 4698 + hand 0 + automatic 14472; edits none; stages sourceProjection 13417, extend 699, growRim 185, seamOverride 67, ghostCleanup 104
+[assemble]   provenance total: opaque 310012 = unchanged layer 118868 + hand 0 + automatic 191144; edits none; stages sourceProjection 146439, extend 18885, seamOverride 23134, ghostCleanup 2501, growRim 185; output pixels, including copies in separate parts; value equality first; last value-changing stage wins
+[assemble]   fringe pushed back: "hairpin" 26 px, where the painting shows "hair_back" 26 px
+[assemble]   fringe pushed back: "legwear" 14 px, where the painting shows "shoes" 14 px
+[assemble]   fringe pushed back: "bottomwear" 393 px, where the painting shows "legwear" 393 px
+[assemble]   fringe pushed back: "topwear" 47 px, where the painting shows "bottomwear" 15 px, "hair_back" 11 px, "handwear_l" 11 px, "neck" 9 px, "hairpin" 1 px
+[assemble]   fringe pushed back: "handwear_r" 192 px, where the painting shows "bottomwear" 113 px, "topwear" 79 px
+[assemble]   fringe pushed back: "ear_l" 6 px, where the painting shows "hair_back" 6 px
+[assemble]   fringe pushed back: "face" 20 px, where the painting shows "neck" 19 px, "ear_r" 1 px
+[assemble]   fringe pushed back: "eyewhite_r" 6 px, where the painting shows "face" 6 px
+[assemble]   fringe pushed back: "eyewhite_l" 2 px, where the painting shows "face" 2 px
+[assemble]   fringe pushed back: "iris_r" 7 px, where the painting shows "face" 6 px, "eyewhite_r" 1 px
+[assemble]   fringe pushed back: "iris_l" 5 px, where the painting shows "eyewhite_l" 3 px, "face" 2 px
+[assemble]   fringe pushed back: "lash_l" 47 px, where the painting shows "face" 47 px
+[assemble]   fringe pushed back: "lash_r" 17 px, where the painting shows "face" 14 px, "eyewhite_r" 2 px, "iris_r" 1 px
+[assemble]   fringe pushed back: "brow_l" 6 px, where the painting shows "face" 6 px
+[assemble]   fringe pushed back: "brow_r" 8 px, where the painting shows "face" 8 px
+[assemble]   fringe pushed back: "hair_front" 109 px, where the painting shows "face" 42 px, "handwear_r" 34 px, "topwear" 31 px, "brow_r" 2 px
+[assemble]   pixels: opaque 310012 = visible 208962 + occluded 101050 (32.6%); taken from the painting 146975 (47.4%); visible but not projected 61967 (20.0%)
+[assemble]   ghost px removed: 1008 over 58 layer(s)
+[assemble] recomposite vs source: mean |d|=1.09, within 8: 97.9%, error px > 40: 6164, uncovered error px: 1726
+[assemble] uncovered holes (8-connected): 444, the largest 5 listed
+[assemble]   uncovered hole 1: 154 px at 321,1077 18x35 (between "shoes" 40 px, "legwear" 21 px)
+[assemble]   uncovered hole 2: 150 px at 353,296 32x24 (between "hair_back" 68 px, "hairpin" 27 px, "handwear_r" 15 px, "topwear" 3 px, "hair_front" 3 px)
+[assemble]   uncovered hole 3: 100 px at 401,1068 9x31 (between "legwear" 24 px, "shoes" 20 px)
+[assemble]   uncovered hole 4: 48 px at 493,518 8x23 (between "handwear_l" 28 px, "bottomwear" 14 px)
+[assemble]   uncovered hole 5: 37 px at 325,103 31x31 (between "hair_back" 63 px)
+[assemble] uncovered error by cause: no layer (alpha <= 8 on every layer; only assemble.patches from the painting can cover): 186 px in 14 component(s) (largest 100 px at 324,1078 14x22); on a layer (alpha > 8 on a layer, below covered alpha 128 in the parts): 1540 px in 449 component(s) (largest 146 px at 353,296 32x24)
+[assemble] ASSEMBLE_PINHOLES: SKIP — not measured, not a pass: no requirements file declares pinholes.required: true; declare {"pinholes": {"required": true}} in the --requirements file (config.requirements under build) to refuse every pinhole, an 8-connected opening of the flat parts stack — alpha 0 on every part, enclosed by the parts' alpha above 0 — whose every pixel the painting shows as figure, more than 40 off its border ring's median (max channel)
+[assemble] drift: "bottomwear" refuses 21999 px of full:bottomwear (its colour more than 90 off the painting, max channel), in a body of 21971 px at 298,653 215x153 (at least 211.5 px past a 5x5 opening); by the plan's draw order "bottomwear" holds 21971 px of it (the top-most part at alpha >= 250); the painting is within 90 of "legwear" (21839 px at alpha >= 250, drawn behind "bottomwear"); informational: no gate reads this. Swapping the plan order of the parts named here can clear it (when only the front one differs from the painting) or move it to the other part (when both do): swap, rebuild and read this line again; if it moves, removing it needs different input layers. At rest, the seam pass repaints the holder's pixels that pass its rule from the painting; set assemble.yield_refused: true to yield original refused front pixels and their connected non-core rims only where the top-most opaque behind holder matches the painting, before considering a cut
+[assemble] drift: "hair_back" source re-take changed 226 own-layer px of head:back hair under soft front cover ("hairpin" 226 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["hair_back"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "hairpin" source re-take changed 5 own-layer px of full:headwear under soft front cover ("topwear" 5 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["hairpin"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "handwear_l" source re-take changed 82 own-layer px of full:handwear-l under soft front cover ("topwear" 82 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["handwear_l"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "shoes" source re-take changed 7 own-layer px of full:footwear under soft front cover ("legwear" 7 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["shoes"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "legwear" source re-take changed 67 own-layer px of full:legwear under soft front cover ("bottomwear" 67 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["legwear"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "neck" source re-take changed 99 own-layer px of head:neck under soft front cover ("topwear" 99 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["neck"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "bottomwear" source re-take changed 138 own-layer px of full:bottomwear under soft front cover ("topwear" 43 px, "handwear_r" 95 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["bottomwear"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "topwear" source re-take changed 399 own-layer px of full:topwear under soft front cover ("hair_front" 339 px, "handwear_r" 60 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["topwear"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "handwear_r" source re-take changed 16 own-layer px of full:handwear-r under soft front cover ("hair_front" 16 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["handwear_r"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "face" source re-take changed 218 own-layer px of head:face under soft front cover ("lash_l" 87 px, "hair_front" 19 px, "lash_r" 54 px, "mouth" 58 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["face"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] drift: "brow_r" source re-take changed 10 own-layer px of head:eyebrow-r under soft front cover ("hair_front" 10 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["brow_r"]; informational, not a drift-refusal or uncovered-hole gate
+[assemble] wrote runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/parts.json, 22 PNG(s) in runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/parts, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/recomposite_rig.png, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/recomposite_error_rig.png (uncovered error px red, covered error px blue, the painting grey)
+[rig] rig-parts rig: exam-task03-next-repin, rig 832x1216, 22 part(s)
+[rig]   mesh hair_back    v= 119 t= 178 hull= 58 grid=30 bones=7 infl max 4 mean 3.60 cover 1.00000 loop passes 1
+[rig]   mesh hairpin      v=  14 t=  14 hull= 12 grid=30 bones=1 infl max 1 mean 1.00 cover 1.00000 loop passes 1
+[rig]   mesh handwear_l   v=  61 t=  78 hull= 42 grid=30 bones=3 infl max 3 mean 2.44 cover 1.00000 loop passes 1
+[rig]   mesh neck         v=  12 t=  12 hull= 10 grid=30 bones=2 infl max 2 mean 2.00 cover 1.00000 loop passes 1
+[rig]   mesh bottomwear   v= 114 t= 182 hull= 44 grid=32 bones=10 infl max 4 mean 3.84 cover 1.00000 loop passes 1
+[rig]   mesh topwear      v=  61 t=  92 hull= 28 grid=30 bones=2 infl max 2 mean 1.89 cover 1.00000 loop passes 1
+[rig]   mesh handwear_r   v=  56 t=  74 hull= 36 grid=30 bones=3 infl max 3 mean 2.38 cover 1.00000 loop passes 1
+[rig]   mesh hair_front   v=  71 t=  92 hull= 48 grid=30 bones=15 infl max 4 mean 3.68 cover 1.00000 loop passes 1
+[rig]   bones 84 (37 control) slots 22 meshes 8 regions 14 vertices 508; idle 3.3333333333333335 s, 41 track(s), 363 key(s)
+[rig]   face axis: 21.037511 degrees, the line through the eye bones eye_r and eye_l (on eyewhite_r and eyewhite_l); eye_r, eye_l, brow_r, brow_l, mouth turned to it; invariants.axes "face" holds eye_r, eye_l, brow_r, brow_l, mouth to the line through eye_r -> eye_l, tolerance 0.000002 degrees (rigc's A51); head_up under head along the face's up axis, 111.037511 degrees, 46.021 px (head's origin to the eye midpoint along it)
+[rig]   idle keys ctl: 37 mesh-driving bone(s) keyed by the idle, each keyed through a same-origin <bone>_ctl parent
+[rig]   rigc build --profile rig-play --pack --page-edges free --pack-shape polygon: exit 0
+[rig]     ..    53 assertions: 24 measured (24 passed, 0 failed), 29 skipped, 0 not in profile "rig-play"
+[rig]     ..    here: 43 rule(s) on the model side over the document, 9 of the round trip's own restated over the emitted text; not run: A00_ROUNDTRIP_PARSE — spine-core's parse, which only the entry that links spine-core runs, on build and validate: installed, the same `rigc` once @esotericsoftware/spine-core is installed beside the package; from a source checkout, `bun cli.ts`
+[rig]     ..    53 assertions: 25 measured (25 passed, 0 failed), 28 skipped, 0 not in profile "rig-play"
+[rig]     ..    here: 43 rule(s) on the model side over the document, 9 of the round trip's own restated over the emitted text; not run: A00_ROUNDTRIP_PARSE — spine-core's parse, which only the entry that links spine-core runs, on build and validate: installed, the same `rigc` once @esotericsoftware/spine-core is installed beside the package; from a source checkout, `bun cli.ts`
+[rig] rig-parts rig: wrote runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/rig/rig.json, motion.json, mesh_report.json and 22 image(s) under runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/rig/images
+[check] rig-parts check: runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/rig -> runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check
+[check]   rigc 3.14.0 at /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-carbon-medium/exam-gemini-4-carbon-medium/node_modules/.bin/rigc; entry: cli_core.ts — @esotericsoftware/spine-core absent — the round trip and the commands that need it are not available here; see --help
+[check]   gate rig-play (rigc build --profile rig-play --pack --page-edges free --pack-shape polygon), verbatim:
+[check]   ..    53 assertions: 24 measured (24 passed, 0 failed), 29 skipped, 0 not in profile "rig-play"
+[check]   ..    pages=22 regions=22 bones=84 slots=22 animations=1 version=4.3.13 regionAttachments=14 meshAttachments=8 physicsConstraints=0 rig=exam-task03-next-repin_painting profile=rig-play
+[check]   ..    here: 43 rule(s) on the model side over the document, 9 of the round trip's own restated over the emitted text; not run: A00_ROUNDTRIP_PARSE — spine-core's parse, which only the entry that links spine-core runs, on build and validate: installed, the same `rigc` once @esotericsoftware/spine-core is installed beside the package; from a source checkout, `bun cli.ts`
+[check]   ..    pack: skeleton.png 517x1348, 22 region(s), 92.9% covered, padding 2, page edges free, shape polygon
+[check]   ..    53 assertions: 25 measured (25 passed, 0 failed), 28 skipped, 0 not in profile "rig-play"
+[check]   ..    pages=1 regions=22 bones=84 slots=22 animations=1 version=4.3.13 regionAttachments=14 meshAttachments=8 physicsConstraints=0 rig=exam-task03-next-repin_painting profile=rig-play
+[check]   ..    here: 43 rule(s) on the model side over the document, 9 of the round trip's own restated over the emitted text; not run: A00_ROUNDTRIP_PARSE — spine-core's parse, which only the entry that links spine-core runs, on build and validate: installed, the same `rigc` once @esotericsoftware/spine-core is installed beside the package; from a source checkout, `bun cli.ts`
+[check]   pack: skeleton.png 517x1348, 22 region(s), 92.9% covered, padding 2, page edges free, shape polygon; page opaque 44.8% (alpha > 0) — spineboy yardstick 1024x256, 40 region(s), 45.8% opaque (alpha > 0), a reference and not a bar
+[check]   EXTREMES "idle" geometry pair f0 @ 0s / f20 @ 1.6666666666666665s; max vertex distance 45.652572340525275 world units; channels READ (3712 valid, 0 refused)
+[check]   loop: idle 41 frame(s) at 12 fps, f0000 vs f0040 (t = 3.333333333333333s): max |d| 0 (0 required)
+[check]   seam: setup pose at 832x1216, scale 1.0000: mean |d| 0 (<= 1.0), 0 px over 40, 0.00 rig px (the count / s²; <= 50), 0 px over 80 (reported)
+[check]   seam scope: source-grid/base, denominator 1011712 source cells; union 832x1216, numerator whole-union; auto-frame raw mean 0.1481864613697941, 2 px over 40 at scale 1.0097990142107436 (diagnostic only)
+[check]   BREATH_VISIBLE: PASS — torso_parts topwear; torso_heat_mean 15.692; torso_floor 3.809; feet_parts shoes; feet_heat_max 0; feet_ceiling 0
+[check]   BLINK_NO_HOLE: PASS — eye_parts eyewhite_r | eyewhite_l; closed group eyes scaley 0.12 from 2.37s to 2.454s; idle_frames_closed 29; box_px 5148; hole_px 0; hole_bar 0; patch_max 10; patch_px_over_40 0
+[check]   CHAIN_LAG: PASS — chains neck > head_ctl: period 3.333s, phase 0.080 0.120, amp 0.350 0.900 | hairback_r0_ctl > hairback_r1_ctl > hairback_r2_ctl: period 3.333s, phase 0.200 0.280 0.360, amp 0.600 1.400 2.400 | hairback_l0_ctl > hairback_l1_ctl > hairback_l2_ctl: period 3.333s, phase 0.200 0.280 0.360, amp 0.600 1.400 2.400 | bang_r0_ctl > bang_r1_ctl: period 3.333s, phase 0.180 0.280, amp 1.000 2.200 | bang_c0_ctl > bang_c1_ctl: period 3.333s, phase 0.180 0.280, amp 0.800 1.760 | bang_l0_ctl > bang_l1_ctl: period 3.333s, phase 0.180 0.280, amp 1.000 2.200 | lock0_ctl > lock1_ctl > lock2_ctl > lock3_ctl: period 3.333s, phase 0.160 0.230 0.300 0.370, amp 0.800 1.600 2.600 3.600 | lock1_0_ctl > lock1_1_ctl > lock1_2_ctl > lock1_3_ctl: period 3.333s, phase 0.160 0.230 0.300 0.370, amp 0.800 1.600 2.600 3.600 | sleeve_r0_ctl > sleeve_r1_ctl > sleeve_r2_ctl: period 3.333s, phase 0.220 0.300 0.380, amp 0.200 0.600 1.200 | sleeve_l0_ctl > sleeve_l1_ctl > sleeve_l2_ctl: period 3.333s, phase 0.770 0.850 0.930, amp 0.200 0.600 1.200 | skirt_r0_ctl > skirt_r1_ctl > skirt_r2_ctl: period 3.333s, phase 0.300 0.370 0.440, amp 0.150 0.350 0.700 | skirt_c0_ctl > skirt_c1_ctl > skirt_c2_ctl: period 3.333s, phase 0.340 0.410 0.480, amp 0.150 0.350 0.700 | skirt_l0_ctl > skirt_l1_ctl > skirt_l2_ctl: period 3.333s, phase 0.380 0.450 0.520, amp 0.150 0.350 0.700; lags neck > head_ctl +0.040 | head_ctl > hairback_r0_ctl +0.080 | hairback_r0_ctl > hairback_r1_ctl +0.080 | hairback_r1_ctl > hairback_r2_ctl +0.080 | head_ctl > hairback_l0_ctl +0.080 | hairback_l0_ctl > hairback_l1_ctl +0.080 | hairback_l1_ctl > hairback_l2_ctl +0.080 | head_ctl > bang_r0_ctl +0.060 | bang_r0_ctl > bang_r1_ctl +0.100 | head_ctl > bang_c0_ctl +0.060 | bang_c0_ctl > bang_c1_ctl +0.100 | head_ctl > bang_l0_ctl +0.060 | bang_l0_ctl > bang_l1_ctl +0.100 | head_ctl > lock0_ctl +0.040 | lock0_ctl > lock1_ctl +0.070 | lock1_ctl > lock2_ctl +0.070 | lock2_ctl > lock3_ctl +0.070 | head_ctl > lock1_0_ctl +0.040 | lock1_0_ctl > lock1_1_ctl +0.070 | lock1_1_ctl > lock1_2_ctl +0.070 | lock1_2_ctl > lock1_3_ctl +0.070 | sleeve_r0_ctl > sleeve_r1_ctl +0.080 | sleeve_r1_ctl > sleeve_r2_ctl +0.080 | sleeve_l0_ctl > sleeve_l1_ctl +0.080 | sleeve_l1_ctl > sleeve_l2_ctl +0.080 | skirt_r0_ctl > skirt_r1_ctl +0.070 | skirt_r1_ctl > skirt_r2_ctl +0.070 | skirt_c0_ctl > skirt_c1_ctl +0.070 | skirt_c1_ctl > skirt_c2_ctl +0.070 | skirt_l0_ctl > skirt_l1_ctl +0.070 | skirt_l1_ctl > skirt_l2_ctl +0.070; min_step 0.04; step_floor 0.001; other_period none; unread none; first_violation null
+[check]   TIP_OVER_ROOT: PASS — instrument geometry, carrier frame; parts part handwear_l, hang_from chest, root_rig_px 0.535, tip_rig_px 5.014, ratio 9.365, world_root_rig_px 1.233, world_tip_rig_px 5.888, world_ratio 4.776 | part bottomwear, hang_from hip, root_rig_px 0.351, tip_rig_px 1.264, ratio 3.604, world_root_rig_px 0.351, world_tip_rig_px 1.264, world_ratio 3.604 | part handwear_r, hang_from chest, root_rig_px 0.609, tip_rig_px 5.08, ratio 8.346, world_root_rig_px 1.229, world_tip_rig_px 5.117, world_ratio 4.165; ratio_floor 1.4725
+[check]   STILL_REGIONS_DARK: PASS — face parts face, head_bone head, instrument geometry, still_slots slot face, max_rig_px 4.093e-13, rms_rig_px 1.146e-13, max_rig_px 4.093e-13, at null, rms_rig_px 1.146e-13, tolerance_rig_px 2.286e-11, crossing slot hair_front, depth_rig_px 1.223, area_rig_px2 77.068, frame 38, driven_slots none; feet parts shoes, instrument geometry, still_slots slot shoes, max_rig_px 0, rms_rig_px 0, max_rig_px 0, at null, rms_rig_px 0, tolerance_rig_px 2.814e-12, crossing none
+[check]   TEXTURE_STRETCH: PASS — meshes 8; triangles 722; frames 41; severity 1.126; severity_ceiling 1.926544; worst slot hair_front, triangle 86, vertices 31 | 36 | 32, edge 36 | 32, frame 22, ratio 0.888; max_ratio 1.114; min_ratio 0.888; per_mesh slot hair_back, triangles 178, max_ratio 1.045, max_at triangle 136 (vertices 104 107 105), edge 107-105, idle frame 2, min_ratio 0.957, min_at triangle 136 (vertices 104 107 105), edge 107-105, idle frame 22, severity 1.045 | slot hairpin, triangles 14, max_ratio 1.008, max_at triangle 1 (vertices 0 11 12), edge 11-12, idle frame 10, min_ratio 1, min_at triangle 4 (vertices 2 4 3), edge 4-3, idle frame 30, severity 1.008 | slot handwear_l, triangles 78, max_ratio 1.025, max_at triangle 65 (vertices 58 28 27), edge 28-27, idle frame 7, min_ratio 0.983, min_at triangle 65 (vertices 58 28 27), edge 28-27, idle frame 27, severity 1.025 | slot neck, triangles 12, max_ratio 1.015, max_at triangle 10 (vertices 11 6 4), edge 6-4, idle frame 13, min_ratio 0.991, min_at triangle 10 (vertices 11 6 4), edge 6-4, idle frame 33, severity 1.015 | slot bottomwear, triangles 182, max_ratio 1.018, max_at triangle 162 (vertices 105 112 106), edge 105-112, idle frame 32, min_ratio 0.982, min_at triangle 162 (vertices 105 112 106), edge 105-112, idle frame 12, severity 1.019 | slot topwear, triangles 92, max_ratio 1.056, max_at triangle 84 (vertices 57 18 58), edge 18-58, idle frame 10, min_ratio 0.996, min_at triangle 52 (vertices 44 49 45), edge 49-45, idle frame 10, severity 1.056 | slot handwear_r, triangles 74, max_ratio 1.019, max_at triangle 65 (vertices 53 21 20), edge 21-20, idle frame 23, min_ratio 0.989, min_at triangle 65 (vertices 53 21 20), edge 21-20, idle frame 3, severity 1.019 | slot hair_front, triangles 92, max_ratio 1.114, max_at triangle 86 (vertices 31 36 32), edge 36-32, idle frame 2, min_ratio 0.888, min_at triangle 86 (vertices 31 36 32), edge 36-32, idle frame 22, severity 1.126
+[check]   ANIMATIONS_DO_NOT_FOLD: PASS — 1 animation(s) read by rigc render --folds at 12 fps (idle): 0 folding mesh(es), 0 not declared in may_fold (<= 0)
+[check]   STRESS_OFF_CHAIN: PASS — tags handwear; turns 90 | -90 | 180; parts_read 2; reading 1; worst part handwear_l, link sleeve_l0_ctl, turn 180; bar 1; per_part part handwear_l, link sleeve_l0_ctl, links 3, off_chain none, poses turn 90, reading 1, worst triangle 77, edge 23 | 22, ratio 1 | turn -90, reading 1, worst triangle 77, edge 23 | 22, ratio 1 | turn 180, reading 1, worst triangle 77, edge 23 | 22, ratio 1 | part handwear_r, link sleeve_r0_ctl, links 3, off_chain none, poses turn 90, reading 1, worst triangle 62, edge 14 | 13, ratio 1 | turn -90, reading 1, worst triangle 21, edge 42 | 40, ratio 1 | turn 180, reading 1, worst triangle 21, edge 42 | 40, ratio 1; not_read none
+[check]   SEAM_OVER_MOTION: SKIP — no neighbour pair is declared: parts.json holds no limb segment below a joint (config.limbs) and no --requirements seam names two parts
+[check]     JOINT_CONTACT: SKIP — no neighbour pair is declared: parts.json holds no limb segment below a joint (config.limbs) and no --requirements seam names two parts
+[check]   figure_openings: CLEAR — 58 undeclared setup-overlapping pair(s) in 1 animation(s) (idle) at 12 fps (cell 2.206 world units): 0 warning(s), never a bar
+[check]   CLOTH_SETTLES: SKIP — the rig declares no physics constraint (rig.json's constraints, motion.json's physics), so there is no chain to read
+[check]   PHYSICS_CONTRIBUTES: SKIP — the rig declares no physics constraint (rig.json's constraints, motion.json's physics), so no part is under physics
+[check]   RECOMPOSITE_HOLES: REPORTED — error_px 6164; uncovered_error_px 1726; hole_count 444; largest px 154, box 321,1077 18x35, borders shoes 40 px | legwear 21 px
+[check]   PART_SUPPORT_REPORT: WARN — 58 pairs adjacent, 0 classified (no extent witness); 0 of 231 pairs measured; pairs on pre-rig parts.json placements, setup slot order; unowned on official renderer setup, native stage grid
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "hairpin" shared boundary 2 px, box [361,272,74,58], overlap 1342 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "neck" shared boundary 1 px, box [397,262,49,30], overlap 852 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "bottomwear" shared boundary 0 px, box [359,488,106,129], overlap 5681 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "topwear" shared boundary 8 px, box [348,293,103,224], overlap 12724 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "handwear_r" shared boundary 12 px, box [347,321,52,296], overlap 1151 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "ear_r" shared boundary 0 px, box [343,227,29,35], overlap 501 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "ear_l" shared boundary 0 px, box [458,196,21,40], overlap 580 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "face" shared boundary 1 px, box [333,127,130,159], overlap 15818 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "mouth" shared boundary 0 px, box [409,262,2,1], overlap 2 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "eyewhite_r" shared boundary 0 px, box [358,218,30,27], overlap 564 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "eyewhite_l" shared boundary 0 px, box [424,195,30,25], overlap 583 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "iris_r" shared boundary 0 px, box [367,220,21,20], overlap 315 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "iris_l" shared boundary 0 px, box [425,197,20,23], overlap 381 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "lash_l" shared boundary 0 px, box [415,193,46,20], overlap 293 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "lash_r" shared boundary 0 px, box [356,210,32,32], overlap 254 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "brow_l" shared boundary 0 px, box [406,173,45,15], overlap 379 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "brow_r" shared boundary 0 px, box [347,191,32,22], overlap 305 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "hair_front" shared boundary 7 px, box [315,98,160,295], overlap 15224 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "neck" shared boundary 0 px, box [401,272,34,19], overlap 401 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "topwear" shared boundary 2 px, box [371,297,27,36], overlap 353 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "face" shared boundary 2 px, box [391,272,44,16], overlap 383 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "bottomwear" shared boundary 5 px, box [497,541,5,14], overlap 21 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "topwear" shared boundary 0 px, box [484,326,22,162], overlap 2244 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "shoes" front "legwear" shared boundary 3 px, box [339,1086,63,17], overlap 269 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "legwear" front "bottomwear" shared boundary 2 px, box [290,623,234,186], overlap 30254 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "legwear" front "handwear_r" shared boundary 8 px, box [371,633,53,48], overlap 495 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "neck" front "topwear" shared boundary 3 px, box [405,293,42,33], overlap 800 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "neck" front "face" shared boundary 0 px, box [397,262,49,26], overlap 905 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "topwear" shared boundary 1 px, box [359,488,119,29], overlap 2677 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "handwear_r" shared boundary 2 px, box [324,488,100,196], overlap 6829 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "topwear" front "handwear_r" shared boundary 0 px, box [347,320,26,191], overlap 1753 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "topwear" front "hair_front" shared boundary 13 px, box [353,303,116,90], overlap 1061 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "hair_front" shared boundary 0 px, box [341,313,22,73], overlap 790 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "face" shared boundary 2 px, box [347,227,25,35], overlap 208 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "lash_r" shared boundary 5 px, box [356,232,6,8], overlap 6 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "hair_front" shared boundary 0 px, box [343,227,14,27], overlap 211 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "face" shared boundary 3 px, box [458,200,5,36], overlap 90 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "hair_front" shared boundary 0 px, box [458,196,16,40], overlap 483 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "mouth" shared boundary 0 px, box [409,262,2,1], overlap 2 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "eyewhite_r" shared boundary 0 px, box [358,218,30,27], overlap 564 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "eyewhite_l" shared boundary 0 px, box [424,195,30,25], overlap 583 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "iris_r" shared boundary 0 px, box [367,220,21,20], overlap 315 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "iris_l" shared boundary 0 px, box [425,197,20,23], overlap 381 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "lash_l" shared boundary 0 px, box [415,193,46,20], overlap 293 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "lash_r" shared boundary 0 px, box [356,210,32,32], overlap 254 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "brow_l" shared boundary 0 px, box [406,173,45,15], overlap 379 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "brow_r" shared boundary 0 px, box [347,191,32,22], overlap 305 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "face" front "hair_front" shared boundary 6 px, box [333,127,130,125], overlap 7444 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "iris_r" shared boundary 0 px, box [367,220,21,20], overlap 314 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "lash_r" shared boundary 2 px, box [358,218,28,24], overlap 110 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "iris_l" shared boundary 0 px, box [425,197,20,23], overlap 370 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "lash_l" shared boundary 9 px, box [424,195,30,16], overlap 80 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "hair_front" shared boundary 7 px, box [453,201,1,10], overlap 3 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "lash_r" shared boundary 1 px, box [368,220,14,3], overlap 19 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "lash_l" shared boundary 2 px, box [425,197,16,8], overlap 37 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "lash_l" front "hair_front" shared boundary 0 px, box [452,195,9,18], overlap 73 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "brow_l" front "hair_front" shared boundary 2 px, box [406,173,45,15], overlap 202 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "brow_r" front "hair_front" shared boundary 2 px, box [347,191,32,22], overlap 196 px — ownership unknown, unclassified
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "hairpin" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "handwear_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "shoes" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "legwear" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "neck" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "bottomwear" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "topwear" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "handwear_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "ear_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "ear_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "face" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "mouth" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "eyewhite_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "eyewhite_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "iris_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "iris_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "lash_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "lash_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "brow_l" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "brow_r" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hair_back" front "hair_front" unavailable — hair_back: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "handwear_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "shoes" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "legwear" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "neck" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "bottomwear" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "topwear" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "handwear_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "ear_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "ear_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "face" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "mouth" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "eyewhite_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "eyewhite_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "iris_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "iris_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "lash_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "lash_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "brow_l" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "brow_r" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "hairpin" front "hair_front" unavailable — hairpin: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "shoes" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "legwear" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "neck" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "bottomwear" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "topwear" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "handwear_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "ear_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "ear_l" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "face" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "mouth" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "eyewhite_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "eyewhite_l" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "iris_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "iris_l" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "lash_l" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "lash_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "brow_l" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "brow_r" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_l" front "hair_front" unavailable — handwear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "legwear" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "neck" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "bottomwear" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "topwear" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "handwear_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "ear_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "ear_l" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "face" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "mouth" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "eyewhite_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "eyewhite_l" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "iris_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "iris_l" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "lash_l" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "lash_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "brow_l" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "brow_r" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "shoes" front "hair_front" unavailable — shoes: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "neck" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "bottomwear" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "topwear" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "handwear_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "ear_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "ear_l" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "face" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "mouth" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "eyewhite_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "eyewhite_l" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "iris_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "iris_l" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "lash_l" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "lash_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "brow_l" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "brow_r" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "legwear" front "hair_front" unavailable — legwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "bottomwear" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "topwear" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "handwear_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "ear_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "ear_l" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "face" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "mouth" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "eyewhite_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "eyewhite_l" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "iris_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "iris_l" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "lash_l" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "lash_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "brow_l" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "brow_r" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "neck" front "hair_front" unavailable — neck: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "topwear" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "handwear_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "ear_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "ear_l" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "face" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "mouth" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "eyewhite_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "eyewhite_l" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "iris_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "iris_l" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "lash_l" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "lash_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "brow_l" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "brow_r" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "bottomwear" front "hair_front" unavailable — bottomwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "handwear_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "ear_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "ear_l" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "face" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "mouth" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "eyewhite_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "eyewhite_l" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "iris_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "iris_l" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "lash_l" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "lash_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "brow_l" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "brow_r" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "topwear" front "hair_front" unavailable — topwear: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "ear_r" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "ear_l" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "face" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "mouth" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "eyewhite_r" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "eyewhite_l" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "iris_r" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "iris_l" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "lash_l" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "lash_r" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "brow_l" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "brow_r" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "handwear_r" front "hair_front" unavailable — handwear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "ear_l" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "face" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "mouth" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "eyewhite_r" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "eyewhite_l" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "iris_r" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "iris_l" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "lash_l" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "lash_r" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "brow_l" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "brow_r" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_r" front "hair_front" unavailable — ear_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "face" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "mouth" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "eyewhite_r" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "eyewhite_l" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "iris_r" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "iris_l" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "lash_l" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "lash_r" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "brow_l" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "brow_r" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "ear_l" front "hair_front" unavailable — ear_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "mouth" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "eyewhite_r" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "eyewhite_l" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "iris_r" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "iris_l" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "lash_l" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "lash_r" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "brow_l" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "brow_r" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "face" front "hair_front" unavailable — face: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "eyewhite_r" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "eyewhite_l" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "iris_r" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "iris_l" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "lash_l" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "lash_r" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "brow_l" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "brow_r" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "mouth" front "hair_front" unavailable — mouth: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "eyewhite_l" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "iris_r" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "iris_l" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "lash_l" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "lash_r" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "brow_l" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "brow_r" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_r" front "hair_front" unavailable — eyewhite_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "iris_r" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "iris_l" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "lash_l" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "lash_r" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "brow_l" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "brow_r" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "eyewhite_l" front "hair_front" unavailable — eyewhite_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "iris_l" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "lash_l" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "lash_r" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "brow_l" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "brow_r" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_r" front "hair_front" unavailable — iris_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "lash_l" unavailable — iris_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "lash_r" unavailable — iris_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "brow_l" unavailable — iris_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "brow_r" unavailable — iris_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "iris_l" front "hair_front" unavailable — iris_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_l" front "lash_r" unavailable — lash_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_l" front "brow_l" unavailable — lash_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_l" front "brow_r" unavailable — lash_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_l" front "hair_front" unavailable — lash_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_r" front "brow_l" unavailable — lash_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_r" front "brow_r" unavailable — lash_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "lash_r" front "hair_front" unavailable — lash_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "brow_l" front "brow_r" unavailable — brow_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "brow_l" front "hair_front" unavailable — brow_l: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: back "brow_r" front "hair_front" unavailable — brow_r: no authored spatial cut domain; config.regions is only a bone binding
+[check]   PART_SUPPORT_REPORT: unowned measured — 1899 px, 703 regions
+[check]   PART_SUPPORT_REPORT: unowned box [385,94,19,1], area 19 px
+[check]   PART_SUPPORT_REPORT: unowned box [379,95,4,1], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [406,95,4,1], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [374,96,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [412,96,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [370,97,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [416,97,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [367,98,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [420,98,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [363,99,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [423,99,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [361,100,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [425,100,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [358,101,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [428,101,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [357,102,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [430,102,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [355,103,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [432,103,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,104,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [434,104,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [351,105,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [436,105,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [350,106,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [438,106,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [348,107,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [440,107,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [347,108,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [442,108,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [346,109,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [443,109,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [343,110,3,2], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [445,110,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [446,111,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [342,112,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [448,112,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [341,113,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [449,113,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [340,114,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [450,114,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [339,115,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [338,116,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [337,117,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [336,118,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [455,118,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [335,119,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [456,119,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [334,120,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [457,120,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [333,121,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [458,121,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [331,122,2,3], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [459,122,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [460,123,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [330,125,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [329,126,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [328,128,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [327,129,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [466,130,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [326,131,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [325,133,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [469,134,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [324,135,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [323,136,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [471,137,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [322,138,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,140,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [473,140,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [320,142,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [475,143,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,145,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [476,145,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,147,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [477,147,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [478,149,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,150,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [479,151,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,153,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [480,153,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [481,155,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [315,157,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [314,160,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [484,163,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,165,1,5], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,170,1,5], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [489,173,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,176,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [491,176,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [492,177,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [493,178,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [494,179,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,180,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [309,184,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,188,1,8], area 8 px
+[check]   PART_SUPPORT_REPORT: unowned box [496,189,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [497,192,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,198,1,11], area 11 px
+[check]   PART_SUPPORT_REPORT: unowned box [499,202,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [490,205,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [491,206,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [492,208,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [493,210,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [499,212,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,213,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [494,213,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,224,1,17], area 17 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,240,2,13], area 14 px
+[check]   PART_SUPPORT_REPORT: unowned box [474,241,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,244,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,246,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,247,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [320,249,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,251,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,252,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [322,254,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [329,254,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [323,256,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [324,257,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [331,257,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [332,258,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [333,259,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [457,259,1,23], area 23 px
+[check]   PART_SUPPORT_REPORT: unowned box [334,260,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [335,261,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [336,265,1,5], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [355,267,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [473,267,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [356,269,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [446,269,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [357,270,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [364,272,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [337,273,1,8], area 8 px
+[check]   PART_SUPPORT_REPORT: unowned box [361,274,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [367,274,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,276,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [371,276,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [383,281,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [379,282,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [338,283,1,10], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [376,283,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [472,283,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [373,284,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [370,285,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [456,285,1,9], area 9 px
+[check]   PART_SUPPORT_REPORT: unowned box [367,286,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [365,287,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [363,288,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [446,289,10,14], area 36 px
+[check]   PART_SUPPORT_REPORT: unowned box [361,290,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [360,292,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [404,292,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [471,294,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [339,295,1,10], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [361,295,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [405,295,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [383,296,2,3], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [362,298,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [382,299,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [363,300,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [380,300,2,3], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [364,302,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [470,302,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [348,303,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [379,303,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [378,304,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [366,305,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [375,305,3,2], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [340,307,1,6], area 6 px
+[check]   PART_SUPPORT_REPORT: unowned box [349,307,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [374,307,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,308,21,12], area 123 px
+[check]   PART_SUPPORT_REPORT: unowned box [331,313,8,3], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [474,314,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [477,315,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [330,316,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [480,316,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [329,317,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [483,317,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [485,318,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [487,319,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [489,320,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [490,321,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [486,488,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [482,489,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [290,490,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [480,490,2,14], area 20 px
+[check]   PART_SUPPORT_REPORT: unowned box [291,491,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [292,492,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [293,493,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [560,493,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [294,494,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [295,495,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [559,495,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [296,496,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [558,496,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [297,497,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [557,497,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [298,498,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [556,498,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [302,501,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [303,502,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [306,504,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [488,505,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [309,506,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,507,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [479,507,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,508,5,2], area 6 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,511,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [478,512,3,3], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [499,512,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [501,513,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,514,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [481,515,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [482,516,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [483,517,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [500,517,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [493,519,7,22], area 49 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,520,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [485,520,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [486,521,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,523,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [488,524,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,528,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [491,529,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [309,530,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [492,531,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [308,533,1,5], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,543,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,548,6,2], area 7 px
+[check]   PART_SUPPORT_REPORT: unowned box [553,550,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [323,551,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [554,553,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [322,554,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [502,555,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [504,555,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,557,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [503,557,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [555,557,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [515,558,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [320,559,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [504,559,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [505,561,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,562,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [516,562,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [506,563,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [507,566,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,567,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [517,567,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [508,568,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [518,569,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [509,571,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [519,572,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [315,573,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [520,575,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [314,576,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [512,577,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [521,577,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,579,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [312,581,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [523,582,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,584,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [309,585,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [308,586,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [307,587,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [306,588,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [518,588,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [305,589,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [304,590,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [519,590,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [303,591,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [302,592,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [520,592,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [301,594,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [521,594,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [522,596,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [299,597,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [298,599,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [531,600,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [297,601,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [523,601,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [296,603,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [295,605,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [294,607,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [293,609,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [525,609,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [535,609,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [292,611,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [290,616,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [528,616,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [289,618,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [539,618,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [540,620,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [288,621,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [530,621,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [287,623,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [286,625,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [532,627,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [543,627,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [544,629,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [533,630,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [545,631,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [283,632,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [534,633,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [282,634,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [546,634,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [281,636,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [547,636,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [535,637,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [548,638,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [280,639,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [279,642,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [278,644,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [538,644,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [539,646,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [277,647,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [276,650,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [543,652,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [272,659,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [271,660,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [270,661,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [268,664,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [267,665,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [266,666,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [634,668,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [264,669,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [635,669,6,6], area 11 px
+[check]   PART_SUPPORT_REPORT: unowned box [263,670,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [262,671,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [261,672,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [260,674,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [259,675,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [619,675,9,1], area 9 px
+[check]   PART_SUPPORT_REPORT: unowned box [641,675,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [258,676,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [562,676,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [642,676,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [257,677,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [563,677,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [644,677,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [564,678,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [632,678,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [646,678,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [633,679,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [255,680,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [635,680,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [254,681,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [574,681,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [637,681,9,2], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [567,682,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [578,682,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [568,683,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [581,683,6,1], area 6 px
+[check]   PART_SUPPORT_REPORT: unowned box [593,683,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [609,683,5,1], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [252,684,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [569,684,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [616,684,5,1], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [251,686,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [571,687,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [251,691,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [252,696,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [253,699,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [563,701,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [562,702,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [254,703,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [561,703,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [560,704,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [558,705,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [255,706,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [557,706,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [556,707,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [256,709,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [553,710,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [257,712,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [554,714,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [258,715,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [555,718,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [259,719,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [556,722,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [258,724,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [557,726,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [257,727,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [256,731,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [558,731,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [255,734,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [559,735,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [254,737,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [560,739,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [253,741,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [561,743,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [252,745,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [251,748,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [562,748,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [250,753,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [560,759,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [251,760,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [557,760,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [253,761,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [553,761,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [550,762,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [256,763,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [548,763,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [546,764,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [259,766,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [258,768,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [545,768,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [257,771,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [542,777,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [260,778,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [539,778,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [263,779,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [535,779,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [267,780,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [531,780,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [270,781,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [527,781,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [275,782,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [522,782,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [281,783,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [518,783,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [287,784,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [513,784,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [292,785,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [507,785,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [296,787,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [501,788,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [296,790,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [299,793,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [500,793,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [302,794,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [304,795,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [307,796,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [499,796,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,797,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [497,797,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,798,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [495,798,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,799,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [492,799,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,800,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [490,800,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [489,801,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,803,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [484,803,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [481,804,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [477,805,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [393,806,1,7], area 7 px
+[check]   PART_SUPPORT_REPORT: unowned box [473,806,4,4], area 7 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,809,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [402,812,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [474,814,1,36], area 36 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,815,1,5], area 5 px
+[check]   PART_SUPPORT_REPORT: unowned box [392,820,1,6], area 6 px
+[check]   PART_SUPPORT_REPORT: unowned box [401,820,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [400,829,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [391,832,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [399,836,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [390,841,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,843,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [398,843,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [389,847,1,7], area 7 px
+[check]   PART_SUPPORT_REPORT: unowned box [388,855,1,10], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [473,856,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [472,862,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [471,867,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [470,870,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,871,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [387,871,1,24], area 24 px
+[check]   PART_SUPPORT_REPORT: unowned box [469,873,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [468,877,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,880,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [467,883,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,885,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [466,889,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [392,890,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,891,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [465,894,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [320,895,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [391,895,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [464,899,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,900,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [390,901,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [386,903,1,12], area 12 px
+[check]   PART_SUPPORT_REPORT: unowned box [322,904,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [463,904,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [389,907,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [462,907,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [323,908,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [461,910,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [324,912,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [388,913,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [325,915,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [459,916,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [326,919,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [387,919,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [458,919,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [457,921,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [327,922,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [385,922,2,8], area 9 px
+[check]   PART_SUPPORT_REPORT: unowned box [456,923,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [328,925,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [455,926,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [454,928,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [453,930,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [452,932,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [331,934,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [451,934,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [450,936,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [332,937,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [333,940,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [447,941,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [446,943,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [445,945,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [443,948,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [336,949,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [442,950,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [337,952,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [441,952,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [440,953,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [338,955,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [439,955,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [438,957,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [339,958,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [436,960,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [340,961,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [435,962,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [433,965,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [342,966,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [432,967,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [343,969,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [431,969,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [430,970,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [344,972,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [429,972,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [428,974,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [345,975,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [426,977,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [346,978,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [424,980,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [347,981,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [423,982,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [348,984,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [421,985,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [349,986,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [420,987,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [350,989,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [418,990,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [351,992,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [417,992,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [416,993,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [352,995,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [415,995,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [414,997,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [413,998,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,999,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [412,1000,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [354,1002,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [411,1002,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [355,1005,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [409,1005,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [408,1007,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [356,1009,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [406,1010,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [357,1012,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [405,1012,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [404,1014,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [358,1016,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [402,1017,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [359,1019,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [401,1019,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [400,1021,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [399,1023,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [398,1024,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [359,1026,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [397,1026,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [396,1028,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [358,1029,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [395,1030,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [357,1032,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [394,1032,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [356,1034,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [393,1034,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [355,1036,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [354,1039,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,1041,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [394,1041,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [352,1043,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [395,1045,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [396,1051,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [397,1055,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [345,1058,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [398,1059,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [344,1060,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [343,1062,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [399,1062,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [400,1065,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [341,1066,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [340,1068,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [401,1068,9,31], area 99 px
+[check]   PART_SUPPORT_REPORT: unowned box [339,1069,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,1077,18,35], area 155 px
+[check]   PART_SUPPORT_REPORT: unowned box [369,1097,2,18], area 20 px
+[check]   PART_SUPPORT_REPORT: unowned box [410,1100,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [366,1101,3,15], area 23 px
+[check]   PART_SUPPORT_REPORT: unowned box [411,1105,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [412,1108,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [413,1111,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [320,1112,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [319,1115,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [414,1115,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,1118,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [365,1118,1,11], area 11 px
+[check]   PART_SUPPORT_REPORT: unowned box [415,1118,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [317,1120,1,3], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [369,1122,1,10], area 10 px
+[check]   PART_SUPPORT_REPORT: unowned box [316,1124,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [416,1125,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [315,1127,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [417,1128,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [314,1129,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [418,1130,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,1131,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [364,1131,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [419,1133,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,1135,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [420,1136,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,1137,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [362,1137,2,8], area 9 px
+[check]   PART_SUPPORT_REPORT: unowned box [421,1138,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [309,1139,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [422,1140,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [308,1141,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [307,1143,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [423,1143,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [361,1145,1,7], area 7 px
+[check]   PART_SUPPORT_REPORT: unowned box [424,1145,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [304,1148,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [425,1148,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [303,1150,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [426,1151,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [302,1152,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [301,1154,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [360,1155,1,18], area 18 px
+[check]   PART_SUPPORT_REPORT: unowned box [427,1155,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [300,1156,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [299,1159,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [428,1161,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [429,1164,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [373,1172,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [429,1173,1,4], area 4 px
+[check]   PART_SUPPORT_REPORT: unowned box [374,1175,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [375,1177,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [428,1177,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [297,1178,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [376,1178,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [359,1179,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [377,1179,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [427,1179,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [298,1180,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [378,1180,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [426,1180,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [379,1181,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [380,1182,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [300,1183,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [358,1183,1,2], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [423,1183,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [301,1184,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [383,1184,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [422,1184,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [302,1185,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [385,1185,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [421,1185,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [303,1186,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [357,1186,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [386,1186,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [419,1186,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [304,1187,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [389,1187,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [417,1187,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [305,1188,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [356,1188,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [391,1188,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [414,1188,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [306,1189,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [395,1189,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [409,1189,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [307,1190,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [308,1191,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [354,1191,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [310,1192,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [353,1192,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [311,1193,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [352,1193,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [313,1194,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [315,1195,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [349,1195,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [318,1196,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [347,1196,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [321,1197,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [345,1197,1,1], area 1 px
+[check]   PART_SUPPORT_REPORT: unowned box [324,1198,3,1], area 3 px
+[check]   PART_SUPPORT_REPORT: unowned box [342,1198,2,1], area 2 px
+[check]   PART_SUPPORT_REPORT: unowned box [329,1199,12,1], area 12 px
+[check]   REPORTED  SETUP_SEAM_TRANSMISSION: under "shoes", over "legwear" — longest lighter run 3 px, 14 lighter px, world box [-53, 111, -49, 116]; 3 shared edge px, 19 sampled px, worst pair transmission 0.665129; 13 pair(s) have a lighter run
+[check]   BOUNDARY_COLOUR_STEP: SKIP — not measured, not a pass: no requirements file declares boundary_colour; declare {"boundary_colour": {"max_step_excess": <0-255>}} in the --requirements file (config.requirements under build) to hold every part boundary of the setup and every idle frame to the rig's own pieces
+[check]   BEHIND_PART_SEAMS: SKIP — HOLE: no requirements.behind_seams declares an authored threshold T; not measured, never a pass
+[check]   gate: rig-play green (cli_core.ts, rigc's own validator)
+[check]   wrote runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/gate_spine-html.txt, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/build-report.json, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/contact.png, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/motion_heat.png, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/check.json, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/extremes/, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/build/, runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/idle_frames/
+[check] check: PASS; 11 of 20 bar(s) measured, 9 skipped (FEET_STAY_LEVEL, LIMB_ONE_BONE, SEAM_OVER_RANGE, ART_JOINT_DISTANCE, CUT_JOINT_MATERIAL, SETUP_MATCHES_PAINTING, BOUNDARY_COLOUR_STEP, BEHIND_PART_SEAMS, SEAM_OVER_MOTION)
+build: PASS — the packed atlas is the artifact; parts/ and rig/ are the intermediates it was made from
+  pack: skeleton.png 517x1348, 22 region(s), 92.9% covered, padding 2, page edges free, shape polygon; page opaque 44.8% (alpha > 0) — spineboy yardstick 1024x256, 40 region(s), 45.8% opaque (alpha > 0), a reference and not a bar
+  runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/build/skeleton.json
+  runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/build/skeleton.atlas
+  runs/2026-12-30-gemini-4-carbon-medium-03-correct/out/check/build/skeleton.png
