@@ -1,0 +1,108 @@
+{
+  "task": "02-move",
+  "pins": {
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
+  },
+  "graderSHA256": "0f9277da7f08ea8e1ebe0c6f4aaf6006e3a81a511542e3e59ad24d1a87c55e12",
+  "resultSHA256": "589f502199c65d848f736ae81df18e6bbbe1662c5597289745c2b58fd9a09218",
+  "inputs": {
+    "animations.json": "f3351d76d69e217684d4fe9ce2750e38cb03875427f805cc80960752f1b75aaa",
+    "config.json": "cfdf527d407006b6c6fc6a26f57ae9794527213f96f2bab513a0342381e78dda"
+  },
+  "orderedHash": "SHA-256 of concatenated native PNG bytes in frame order",
+  "renders": {
+    "curious_tilt": {
+      "dir": "curious_tilt",
+      "animation": "curious_tilt",
+      "fps": 12,
+      "sampled": 25,
+      "written": 25,
+      "stride": 1,
+      "duration": 2,
+      "physics": {
+        "stepped": 14,
+        "fps": 12
+      },
+      "viewport": {
+        "x": -349.9997247031321,
+        "y": 32.00499698960826,
+        "width": 718.9015920152017,
+        "height": 1187.8650812805765,
+        "scale": 0.21551269082177205,
+        "pixelWidth": 155,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "b3d024df74a22e5418fa550807e118edfd16e3e62e65899cffc7cdd86a6c8bf0",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation curious_tilt --fps 12 --max 256 --out pics/curious_tilt"
+    },
+    "idle": {
+      "dir": "idle",
+      "animation": "idle",
+      "fps": 12,
+      "sampled": 41,
+      "written": 41,
+      "stride": 1,
+      "duration": 3.333333333333333,
+      "physics": {
+        "stepped": 14,
+        "fps": 12
+      },
+      "viewport": {
+        "x": -349.9997247031321,
+        "y": 32.00499698960826,
+        "width": 718.9015920152017,
+        "height": 1187.8650812805765,
+        "scale": 0.21551269082177205,
+        "pixelWidth": 155,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "bf5fff503ffd282bdd4ea3ae6fde905ed7b00dfd47e5f2515acbf8272b68cab0",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation idle --fps 12 --max 256 --out pics/idle"
+    }
+  },
+  "sheets": {
+    "02-move-curious_tilt-contact.png": {
+      "track": "curious_tilt",
+      "indices": [
+        0,
+        3,
+        7,
+        10,
+        14,
+        17,
+        21,
+        24
+      ],
+      "columns": 4,
+      "sha256": "291cdc7dc7522f54a73c33a18ce01d7e3b93d06cbfc261986b7e2b11834f187a"
+    },
+    "02-move-idle-contact.png": {
+      "track": "idle",
+      "indices": [
+        0,
+        4,
+        7,
+        11,
+        15,
+        18,
+        22,
+        25,
+        29,
+        33,
+        36,
+        40
+      ],
+      "columns": 4,
+      "sha256": "a88f44434603ec1763d1f83555d1a45efc65ae5eec42ff67bbb44fab793a0de4"
+    }
+  },
+  "command": "python3 grade.py inputs80/2026-12-30-gemini-4-neon-high-02-move",
+  "inputManifestSHA256": "cce95a11f53ed46574ebfbce5ddc6ab5c27ab7347921848faf94ca9504931805",
+  "frameArchiveSHA256": "04610325327846747de31718c51e18cb21948f31ec5b4bc209685d911013ccc1",
+  "renderScriptSHA256": "f184314f82d941a6c70a082dbc865e56f1d4c76a2ed6f57f9f5751c6af8f692c"
+}

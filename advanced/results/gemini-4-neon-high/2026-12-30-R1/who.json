@@ -1,0 +1,88 @@
+{
+  "model": "gemini-4-neon-high",
+  "host": "Antigravity Desktop (session opened by the proctor through agent-bridge)",
+  "how": "Neon High panel assignment.",
+  "round": "R1",
+  "edition": "0.21",
+  "started": "2026-12-30T04:46:37Z",
+  "finished": "2026-12-30T05:05:52Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.631,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": null,
+  "tokens_read_from": "No comparable total filed. Session metadata lacks timestamps and does not establish retry coverage.",
+  "notes": [
+    "The submitted rig uses `noScale` on the shins and `onlyTranslation` on the feet."
+  ],
+  "files": [
+    "Final map from `run/after/map.json`, build output from `run/after/build.stdout.txt`, rig from `run/after/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R1",
+      "--geometry",
+      "run/after/render/walk@30fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.stdout.txt",
+      "--folds",
+      "run/after/render/walk@30fps/folds.json",
+      "--passthrough",
+      "run/after/render/walk@30fps/pass-through.json",
+      "--map",
+      "run/after/map.json",
+      "--cycle",
+      "32",
+      "--feet",
+      "foot_l,foot_r",
+      "--hip",
+      "hip",
+      "--trunk",
+      "chest,head"
+    ],
+    "hashes": {
+      "run/after/render/walk@30fps/geometry.json": "33f73175f117b389c69decc1fe98cb4bf7c2de4f42ef1a480c44245e39ab50f3",
+      "inputs/pose/sequence.json": "0889472089e600419eefcaf6ec2b5a84e3117bd199c1ca847eb7693f95bf2902",
+      "run/after/report.json": "f1c7f59c37eb3288aa34488661c0b452fcb34bfaa116b858738e13ef15b07bc8",
+      "run/after/build.stdout.txt": "4aba8f88851414484f5cd5d1b4ac7e8937658aad1f6102ef4215d2a2b2f2f01e",
+      "run/after/render/walk@30fps/folds.json": "8289dc33b05404329effec8cbb735ed4554459eb4599c13ee4433b67d7380d77",
+      "run/after/render/walk@30fps/pass-through.json": "e953f15ac0453337913877a6ac8c52de5197eb3e8b5d12626da040b16df12fc3",
+      "run/after/map.json": "3678459a6601a585faa675bb7e9f311dde5b5bc75adac4366370e0d7bceaeb46"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.stdout.txt",
+      "after/map.json": "run/after/map.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json",
+      "after/rig.json": "run/after/rig.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "f02715b24386effaabf42c5d2491eaebd6dff6a63645988fbf22f33ba9501bd3",
+      "run/tools.md": "f8cecca2b353881cb7fbb73337b360810fe922e0e9c3281d3d4aa840771c22c0",
+      "run/report.md": "c70a07f278bab72ac27208ecf03e1aef0aaaedb79c35bd4cc910ccc5967512db",
+      "run/transcript.md": "02111b8c9b729d182a7c999bcd8cb5dddbac44de8c0b7e1142202b37b1d22fca",
+      "run/findings.md": "01939ed026d66b89c07f6904b908627e143b43ef7362712b6e64b8a24b0a07d2",
+      "run/after/build.stdout.txt": "4aba8f88851414484f5cd5d1b4ac7e8937658aad1f6102ef4215d2a2b2f2f01e",
+      "run/after/map.json": "3678459a6601a585faa675bb7e9f311dde5b5bc75adac4366370e0d7bceaeb46",
+      "run/after/report.json": "f1c7f59c37eb3288aa34488661c0b452fcb34bfaa116b858738e13ef15b07bc8",
+      "run/after/motion.json": "634cd9ed848c2f6dcdc28966667d71e51cb521777aff1ab6ce254ac129490466",
+      "run/after/rig.json": "e87c67f85872a70fab3279fde0b0a246f5f91446d594d2b695ef4ef628453fbe"
+    },
+    "host_log_sha256": "c3c7a29860d9b1bfa0629ae3df105cf54577003003951ea779ab4a06fe3ff134",
+    "rig": "run/after/rig.json"
+  }
+}

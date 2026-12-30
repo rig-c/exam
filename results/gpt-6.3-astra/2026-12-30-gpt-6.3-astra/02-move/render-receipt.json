@@ -1,0 +1,108 @@
+{
+  "task": "02-move",
+  "pins": {
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
+  },
+  "graderSHA256": "0f9277da7f08ea8e1ebe0c6f4aaf6006e3a81a511542e3e59ad24d1a87c55e12",
+  "resultSHA256": "954ec64a4d0f863b416b8d4759a22d4caed20300944d8160338e61d4c80ca162",
+  "inputs": {
+    "config.json": "febe9c639dc050ff78b7cf7770c83d5c377c42b257b7d6e9584462150791c58f",
+    "glance.json": "ea2b730eeea0c92f899bd928a87b4eb627e122102304cd498311f5a244953f09"
+  },
+  "orderedHash": "SHA-256 of concatenated native PNG bytes in frame order",
+  "renders": {
+    "glance": {
+      "dir": "glance",
+      "animation": "glance",
+      "fps": 12,
+      "sampled": 25,
+      "written": 25,
+      "stride": 1,
+      "duration": 2,
+      "physics": {
+        "stepped": 6,
+        "fps": 12
+      },
+      "viewport": {
+        "x": -350.07057258560644,
+        "y": 31.934149107133912,
+        "width": 713.784640840871,
+        "height": 1189.7779741073841,
+        "scale": 0.21516619535007006,
+        "pixelWidth": 154,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "139d7c466388bd6e1e59ba4cf50efa10c8c7e9bbd8c9dd5024647e576d3ac0bb",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation glance --fps 12 --max 256 --out pics/glance"
+    },
+    "idle": {
+      "dir": "idle",
+      "animation": "idle",
+      "fps": 12,
+      "sampled": 41,
+      "written": 41,
+      "stride": 1,
+      "duration": 3.333333333333333,
+      "physics": {
+        "stepped": 6,
+        "fps": 12
+      },
+      "viewport": {
+        "x": -350.07057258560644,
+        "y": 31.934149107133912,
+        "width": 713.784640840871,
+        "height": 1189.7779741073841,
+        "scale": 0.21516619535007006,
+        "pixelWidth": 154,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "cf3aa531efa981e3ac060036b0b088a2e9e73e926e63114912d55cd8193404ae",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation idle --fps 12 --max 256 --out pics/idle"
+    }
+  },
+  "sheets": {
+    "02-move-glance-contact.png": {
+      "track": "glance",
+      "indices": [
+        0,
+        3,
+        7,
+        10,
+        14,
+        17,
+        21,
+        24
+      ],
+      "columns": 4,
+      "sha256": "006492fadc045e09bcb097d412001b979156083f7fb4ca37d2b958f6f4431bea"
+    },
+    "02-move-idle-contact.png": {
+      "track": "idle",
+      "indices": [
+        0,
+        4,
+        7,
+        11,
+        15,
+        18,
+        22,
+        25,
+        29,
+        33,
+        36,
+        40
+      ],
+      "columns": 4,
+      "sha256": "7536f66311cb09b9dec15c8ed7d8ba0a404e305d8f2b6e80ea7c6110d2d3841d"
+    }
+  },
+  "command": "python3 grade.py inputs80/2026-12-30-gpt-6.3-astra-02-move",
+  "inputManifestSHA256": "8a27f81fb7487825ea57b673791837ca27c88c57c4dc1d4ae3d5870dab682e59",
+  "frameArchiveSHA256": "e3858acce949c3029b30cc01b34be61dba8541b6d83624df6523351ba148fca3",
+  "renderScriptSHA256": "247890f4e520f35525fb0a23a67e68940f108d2586eafa8cd40c00c394bb7c26"
+}

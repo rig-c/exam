@@ -1,0 +1,2 @@
+Evidence order is stick, default, corrected. PNG indices match the source at 30 fps. Each render fits its own viewport. Compare relative heights, not absolute pixel rows across panels.
+Frames 0 and 16 show opposite phases. At 165 the lifted right boot looks compressed (minimum shin scale .451), while the baseline leaves both boots low. At 183 the baseline has its worst floor error, 203 tests double contact and 221 the smallest qualifying corrected lift. Crossing legs can occlude one another. No original film or detector comparison was available.

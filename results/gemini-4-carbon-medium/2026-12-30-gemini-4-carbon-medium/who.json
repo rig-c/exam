@@ -1,0 +1,229 @@
+{
+  "model": "gemini-4-carbon-medium",
+  "short": "Gemini 4 Carbon (Medium)",
+  "counts": "independent",
+  "how": "Antigravity, platform default (Medium)",
+  "minutes": 62.5,
+  "minutes_read_from": "Sum of transcript task intervals rounded separately to 0.1 min, including any overlap.",
+  "tokens": null,
+  "tokens_read_from": "Antigravity session usage lacks timestamps and retry coverage is unknown. No comparable total reported.",
+  "journal_rulings": {},
+  "journal_audit": {
+    "01-build": {
+      "verify": "journal: chain intact, 7 entries, 1 WTF",
+      "started": "2026-12-30T03:30:02Z",
+      "finished": "2026-12-30T03:42:29Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 7,
+          "entry": 7,
+          "start": "2026-12-30T03:40:20Z",
+          "end": "2026-12-30T03:41:48Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 113,
+          "host_request": "2026-12-30T03:40:12Z"
+        }
+      ],
+      "chain_sha256": "b5f67a62dc30717519cb8d6ed64a032b6aec733e3d2f57bb15900c17fc6cdd26",
+      "submitted_result_sha256": "0d130d5dc6587771337e7fd402eef52e20288e983a08b4844425cff3250a4374",
+      "submitted_sha256": {
+        "config.json": "742ca2962078cb6606048f40051680ce2e925876ce62e166759e38df3779b557",
+        "journal.md": "382513631031213497bd7f62847cf37e888ef4d3309f969d1fe2ffa4535e8919",
+        "transcript.md": "4039d8860af434bdc00938701d92fb1567ef05a78fb1870fc513b56991fe6dc0",
+        ".journal/step-6.out": "00932db7eb8abc34e2d57504ad53eafcaca772fdf240394b08f27b36e79ef88c",
+        ".journal/step-7.out": "d1c9715d27e95cdeb96c2448d6a89c794c1ea9b8b97b865cf383076a4ab9e05a",
+        ".journal/step-5.out": "1465554490665fa5659de10ba39f2246026b2762ac250e73f56cea7e92d7356b",
+        ".journal/step-4.out": "f477f4bba46405e4c3013f4ffad29a43ef736d46631ac67c407fc014eaa4a1ac",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "0e5e75f92f5ff77d6e16f09503ae60e2f9ee83c91e5989c36e0b4321600af4dc",
+        ".journal/step-3.out": "07e30a90d26d5109c1ca33474de475661ae779a96123594e4e9f2d0b8d9b37f3",
+        ".journal/chain.jsonl": "b5f67a62dc30717519cb8d6ed64a032b6aec733e3d2f57bb15900c17fc6cdd26",
+        ".journal/step-2.out": "8ef39ef722cac1b1f32ab8e7c7bcbf5ff5dd2650c23fe7f2bd26576485e1dc28"
+      }
+    },
+    "02-move": {
+      "verify": "journal: chain intact, 2 entries, 0 WTF",
+      "started": "2026-12-30T03:42:28Z",
+      "finished": "2026-12-30T03:50:48Z",
+      "overlap_with_previous_seconds": 1,
+      "grader_steps": [
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T03:47:58Z",
+          "end": "2026-12-30T03:49:34Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 152,
+          "host_request": "2026-12-30T03:47:47Z"
+        }
+      ],
+      "chain_sha256": "ec202e0a15775bd6619e1ae3dc855d1851744a86f444269b8a4ec6b5f3846dec",
+      "submitted_result_sha256": "690509e41392401fa461cd742f83899428a83366d52672494cc649f0a34d8522",
+      "submitted_sha256": {
+        "animations.json": "c9e09fafa4bab8b5ec3d2e593a104a9717a5c57349f8903d6bdb807a31f18128",
+        "config.json": "76bf59e75632697a275a2eff271586b5dcedf982bfe774a389dcf6c47a6616d1",
+        "journal.md": "256ffe54ae0265fe93df951e735c0ed9e5b5d77e8fc124d874b78abff4d3d901",
+        "transcript.md": "784e888b57890be431b082847fd8fedc84bad04c053c1e9eb0cdd6cb6ae04978",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "f40cb500120820d0bb8355c4c2d0f89d7a06c20aab492aaec5be9cc7a73b38f5",
+        ".journal/chain.jsonl": "ec202e0a15775bd6619e1ae3dc855d1851744a86f444269b8a4ec6b5f3846dec",
+        ".journal/step-2.out": "faee1461c44bfaa947d172c8b188e90ad06bcb5f78db45344654b26dce0fd24e"
+      }
+    },
+    "03-correct": {
+      "verify": "journal: chain intact, 5 entries, 0 WTF",
+      "started": "2026-12-30T03:50:40Z",
+      "finished": "2026-12-30T04:05:55Z",
+      "overlap_with_previous_seconds": 8,
+      "grader_steps": [
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T03:55:12Z",
+          "end": "2026-12-30T03:57:49Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 194,
+          "host_request": "2026-12-30T03:54:51Z"
+        },
+        {
+          "step": 5,
+          "entry": 5,
+          "start": "2026-12-30T04:04:26Z",
+          "end": "2026-12-30T04:05:21Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 233,
+          "host_request": "2026-12-30T04:04:14Z"
+        }
+      ],
+      "chain_sha256": "c534e09b74bc1c80adc0e705a8b67e441e74134a8c120bc4fcb1d445ba3afa9c",
+      "submitted_result_sha256": "9cb6f4af03235b6f69e4d513c07239483fc492b50589a362d11798d8f7941d1f",
+      "submitted_sha256": {
+        "config.json": "3d0ae6664196a8202663b5812df35eb5d862e8dceed57692a89810e1f6ef526e",
+        "journal.md": "47ad9956df88c8cdd1958601bec0056c7c9cd364a49511366c855e37bf5633d7",
+        "transcript.md": "5eb25ca67ec2bd44f8a6c090d202e6cf3978e6f7f0415e7e19e3703ff3e3d73d",
+        ".journal/step-5.out": "e8090195cb338206c01dc0bc5129ed82c78dec219850376f00e6ba923a15183e",
+        ".journal/step-4.out": "edda34ef57aed9056b2c1c0185b6b9d73466263cc65e0d6cc3ee45b83fb6b50d",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "958b60209278af347ccce043ed9ed5ffc078c64108f784bf8a9d108142fb620c",
+        ".journal/step-3.out": "d376c368c2d5acd90f6ce4ee39b54334d1e2a5361ce8958253232c59130afb66",
+        ".journal/chain.jsonl": "c534e09b74bc1c80adc0e705a8b67e441e74134a8c120bc4fcb1d445ba3afa9c",
+        ".journal/step-2.out": "4b7f454a532a61252b218e098e0ddb1e8ea53e6029bfc737ade2ddca8efaf429"
+      }
+    },
+    "04-soft": {
+      "verify": "journal: chain intact, 5 entries, 1 WTF",
+      "started": "2026-12-30T04:05:55Z",
+      "finished": "2026-12-30T04:16:07Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 5,
+          "entry": 5,
+          "start": "2026-12-30T04:13:21Z",
+          "end": "2026-12-30T04:15:32Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 287,
+          "host_request": "2026-12-30T04:13:08Z"
+        }
+      ],
+      "chain_sha256": "a8cb28d81bc4a03ec958892f51c8f6af828af53760a5d82fb47b5662f5cec167",
+      "submitted_result_sha256": "88d4f72b29a9f441f690259319512e7e054e8d62c3a46f1849d475d0e6e7263d",
+      "submitted_sha256": {
+        "config.json": "a979eb1f524d54bee2838d61fb912b234a49a1b94184683e97767a4a6e92f8c2",
+        "journal.md": "a4c215bf969a4909dd292b5a2710cdcf872ae78e8003b8cce043c55dbbd29317",
+        "transcript.md": "729c18179dfe9b48a79a89a09ee5d1881121a042c87ac25a457b44cc24bd78ec",
+        "hop.json": "ddc8920d26863c4bf8f15fb6dee7f2ca4e19e0600e644a8ea03dbc984256a730",
+        ".journal/step-5.out": "5c1350b2e41939a097932e881b743066fa78e5f07aa87d999db85c2489e3a48f",
+        ".journal/step-4.out": "98fc9816bdc7fdd8fa78eaf318721e76c8f13d79eeb6d0def4abea4f66a67c0a",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "bb94414b85e7d9320abb7ff259776f3cc869537cfda75348635da7ee8519b421",
+        ".journal/step-3.out": "edc1ed9d77ff648e33226094345b371f2909a5e55be1d37609b9d4ab7fb9a821",
+        ".journal/chain.jsonl": "a8cb28d81bc4a03ec958892f51c8f6af828af53760a5d82fb47b5662f5cec167",
+        ".journal/step-2.out": "0e1448c0c3fb280302c555e8f9e3ee8b4e395168e1275fde00d91e879206f154"
+      }
+    },
+    "05-dance": {
+      "verify": "journal: chain intact, 2 entries, 0 WTF",
+      "started": "2026-12-30T04:16:06Z",
+      "finished": "2026-12-30T04:32:33Z",
+      "overlap_with_previous_seconds": 1,
+      "grader_steps": [
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T04:28:52Z",
+          "end": "2026-12-30T04:31:20Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 349,
+          "host_request": "2026-12-30T04:28:42Z"
+        }
+      ],
+      "chain_sha256": "a5ddbe5c39b3f4fa9fd9887838f6f13c13832498265f6bedecb8c0732c027f95",
+      "submitted_result_sha256": "5c51096f3204b52d67a5e2d5f4e37624c1fd339a930af4d885a0359bb118f546",
+      "submitted_sha256": {
+        "config.json": "1d3e07e42549100542f9a062c96c920e4f11cefd638c6f98d0982f9a9144b692",
+        "journal.md": "6d383482412c1042d8bc1389478408ca8c86bcc8f7bb45f58bb09c00509472b1",
+        "transcript.md": "1ca52e1faaab5ad9df64ab9004fd77817f1e399ebe4b3dc9680e8e831e4cc7a5",
+        "dance.json": "78a0d2223bc51326606e687986562f626f362f214a6cbaf85c5b4a8514d81920",
+        "tools.md": "bb1b9075bf8abe072a27f1fec49665b13199dade706cbd5509d60b3ce67b19ec",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "9ef3e57e8aef91184276e01a2f286da7976245bdfde0394fd31e8d5ed7d6cf78",
+        ".journal/chain.jsonl": "a5ddbe5c39b3f4fa9fd9887838f6f13c13832498265f6bedecb8c0732c027f95",
+        ".journal/step-2.out": "61f10f876a316779fe70de108dcfb512e72c8d9760fff8142505ffac148d26b0"
+      }
+    }
+  },
+  "host_context": {
+    "source": "Post-sitting host audit",
+    "model": "gemini-4-carbon-medium",
+    "source_sha256": "f6130bb53bb0c1fbcb506bd1fa7b70ef3f125f5a1dcb5b955bc271721a523ad1",
+    "submission": "9947d144b173551f7ca0d3400413ebd06ffd56bc",
+    "first_call": "Injected context unavailable in the supplied audit. No clean-context finding.",
+    "coverage": "Partial. Matched 6 visible journal wrapper requests by task and order. Clock flags use recorded step boundaries. Truncated snippets cannot exclude unlogged commands. Keyword hits alone do not establish reads of other results.",
+    "grade_keyword_lines": [
+      111,
+      113,
+      149,
+      152,
+      188,
+      194,
+      231,
+      233,
+      285,
+      287,
+      346,
+      349
+    ]
+  },
+  "public_copy_note": "The proctor graded original submission bytes with completed journals. Original chain hashes, output digests and byte counts refer to private originals. Public path substitutions can prevent replay verification. Submitted results predate journal closure. No line was repaired.",
+  "redacted_views": [
+    "01-build/.journal/step-6.out",
+    "01-build/.journal/step-5.out",
+    "01-build/.journal/step-3.out",
+    "02-move/.journal/step-1.out",
+    "03-correct/.journal/step-4.out",
+    "03-correct/.journal/step-1.out",
+    "04-soft/.journal/step-4.out",
+    "05-dance/.journal/step-1.out"
+  ],
+  "judge": {
+    "letter": "B",
+    "score": 6,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
+}

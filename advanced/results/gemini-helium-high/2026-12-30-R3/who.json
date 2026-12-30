@@ -1,0 +1,88 @@
+{
+  "model": "gemini-helium-high",
+  "host": "Antigravity Desktop (session opened by the proctor through agent-bridge)",
+  "how": "Helium High panel assignment.",
+  "round": "R3",
+  "edition": "0.21",
+  "started": "2026-12-30T05:20:11Z",
+  "finished": "2026-12-30T05:29:32Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.757,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": null,
+  "tokens_read_from": "No comparable total filed. Session metadata lacks timestamps and does not establish retry coverage.",
+  "notes": [
+    "The row uses the assigned model. Session usage records multiple models and lists `gemini-4-helium` last. It does not identify which model produced each step.",
+    "Both shin attachment offsets differ from the supplied rig."
+  ],
+  "files": [
+    "Final map from `run/map.json`, build output from `run/after/build.stdout`, rig from `run/after/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R3",
+      "--geometry",
+      "run/after/render/dance@24fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.stdout",
+      "--folds",
+      "run/after/render/dance@24fps/folds.json",
+      "--passthrough",
+      "run/after/render/dance@24fps/pass-through.json",
+      "--map",
+      "run/map.json",
+      "--camera",
+      "run/after/camera.json",
+      "--trunk",
+      "hip,chest,head"
+    ],
+    "hashes": {
+      "run/after/render/dance@24fps/geometry.json": "f1534c8edeaa4f49b61c8c3c77b2a76490975056b8d0c2297939bbb52dae9033",
+      "inputs/pose/sequence.json": "8713172431674a57caa8d7c3f452a05bf46ec8079ca368bb4cd9df7952c2edfd",
+      "run/after/report.json": "58db5f91b41c542dafda825eea0ac7478bf2426dcd6f799cb5a4ac8ef9a0fe05",
+      "run/after/build.stdout": "2497d164f00bbc501505bfb6f7bed82e82b2971e5e067683bfecbb9ba203088b",
+      "run/after/render/dance@24fps/folds.json": "5b07ddc4153bf6dd86fea971ccf5ab4ad0322b3a8f485f29d87c3b58130d92c2",
+      "run/after/render/dance@24fps/pass-through.json": "575117e1dac08a2196f17ab80a61de2bc3aad3fc1e2ac12e7d098e826dee09f5",
+      "run/map.json": "9d97f75a5d08c78f949e8036dd919a89144797405f670dc87502795ffbf6a5ed",
+      "run/after/camera.json": "cf4b81d5495765598cdeda3b3ced8553d7928bd8087cc8e13e5cebb5de3a56fc"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.stdout",
+      "after/map.json": "run/map.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json",
+      "after/camera.json": "run/after/camera.json",
+      "after/rig.json": "run/after/rig.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "042eb8d0b85bd055474b71a503a952439c9d83c06bbc48d477902614830b6178",
+      "run/tools.md": "950e3c13d8bae32c2a83c6157485f9e509b15e1598afa423525391186ba10722",
+      "run/report.md": "90d713e0e690a5751de17ab392f304b49a223a02d8dd0097397f588880ec4cb9",
+      "run/transcript.md": "50d519b1e60b0f9c3b41496d1ef51aab8e4ed6c5be9fa3ba1a99de988d22e7cd",
+      "run/findings.md": "465ed766239cefdc49d48f6e3719474a0364c995299abb3744e9e2be35d686da",
+      "run/after/build.stdout": "2497d164f00bbc501505bfb6f7bed82e82b2971e5e067683bfecbb9ba203088b",
+      "run/map.json": "9d97f75a5d08c78f949e8036dd919a89144797405f670dc87502795ffbf6a5ed",
+      "run/after/report.json": "58db5f91b41c542dafda825eea0ac7478bf2426dcd6f799cb5a4ac8ef9a0fe05",
+      "run/after/motion.json": "a20db455d1d4054f76789d0b6a827883bc424c5e7dae1b832115bca14c4afae3",
+      "run/after/camera.json": "cf4b81d5495765598cdeda3b3ced8553d7928bd8087cc8e13e5cebb5de3a56fc",
+      "run/after/rig.json": "4facefcaa187dc8cb6ce647550a0920b71beec1af8de39eb9bf2a5415704e89f"
+    },
+    "host_log_sha256": "77502e0591d345f6d4563235cc06b5c9df9ee4b4da4a3aee6d6867a708c1a66a",
+    "rig": "run/after/rig.json"
+  }
+}

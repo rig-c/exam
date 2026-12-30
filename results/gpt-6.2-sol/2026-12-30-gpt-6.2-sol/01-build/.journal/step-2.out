@@ -1,0 +1,321 @@
+rig-parts assemble: 22 part(s) on a 832x1216 rig (0.5 rig px per source px), seam rule near-white, projection rule visible
+painting edges: 52085 edge px resolved from the painting (4880 against the two reference colours where the window's far sides overlap), 37173 part px changed; left as they were: 790 under a part the two-layer model does not carry, 1373 where the painting draws no edge (contrast below 40), 0 kept, feathered, a patch or a turn's moving pair, 0 with no behind pixel in the window; 1040 part px not written so a part's art keeps its pieces
+painting owner: owner-a/raw-plan-alpha>=128; 21 clean-fallback part px held by piece preservation
+PAINTING_EDGE_COVERAGE_TRANSFER: 2346 native rig px; membership in painting_allocation.json
+  painting owner refused: no-owner, 153 edge px
+  painting owner refused: no-supported-receiver, 248 edge px
+  painting owner refused: piece-guard-allocation-held, 1 edge px
+EDGE_PAIR_RESIDUAL: 23 of 231 pairs measured, 190 skipped, 18 unavailable; 8 candidate px, 355 unassigned error px; painting ownership unproven; report only
+EDGE_PAIR_RESIDUAL: front "handwear_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "handwear_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "handwear_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "legwear", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "legwear", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "legwear", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "shoes", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "shoes", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "shoes", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "shoes", back "legwear" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "neck", back "hair_back" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "neck", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "neck", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "neck", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "neck", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "legwear" measured; residual px 1, box [389, 630, 1, 1], back pixels 1
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "bottomwear", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "topwear", back "hair_back" measured; residual px 2, box [403, 249, 4, 2], back pixels 2
+EDGE_PAIR_RESIDUAL: front "topwear", back "handwear_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "topwear", back "handwear_r" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "topwear", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "topwear", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "topwear", back "neck" measured; residual px 1, box [454, 259, 1, 1], back pixels 1
+EDGE_PAIR_RESIDUAL: front "topwear", back "bottomwear" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "hairpin", back "hair_back" unavailable; residual px unavailable, box [418, 72, 3, 2], back pixels 3; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hairpin", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hairpin", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "ear_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_r", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "ear_l", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "ear_l", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "hair_back" measured; residual px 1, box [451, 222, 1, 1], back pixels 1
+EDGE_PAIR_RESIDUAL: front "face", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "neck" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "face", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "face", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "face", back "ear_r" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "face", back "ear_l" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_r", back "face" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "face" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "eyewhite_l", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "mouth", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "neck" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "mouth", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "face" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "mouth", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "mouth", back "eyewhite_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "iris_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "face" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "iris_r", back "eyewhite_r" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "iris_r", back "eyewhite_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_r", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "iris_l", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "face" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "iris_l", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "eyewhite_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "iris_l", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "iris_l", back "iris_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "brow_l", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "face" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "brow_l", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "eyewhite_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "iris_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_l", back "iris_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "lash_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "face" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "lash_r", back "eyewhite_r" unavailable; residual px unavailable, box [390, 178, 1, 1], back pixels 1; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "lash_r", back "eyewhite_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "iris_r" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "lash_r", back "iris_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_r", back "brow_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "brow_r", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "face" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "brow_r", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "eyewhite_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "iris_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "iris_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "brow_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "brow_r", back "lash_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "hair_back" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "lash_l", back "handwear_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "handwear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "topwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "hairpin" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "ear_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "ear_l" skip; residual px 0, box none, back pixels 0; skipped no exposed front/back boundary
+EDGE_PAIR_RESIDUAL: front "lash_l", back "face" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "lash_l", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "eyewhite_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "lash_l", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "iris_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "iris_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "lash_l", back "brow_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "lash_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "lash_l", back "brow_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "hair_back" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "handwear_l" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "handwear_r" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "legwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "shoes" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "neck" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "bottomwear" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "topwear" measured; residual px 3, box [379, 273, 101, 19], back pixels 3
+EDGE_PAIR_RESIDUAL: front "hair_front", back "hairpin" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "ear_r" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "ear_l" unavailable; residual px unavailable, box none, back pixels 0; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "face" unavailable; residual px unavailable, box [388, 150, 73, 49], back pixels 4; unavailable residual component includes partial-alpha or additional foreground contribution
+EDGE_PAIR_RESIDUAL: front "hair_front", back "eyewhite_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "eyewhite_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "hair_front", back "mouth" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "iris_r" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "iris_l" skip; residual px 0, box none, back pixels 0; skipped no alpha overlap above the existing owner floor
+EDGE_PAIR_RESIDUAL: front "hair_front", back "brow_l" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "hair_front", back "lash_r" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "hair_front", back "brow_r" measured; residual px 0, box none, back pixels 0
+EDGE_PAIR_RESIDUAL: front "hair_front", back "lash_l" measured; residual px 0, box none, back pixels 0
+  hair_back   head:back hair   173x417   @ 338,  49 op= 35262 vis=  3416 src=  1149/  1924 unproj= 2267 drift=    0 (0.0% of core) merged=14454 seam=4
+  handwear_l  full:handwear-l  246x283   @ 478, 265 op= 16071 vis= 13166 src=  9105/ 10884 unproj= 4061 drift=   14 (0.1% of core) merged=0 seam=0
+  handwear_r  full:handwear-r  255x273   @ 120, 267 op= 15518 vis= 13208 src=  9368/ 11052 unproj= 3840 drift=   31 (0.3% of core) merged=0 seam=1
+  legwear     full:legwear     314x541   @ 277, 518 op= 70484 vis= 49352 src= 42541/ 45290 unproj= 6811 drift=    7 (0.0% of core) merged=0 seam=0
+  shoes       full:footwear    374x129   @ 259,1006 op= 12994 vis= 12994 src= 10598/ 11642 unproj= 2396 drift=   52 (0.4% of core) merged=0 seam=0
+  neck        head:neck        65x65     @ 397, 212 op=  2742 vis=  1943 src=  1596/  1706 unproj=  347 drift=   73 (4.3% of core) merged=0 seam=0
+  bottomwear  full:bottomwear  270x219   @ 269, 417 op= 41571 vis= 40726 src= 37808/ 39339 unproj= 2918 drift=    0 (0.0% of core) merged=0 seam=0
+  topwear     full:topwear     178x190   @ 338, 246 op= 26983 vis= 26178 src= 22484/ 24336 unproj= 3694 drift= 1196 (4.9% of core) merged=0 seam=455
+  hairpin     full:headwear    134x89    @ 348,  63 op=  1221 vis=   439 src=    11/    57 unproj=  428 drift=    9 (15.8% of core) merged=0 seam=8
+  ear_r       head:ears-r      30x32     @ 364, 182 op=   648 vis=    74 src=     0/     2 unproj=   74 drift=    0 (0.0% of core) merged=0 seam=0
+  ear_l       head:ears-l      30x36     @ 458, 168 op=   712 vis=    79 src=     0/     0 unproj=   79 drift=    0 (no core) merged=0 seam=0
+  face        head:face        105x124   @ 370, 114 op=  9831 vis=  5291 src=  3347/  3933 unproj= 1944 drift=   85 (2.2% of core) merged=0 seam=4
+  eyewhite_r  head:eyewhite-r  26x16     @ 382, 173 op=   278 vis=   138 src=     5/    22 unproj=  133 drift=    0 (0.0% of core) merged=0 seam=0
+  eyewhite_l  head:eyewhite-l  29x13     @ 439, 170 op=   257 vis=   140 src=    14/    31 unproj=  126 drift=    0 (0.0% of core) merged=0 seam=0
+  mouth       head:mouth       24x7      @ 415, 209 op=    54 vis=    54 src=     5/    18 unproj=   49 drift=    0 (0.0% of core) merged=0 seam=0
+  iris_r      head:irides-r    15x14     @ 392, 174 op=   153 vis=   152 src=    25/    94 unproj=  127 drift=    0 (0.0% of core) merged=0 seam=0
+  iris_l      head:irides-l    15x12     @ 442, 169 op=   152 vis=   123 src=     9/    65 unproj=  114 drift=    2 (3.1% of core) merged=0 seam=0
+  brow_l      head:eyebrow-l   31x5      @ 433, 152 op=    25 vis=    10 src=     0/     0 unproj=   10 drift=    0 (no core) merged=0 seam=0
+  lash_r      head:eyelash-r   31x19     @ 377, 170 op=   120 vis=   111 src=     4/    25 unproj=  107 drift=    0 (0.0% of core) merged=0 seam=0
+  brow_r      head:eyebrow-r   33x12     @ 379, 153 op=    67 vis=    34 src=     0/     0 unproj=   34 drift=    0 (no core) merged=0 seam=0
+  lash_l      head:eyelash-l   36x17     @ 438, 166 op=   178 vis=   153 src=     8/    71 unproj=  145 drift=    0 (0.0% of core) merged=0 seam=0
+  hair_front  head:front hair  157x257   @ 349,  80 op= 12830 vis= 12830 src=  9367/ 11143 unproj= 3346 drift=   64 (0.6% of core) merged=1271 seam=0
+  provenance: part "hair_back" (head:back hair) opaque 35262 = unchanged layer 17826 + hand 0 + automatic 17436; edits none; stages sourceProjection 1141, extend 14454, seamOverride 4, ghostCleanup 73, paintingEdge 1764
+  provenance: part "handwear_l" (full:handwear-l) opaque 16071 = unchanged layer 3207 + hand 0 + automatic 12864; edits none; stages sourceProjection 9027, ghostCleanup 32, paintingEdge 3805
+  provenance: part "handwear_r" (full:handwear-r) opaque 15518 = unchanged layer 2572 + hand 0 + automatic 12946; edits none; stages sourceProjection 9298, seamOverride 1, ghostCleanup 55, paintingEdge 3592
+  provenance: part "legwear" (full:legwear) opaque 70484 = unchanged layer 21568 + hand 0 + automatic 48916; edits none; stages sourceProjection 42507, ghostCleanup 250, paintingEdge 6159
+  provenance: part "shoes" (full:footwear) opaque 12994 = unchanged layer 225 + hand 0 + automatic 12769; edits none; stages sourceProjection 10595, ghostCleanup 32, paintingEdge 2142
+  provenance: part "neck" (head:neck) opaque 2742 = unchanged layer 909 + hand 0 + automatic 1833; edits none; stages sourceProjection 1603, ghostCleanup 28, paintingEdge 202
+  provenance: part "bottomwear" (full:bottomwear) opaque 41571 = unchanged layer 1125 + hand 0 + automatic 40446; edits none; stages sourceProjection 37741, ghostCleanup 28, paintingEdge 2677
+  provenance: part "topwear" (full:topwear) opaque 26983 = unchanged layer 1475 + hand 0 + automatic 25508; edits none; stages sourceProjection 22190, seamOverride 455, ghostCleanup 59, paintingEdge 2804
+  provenance: part "hairpin" (full:headwear) opaque 1221 = unchanged layer 421 + hand 0 + automatic 800; edits none; stages sourceProjection 11, seamOverride 8, ghostCleanup 102, paintingEdge 679
+  provenance: part "ear_r" (head:ears-r) opaque 648 = unchanged layer 591 + hand 0 + automatic 57; edits none; stages ghostCleanup 13, paintingEdge 44
+  provenance: part "ear_l" (head:ears-l) opaque 712 = unchanged layer 659 + hand 0 + automatic 53; edits none; stages ghostCleanup 17, paintingEdge 36
+  provenance: part "face" (head:face) opaque 9831 = unchanged layer 5010 + hand 0 + automatic 4821; edits none; stages sourceProjection 3348, seamOverride 4, ghostCleanup 28, paintingEdge 1441
+  provenance: part "eyewhite_r" (head:eyewhite-r) opaque 278 = unchanged layer 198 + hand 0 + automatic 80; edits none; stages sourceProjection 5, ghostCleanup 5, paintingEdge 70
+  provenance: part "eyewhite_l" (head:eyewhite-l) opaque 257 = unchanged layer 168 + hand 0 + automatic 89; edits none; stages sourceProjection 14, ghostCleanup 4, paintingEdge 71
+  provenance: part "mouth" (head:mouth) opaque 54 = unchanged layer 8 + hand 0 + automatic 46; edits none; stages sourceProjection 3, ghostCleanup 1, paintingEdge 42
+  provenance: part "iris_r" (head:irides-r) opaque 153 = unchanged layer 16 + hand 0 + automatic 137; edits none; stages sourceProjection 25, ghostCleanup 2, paintingEdge 110
+  provenance: part "iris_l" (head:irides-l) opaque 152 = unchanged layer 39 + hand 0 + automatic 113; edits none; stages sourceProjection 9, ghostCleanup 4, paintingEdge 100
+  provenance: part "brow_l" (head:eyebrow-l) opaque 25 = unchanged layer 18 + hand 0 + automatic 7; edits none; stages ghostCleanup 1, paintingEdge 6
+  provenance: part "lash_r" (head:eyelash-r) opaque 120 = unchanged layer 23 + hand 0 + automatic 97; edits none; stages sourceProjection 4, ghostCleanup 1, paintingEdge 92
+  provenance: part "brow_r" (head:eyebrow-r) opaque 67 = unchanged layer 40 + hand 0 + automatic 27; edits none; stages ghostCleanup 6, paintingEdge 21
+  provenance: part "lash_l" (head:eyelash-l) opaque 178 = unchanged layer 37 + hand 0 + automatic 141; edits none; stages sourceProjection 8, ghostCleanup 2, paintingEdge 131
+  provenance: part "hair_front" (head:front hair) opaque 12830 = unchanged layer 68 + hand 0 + automatic 12762; edits none; stages sourceProjection 9350, extend 163, growRim 34, ghostCleanup 2, paintingEdge 3213
+  provenance total: opaque 248151 = unchanged layer 56203 + hand 0 + automatic 191948; edits none; stages sourceProjection 146879, extend 14617, seamOverride 472, ghostCleanup 745, paintingEdge 29201, growRim 34; output pixels, including copies in separate parts; value equality first; last value-changing stage wins
+  fringe pushed back: "shoes" 3 px, where the painting shows "legwear" 3 px
+  fringe pushed back: "neck" 2 px, where the painting shows "hair_back" 2 px
+  fringe pushed back: "bottomwear" 11 px, where the painting shows "legwear" 11 px
+  fringe pushed back: "topwear" 205 px, where the painting shows "bottomwear" 176 px, "hair_back" 21 px, "handwear_r" 4 px, "neck" 4 px
+  fringe pushed back: "hairpin" 46 px, where the painting shows "hair_back" 46 px
+  fringe pushed back: "face" 6 px, where the painting shows "hair_back" 5 px, "ear_r" 1 px
+  fringe pushed back: "eyewhite_r" 5 px, where the painting shows "face" 5 px
+  fringe pushed back: "mouth" 1 px, where the painting shows "face" 1 px
+  fringe pushed back: "iris_r" 3 px, where the painting shows "face" 3 px
+  fringe pushed back: "iris_l" 3 px, where the painting shows "eyewhite_l" 3 px
+  fringe pushed back: "brow_l" 32 px, where the painting shows "face" 32 px
+  fringe pushed back: "lash_r" 22 px, where the painting shows "face" 19 px, "eyewhite_r" 3 px
+  fringe pushed back: "brow_r" 7 px, where the painting shows "face" 7 px
+  fringe pushed back: "lash_l" 11 px, where the painting shows "face" 9 px, "eyewhite_l" 1 px, "iris_l" 1 px
+  fringe pushed back: "hair_front" 100 px, where the painting shows "topwear" 43 px, "face" 43 px, "ear_l" 8 px, "handwear_r" 4 px, "ear_r" 2 px
+  pixels: opaque 248151 = visible 180611 + occluded 67540 (27.2%); taken from the painting 147444 (59.4%); visible but not projected 33050 (13.3%)
+  ghost px removed: 2181 over 58 layer(s)
+recomposite vs source: mean |d|=0.35, within 8: 99.9%, error px > 40: 363, uncovered error px: 111
+uncovered holes (8-connected): 45, the largest 5 listed
+  uncovered hole 1: 23 px at 360,80 17x3 (borders no part)
+  uncovered hole 2: 9 px at 381,77 7x3 (between "hair_back" 7 px)
+  uncovered hole 3: 7 px at 321,1026 1x7 (between "legwear" 9 px, "shoes" 8 px)
+  uncovered hole 4: 5 px at 377,94 5x5 (between "hair_back" 12 px, "hair_front" 6 px)
+  uncovered hole 5: 4 px at 350,84 4x1 (borders no part)
+uncovered error by cause: no layer (alpha <= 8 on every layer; only assemble.patches from the painting can cover): 3 px in 3 component(s) (largest 1 px at 466,74 1x1); on a layer (alpha > 8 on a layer, below covered alpha 128 in the parts): 108 px in 44 component(s) (largest 21 px at 360,80 17x3)
+ASSEMBLE_PINHOLES: SKIP — not measured, not a pass: no requirements file declares pinholes.required: true; declare {"pinholes": {"required": true}} in the --requirements file (config.requirements under build) to refuse every pinhole, an 8-connected opening of the flat parts stack — alpha 0 on every part, enclosed by the parts' alpha above 0 — whose every pixel the painting shows as figure, more than 40 off its border ring's median (max channel)
+drift: "topwear" refuses 1196 px of full:topwear (its colour more than 90 off the painting, max channel), in a body of 425 px at 372,420 64x10 (at least 211.5 px past a 5x5 opening); by the plan's draw order "topwear" holds 425 px of it (the top-most part at alpha >= 250); the painting is within 90 of "bottomwear" (368 px at alpha >= 250, drawn behind "topwear"), "hair_back" (29 px at alpha >= 250, drawn behind "topwear"); informational: no gate reads this. Swapping the plan order of the parts named here can clear it (when only the front one differs from the painting) or move it to the other part (when both do): swap, rebuild and read this line again; if it moves, removing it needs different input layers. At rest, the seam pass repaints the holder's pixels that pass its rule from the painting; set assemble.yield_refused: true to yield original refused front pixels and their connected non-core rims only where the top-most opaque behind holder matches the painting, before considering a cut
+drift: "hair_back" source re-take changed 212 own-layer px of head:back hair under soft front cover ("hairpin" 195 px, "topwear" 17 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["hair_back"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "handwear_l" source re-take changed 27 own-layer px of full:handwear-l under soft front cover ("topwear" 24 px, "hair_front" 3 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["handwear_l"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "handwear_r" source re-take changed 53 own-layer px of full:handwear-r under soft front cover ("topwear" 48 px, "hair_front" 5 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["handwear_r"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "legwear" source re-take changed 96 own-layer px of full:legwear under soft front cover ("bottomwear" 29 px, "shoes" 67 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["legwear"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "neck" source re-take changed 108 own-layer px of head:neck under soft front cover ("topwear" 108 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["neck"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "bottomwear" source re-take changed 110 own-layer px of full:bottomwear under soft front cover ("topwear" 110 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["bottomwear"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "topwear" source re-take changed 176 own-layer px of full:topwear under soft front cover ("hair_front" 176 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["topwear"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "face" source re-take changed 124 own-layer px of head:face under soft front cover ("brow_l" 33 px, "brow_r" 16 px, "lash_l" 16 px, "lash_r" 17 px, "hair_front" 23 px, "mouth" 19 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["face"]; informational, not a drift-refusal or uncovered-hole gate
+drift: "eyewhite_r" source re-take changed 1 own-layer px of head:eyewhite-r under soft front cover ("lash_r" 1 px; alpha > 0 and < 250); inspect its own amodal layer and motion extremes; to retain those samples set assemble.keep_under_occluders: ["eyewhite_r"]; informational, not a drift-refusal or uncovered-hole gate
+wrote runs/2026-12-30-gpt-6.2-sol-01-build/work/rig/parts.json, 22 PNG(s) in runs/2026-12-30-gpt-6.2-sol-01-build/work/rig/parts, runs/2026-12-30-gpt-6.2-sol-01-build/work/render/recomposite_rig.png, runs/2026-12-30-gpt-6.2-sol-01-build/work/render/recomposite_error_rig.png (uncovered error px red, covered error px blue, the painting grey)

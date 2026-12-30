@@ -1,0 +1,2 @@
+  FAIL  ASSEMBLY_CONFIG_STALE: runs/2026-12-30-gpt-6.3-astra-04-soft/config.json — assembly config changed at config.motion_seams; re-run assemble from the current config (see rig-parts guide ASSEMBLY_CONFIG_STALE)
+refused: 1 problem(s)

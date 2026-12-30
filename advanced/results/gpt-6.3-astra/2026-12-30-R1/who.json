@@ -1,0 +1,87 @@
+{
+  "model": "gpt-6.3-astra",
+  "host": "Codex Desktop (thread opened by the proctor through agent-bridge)",
+  "how": "Medium effort in the recorded turn contexts.",
+  "round": "R1",
+  "edition": "0.21",
+  "started": "2026-12-30T04:45:00Z",
+  "finished": "2026-12-30T04:51:06Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.631,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": {
+    "input": 1600599,
+    "cached_input": 1549076,
+    "fresh_input": 51523,
+    "output": 5307
+  },
+  "tokens_read_from": "Host rollout total_token_usage. The session-usage snapshot gives lower counts. Cached input is deducted once.",
+  "notes": [],
+  "files": [
+    "Final map from `run/map.json`, build output from `run/after/build.txt`, rig from `inputs/rig/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R1",
+      "--geometry",
+      "run/after/render/walk@30fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.txt",
+      "--folds",
+      "run/after/render/walk@30fps/folds.json",
+      "--passthrough",
+      "run/after/render/walk@30fps/pass-through.json",
+      "--map",
+      "run/map.json",
+      "--cycle",
+      "32",
+      "--hip",
+      "hip",
+      "--trunk",
+      "chest,head"
+    ],
+    "hashes": {
+      "run/after/render/walk@30fps/geometry.json": "eadef26f0bafad0d98c85c0cdbb8769d0ec4248a865dbbb09a8aa5b0b1e206b6",
+      "inputs/pose/sequence.json": "0889472089e600419eefcaf6ec2b5a84e3117bd199c1ca847eb7693f95bf2902",
+      "run/after/report.json": "422cf2a3777137229cd5cdeed52e5cdef3ee538c2682450ebe9f5ae0d11f188a",
+      "run/after/build.txt": "d2a9d70a0ec158f0a4ddb6c23fd299dae828b8ebf8457d084b4f327ac4b7f302",
+      "run/after/render/walk@30fps/folds.json": "8289dc33b05404329effec8cbb735ed4554459eb4599c13ee4433b67d7380d77",
+      "run/after/render/walk@30fps/pass-through.json": "e953f15ac0453337913877a6ac8c52de5197eb3e8b5d12626da040b16df12fc3",
+      "run/map.json": "bea50c8313a895bfb233278a37082ff3047fd151b8072269496c177c4a220847"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.txt",
+      "after/map.json": "run/map.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "2e82bee3aae4eb7ac698292081cfb4039ab2eb50c9ffabe70b9e7be67904caa8",
+      "run/tools.md": "48ab012d98f0eee4b8488651e018e3327f8f0cc50abdab1f7bfa75559eb8023e",
+      "run/report.md": "27a8b8c3483656cc047ecaceb2a39ddad68f2da46f04fd78b69b47a50f9f2a9c",
+      "run/transcript.md": "05374fa4425d0b41df89e53c8540f1b3439a94e280e319ad65e336871e89f067",
+      "run/findings.md": "03b48ee26bda3cc517496de1ad32e66c6d1a918a022a9236c47ca48738429ad0",
+      "run/after/build.txt": "d2a9d70a0ec158f0a4ddb6c23fd299dae828b8ebf8457d084b4f327ac4b7f302",
+      "run/map.json": "bea50c8313a895bfb233278a37082ff3047fd151b8072269496c177c4a220847",
+      "run/after/report.json": "422cf2a3777137229cd5cdeed52e5cdef3ee538c2682450ebe9f5ae0d11f188a",
+      "run/after/motion.json": "c2bd1a385d788f508540de6dd97d650f2a3a53873a73bc4d52c6ef5de22e2564"
+    },
+    "host_log_sha256": "242dc2b9390fa7372a53bc9c41f6f53c505e0fe99481b9863cf03281abac7c1f",
+    "rig": "inputs/rig/rig.json"
+  }
+}

@@ -1,0 +1,2 @@
+  FAIL  PROPOSE_BUST_INPUT: chest-holding torso "topwear" — needs a declared bust: give --bust-landmarks <file> or --no-bust "<reason>" (see rig-parts guide PROPOSE_BUST_INPUT)
+refused: 1 problem(s)

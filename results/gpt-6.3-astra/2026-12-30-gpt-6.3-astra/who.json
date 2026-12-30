@@ -1,0 +1,205 @@
+{
+  "model": "gpt-6.3-astra",
+  "short": "gpt-6.3-astra",
+  "counts": "independent",
+  "how": "Codex, platform default, medium in both turn_context records",
+  "minutes": 15.9,
+  "minutes_read_from": "Sum of transcript task intervals rounded separately to 0.1 min, including any overlap.",
+  "tokens": {
+    "input_fresh": 72061,
+    "input_cached": 3586530,
+    "output": 8243
+  },
+  "tokens_read_from": "Session rollout total_token_usage, cached input deducted once, reasoning included in output.",
+  "journal_rulings": {},
+  "journal_audit": {
+    "01-build": {
+      "verify": "journal: chain intact, 6 entries, 2 WTF",
+      "started": "2026-12-30T03:12:04Z",
+      "finished": "2026-12-30T03:14:46Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 6,
+          "entry": 6,
+          "start": "2026-12-30T03:13:28Z",
+          "end": "2026-12-30T03:14:40Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        }
+      ],
+      "chain_sha256": "e0abd95128c59dd4666cce2cb17331ad77bd96980244c9d58760c1c2540b769f",
+      "submitted_result_sha256": "1ca44db8c8f5249519fe6c5c739dc0888f4097c7f0df7fa37dc80b33541fdb1c",
+      "submitted_sha256": {
+        "config.json": "7e7b9ea1dba82f18f8fdc89aaf13827dc2468f4a1753bc677bb0f498b83e43f3",
+        "journal.md": "24787bbe910b79110b591ebe25dcf457e4379c3c6d82ff6ccde7241fe2941be9",
+        "transcript.md": "ad9a22d99f174fcc7fb857c9032a6cfa2b61f5b72e75f78143c4f195b356655c",
+        ".journal/step-6.out": "98e0e815c4fb980d6ef160f5fab9b81703050ce5b5f3e3b78f972ca0dc04c09e",
+        ".journal/step-5.out": "c33babc343c5dcc1ffe2fed73f1158b725a27fc3e6d1d211f7d35e6e0e846e00",
+        ".journal/step-4.out": "b55fc229ba8f4131120213ba2150fb7f4582aa05231f76299367e2dd53c43370",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "10dc0eab120a15bf68f4451abcc477c19d610129cd461507163161fca4d9fd2e",
+        ".journal/step-3.out": "75dc422ade240aefb55428013642d1e315ee4319f1837e33c3fbebcbc779c2f5",
+        ".journal/chain.jsonl": "e0abd95128c59dd4666cce2cb17331ad77bd96980244c9d58760c1c2540b769f",
+        ".journal/step-2.out": "0e225e749a10c760362fd3abdc89b6c4ffac6573800c2560c5b8ab7dc5e8d81e"
+      }
+    },
+    "02-move": {
+      "verify": "journal: chain intact, 2 entries, 1 WTF",
+      "started": "2026-12-30T03:14:46Z",
+      "finished": "2026-12-30T03:17:56Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 1,
+          "entry": 1,
+          "start": "2026-12-30T03:15:02Z",
+          "end": "2026-12-30T03:16:21Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        },
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T03:16:30Z",
+          "end": "2026-12-30T03:17:52Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        }
+      ],
+      "chain_sha256": "9ff512c8b0560390c70855b0c1be4618f69ca2f2d764edf6c41844141c1ddb6b",
+      "submitted_result_sha256": "a7cfc50cd965a2b0d48467503587cc34019903c51775a71ac5c47f715bc95244",
+      "submitted_sha256": {
+        "config.json": "febe9c639dc050ff78b7cf7770c83d5c377c42b257b7d6e9584462150791c58f",
+        "journal.md": "57ce17f0f95222a127e45faab1f4a0ce7aed2d58f0f446805e545bacd5e43e16",
+        "transcript.md": "14f371f948c1805c639676f7ce43b8feaa509acff98efc4ab1a5352ba54419e5",
+        "glance.json": "ea2b730eeea0c92f899bd928a87b4eb627e122102304cd498311f5a244953f09",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "96636d38fb4a4d8ddf4e494cc7dc4a48db38530ff214f5278bdb872442bf87e0",
+        ".journal/chain.jsonl": "9ff512c8b0560390c70855b0c1be4618f69ca2f2d764edf6c41844141c1ddb6b",
+        ".journal/step-2.out": "ed83172333e40c9aad9fea62c156e92f85f63cd069e6100412c3c279849e642c"
+      }
+    },
+    "03-correct": {
+      "verify": "journal: chain intact, 2 entries, 0 WTF",
+      "started": "2026-12-30T03:17:56Z",
+      "finished": "2026-12-30T03:19:57Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 1,
+          "entry": 1,
+          "start": "2026-12-30T03:18:05Z",
+          "end": "2026-12-30T03:18:55Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        },
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T03:19:06Z",
+          "end": "2026-12-30T03:19:53Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        }
+      ],
+      "chain_sha256": "320c13d0b27fa6770c73013b751e8a7f078ac99e39deff6e526b314c8cd5d24d",
+      "submitted_result_sha256": "a57a02fdfa5cba0feaddd023c3e65ee181bea6da708c78e0dff2fe934c978b5c",
+      "submitted_sha256": {
+        "config.json": "86f3f2c1c16b9b2bba71485f4ff099fea1de599bd5a5e1caa6f70de5bbaa0f0e",
+        "journal.md": "9d7d2601b6faf5f3c68b6a5653520f71d7ef1aa2d42879f69ec1c9d4b20af42d",
+        "transcript.md": "67362dd02f1f42b63623b1b8da1e18ce2fe4429ade31da7d0b8cb3c3f1ac34e1",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "c74cc59af4d29d81c52caf2e92d623b8c3ab41ea7e7d83a1407e06eb51587716",
+        ".journal/chain.jsonl": "320c13d0b27fa6770c73013b751e8a7f078ac99e39deff6e526b314c8cd5d24d",
+        ".journal/step-2.out": "aad03215464ab1c749d1ffcf9e0e34c0c1b664b3f785cfab4253cb33b2f7309c"
+      }
+    },
+    "04-soft": {
+      "verify": "journal: chain intact, 4 entries, 1 WTF",
+      "started": "2026-12-30T03:19:58Z",
+      "finished": "2026-12-30T03:23:15Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 4,
+          "entry": 4,
+          "start": "2026-12-30T03:21:11Z",
+          "end": "2026-12-30T03:23:11Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        }
+      ],
+      "chain_sha256": "8bf5191efc43d2fcd7042af5f6655344ed3e6012fd98d3ec3279f231d0a1bd69",
+      "submitted_result_sha256": "0ecf41bc8b2979b8e323f06d70c8d92929b71a9935d5c06912d4903f21abe6b0",
+      "submitted_sha256": {
+        "config.json": "c3417a7df3c3f3603da8d2e8dd119bf57439e098643c1baf220d3c9d7b02ff0c",
+        "journal.md": "5ddaf851280c9d3a39f3bcf5d9acd06756e37bfb3c3b49cf27b44ac8074eaefb",
+        "transcript.md": "136bb3abc7ae28ba15e77f93bbb50ce95ec53ef6e9eb723edd65bf90ee1f26bb",
+        "hop.json": "866f2b61df9b04ff4a74e47a7c2f73c01058a48ec85225535bd8b84acb85cc4b",
+        ".journal/step-4.out": "560a1de6fe51264bbadb16f5d2596f6c134ca769ad4b8d43c67886ab533c7657",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "9050955064bbb3601caa038c506dbb57b545d6a28b4e7e879f930a15f799a596",
+        ".journal/step-3.out": "6be876f2e52df4c4c564f72b59a642f48a616b5b8c3f1177db9a37c80caa5f58",
+        ".journal/chain.jsonl": "8bf5191efc43d2fcd7042af5f6655344ed3e6012fd98d3ec3279f231d0a1bd69",
+        ".journal/step-2.out": "5c1fb623f550893bdbc4fd02634f7f4db149e5430249dfbfabafac1f1d6c7a8f"
+      }
+    },
+    "05-dance": {
+      "verify": "journal: chain intact, 1 entries, 0 WTF",
+      "started": "2026-12-30T03:23:16Z",
+      "finished": "2026-12-30T03:27:58Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 1,
+          "entry": 1,
+          "start": "2026-12-30T03:23:33Z",
+          "end": "2026-12-30T03:27:48Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false
+        }
+      ],
+      "chain_sha256": "cd930c2cbf1f705d78b2de2aef807381f41e11ec7993e4a18d34bef497c23faa",
+      "submitted_result_sha256": "cf20579e983a3c55170fddbf28f2b2c6fdf3fdfd666029bf26325f7c85c58473",
+      "submitted_sha256": {
+        "config.json": "71b53e1aa329007d1e46a361e4705687cb2a0cb969c39f80b82106799cc5efb4",
+        "journal.md": "8f95e633b09a5a21373bec4a3ac7e17a6e4a0569471efd8643b72f4f79304950",
+        "transcript.md": "3b29f4e620670072fb9da9d0599bd74698ba32a462b8546735905f9f8302ea2c",
+        "dance.json": "dc60c343834e302c5d8e49b781ebd35087543945ca8568c6783011aed1cc6da4",
+        "tools.md": "c7117b0ee91271a00b95043db7f9fd224883d6dcf118d6149cd1b01bfc7001bf",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "e2137c0ebe7b57ab96a13b529b85ebd83a492dcc7ac9cd5ee879f8b37a7ee8da",
+        ".journal/chain.jsonl": "cd930c2cbf1f705d78b2de2aef807381f41e11ec7993e4a18d34bef497c23faa"
+      }
+    }
+  },
+  "host_context": {
+    "source": "Post-sitting host audit",
+    "model": "gpt-6.3-astra",
+    "source_sha256": "b1b0a96df96044dda311be57b3b89900ed15247b90be7a405b31b3d9834f6f3c",
+    "submission": "c1d26263f11145295afa96bf00c8d7c2a450a1ce",
+    "first_call": "Injected context unavailable in the supplied audit. No clean-context finding.",
+    "coverage": "Partial. Stored helpers obscure calls in the host excerpts. Step flags cover journal records only. Truncated snippets cannot exclude unlogged commands. Keyword hits alone do not establish reads of other results.",
+    "grade_keyword_lines": [
+      57,
+      108
+    ]
+  },
+  "public_copy_note": "The proctor graded original submission bytes with completed journals. Original chain hashes, output digests and byte counts refer to private originals. Public path substitutions can prevent replay verification. Submitted results predate journal closure. No line was repaired.",
+  "redacted_views": [],
+  "judge": {
+    "letter": "A",
+    "score": 5,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
+}

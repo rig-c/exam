@@ -1,0 +1,252 @@
+{
+  "spec": "rig-pose-map/1",
+  "chains": [
+    {
+      "name": "pelvis",
+      "bones": ["hip"],
+      "joints": ["r_hip", "l_hip"],
+      "aim": ["leg_r0>leg_l0"]
+    },
+    {
+      "name": "trunk",
+      "bones": ["chest"],
+      "joints": ["mid_hip", "neck"],
+      "aim": ["neck"]
+    },
+    {
+      "name": "head",
+      "bones": ["head"],
+      "joints": ["r_eye", "l_eye"],
+      "aim": ["eye_r>eye_l"],
+      "nod": false
+    },
+    {
+      "name": "arm_r",
+      "bones": ["sleeve_r0", "sleeve_r1"],
+      "joints": ["r_shoulder", "r_elbow", "r_wrist"],
+      "bend": "free"
+    },
+    {
+      "name": "arm_l",
+      "bones": ["sleeve_l0", "sleeve_l1"],
+      "joints": ["l_shoulder", "l_elbow", "l_wrist"],
+      "bend": "free"
+    },
+    {
+      "name": "leg_r",
+      "bones": ["leg_r0", "leg_r1"],
+      "joints": ["r_hip", "r_knee", "r_ankle"],
+      "bend": "free"
+    },
+    {
+      "name": "leg_l",
+      "bones": ["leg_l0", "leg_l1"],
+      "joints": ["l_hip", "l_knee", "l_ankle"],
+      "bend": "free"
+    }
+  ],
+  "translate": {
+    "bone": "hip",
+    "joint": "mid_hip",
+    "scale": {
+      "pose": ["r_hip", "l_hip"],
+      "rig": ["leg_r0", "leg_l0"]
+    }
+  },
+  "face": {
+    "yaw": { "slider": "yaw" },
+    "pitch": { "slider": "pitch" }
+  },
+  "alternates": [
+    {
+      "name": "K0",
+      "slots": {
+        "forearm_l_back": "K0_forearm_l",
+        "forearm_r_back": "K0_forearm_r",
+        "upperarm_l_under": "K0_upperarm_l",
+        "upperarm_r_under": "K0_upperarm_r",
+        "topwear": "K0_topwear"
+      },
+      "hides": [
+        "forearm_l",
+        "forearm_r",
+        "upperarm_l",
+        "upperarm_r",
+        "sleevefront_l"
+      ],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [382.8669, 598.5214],
+        "r_wrist": [445.8937, 676.1592],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [613.5183, 599.0821],
+        "l_wrist": [564.4287, 686.2039]
+      },
+      "drawn": {
+        "sleeve_r0": -99.8652,
+        "sleeve_r1": -50.9301,
+        "sleeve_l0": -82.2308,
+        "sleeve_l1": -119.3995
+      },
+      "frames": [
+        [0, 23],
+        [63, 81]
+      ]
+    },
+    {
+      "name": "K1",
+      "slots": {
+        "forearm_l_back": "K1_forearm_l",
+        "forearm_r_back": "K1_forearm_r",
+        "upperarm_l_under": "K1_upperarm_l",
+        "upperarm_r_under": "K1_upperarm_r",
+        "topwear": "K1_topwear"
+      },
+      "hides": [
+        "forearm_l",
+        "forearm_r",
+        "upperarm_l",
+        "upperarm_r",
+        "sleevefront_l"
+      ],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [353.4157, 411.5133],
+        "r_wrist": [439.6972, 360.9613],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [655.4783, 416.8005],
+        "l_wrist": [576.8295, 355.0399]
+      },
+      "drawn": {
+        "sleeve_r0": 117.7648,
+        "sleeve_r1": 30.3659,
+        "sleeve_l0": 56.3042,
+        "sleeve_l1": 141.8585
+      }
+    },
+    {
+      "name": "K2",
+      "slots": {
+        "forearm_r": "K2_forearm_r",
+        "upperarm_r": "K2_upperarm_r",
+        "topwear": "K2_topwear",
+        "forearm_l_mid": "K2_forearm_l",
+        "upperarm_l_mid": "K2_upperarm_l"
+      },
+      "hides": [
+        "forearm_l",
+        "upperarm_l",
+        "sleevefront_l"
+      ],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [414.7513, 598.906],
+        "r_wrist": [445.6412, 694.0155],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [626.8856, 596.318],
+        "l_wrist": [575.0463, 681.8323]
+      },
+      "drawn": {
+        "sleeve_r0": -81.5172,
+        "sleeve_r1": -72.0071,
+        "sleeve_l0": -74.4038,
+        "sleeve_l1": -121.2245
+      },
+      "frames": [
+        [53, 62],
+        [182, 266]
+      ]
+    },
+    {
+      "name": "K3",
+      "slots": {
+        "forearm_l_under": "K3_forearm_l",
+        "forearm_r_back": "K3_forearm_r",
+        "upperarm_l_under": "K3_upperarm_l",
+        "upperarm_r_back": "K3_upperarm_r",
+        "topwear": "K3_topwear"
+      },
+      "hides": [
+        "forearm_l",
+        "forearm_r",
+        "upperarm_l",
+        "upperarm_r",
+        "sleevefront_l"
+      ],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [379.1699, 402.1935],
+        "r_wrist": [401.1155, 304.6313],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [664.6713, 576.2734],
+        "l_wrist": [606.5477, 657.6469]
+      },
+      "drawn": {
+        "sleeve_r0": 102.0228,
+        "sleeve_r1": 77.3229,
+        "sleeve_l0": -49.7058,
+        "sleeve_l1": -125.5375
+      }
+    },
+    {
+      "name": "K4",
+      "slots": {
+        "forearm_l_under": "K4_forearm_l",
+        "forearm_r_under": "K4_forearm_r",
+        "upperarm_l_under": "K4_upperarm_l",
+        "upperarm_r_under": "K4_upperarm_r",
+        "topwear": "K4_topwear"
+      },
+      "hides": [
+        "forearm_l",
+        "forearm_r",
+        "upperarm_l",
+        "upperarm_r",
+        "sleevefront_l"
+      ],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [379.5859, 597.8942],
+        "r_wrist": [402.3868, 695.2601],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [681.3651, 558.1354],
+        "l_wrist": [651.9502, 462.5594]
+      },
+      "drawn": {
+        "sleeve_r0": -101.7792,
+        "sleeve_r1": -76.8201,
+        "sleeve_l0": -35.5458,
+        "sleeve_l1": 107.1065
+      }
+    },
+    {
+      "name": "base_open",
+      "slots": {
+        "forearm_r": "forearm_r",
+        "upperarm_r": "upperarm_r",
+        "forearm_l": "forearm_l",
+        "upperarm_l": "upperarm_l",
+        "topwear": "topwear",
+        "sleevefront_l": "sleevefront_l"
+      },
+      "hides": [],
+      "chains": ["arm_r", "arm_l"],
+      "pose": {
+        "r_shoulder": [400.0, 500.0],
+        "r_elbow": [360.6788, 591.9182],
+        "r_wrist": [313.3949, 680.0252],
+        "l_shoulder": [600.0, 500.0],
+        "l_elbow": [638.5138, 592.2886],
+        "l_wrist": [683.1404, 681.7775]
+      },
+      "bind": [
+        [82, 92]
+      ]
+    }
+  ]
+}

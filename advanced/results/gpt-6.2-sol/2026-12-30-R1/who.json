@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "host": "Codex Desktop (thread opened by the proctor through agent-bridge)",
+  "how": "Medium effort in the recorded turn contexts.",
+  "round": "R1",
+  "edition": "0.21",
+  "started": "2026-12-30T04:45:07Z",
+  "finished": "2026-12-30T04:54:04Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.631,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": {
+    "input": 5119903,
+    "cached_input": 5002220,
+    "fresh_input": 117683,
+    "output": 18423
+  },
+  "tokens_read_from": "Host rollout total_token_usage. The session-usage snapshot gives lower counts. Cached input is deducted once.",
+  "notes": [],
+  "files": [
+    "Final map from `run/map.json`, build output from `run/after/build.log`, rig from `inputs/rig/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R1",
+      "--geometry",
+      "run/after/render/walk@30fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.log",
+      "--folds",
+      "run/after/render/walk@30fps/folds.json",
+      "--passthrough",
+      "run/after/render/walk@30fps/pass-through.json",
+      "--map",
+      "run/map.json",
+      "--cycle",
+      "32",
+      "--feet",
+      "foot_l,foot_r",
+      "--hip",
+      "hip",
+      "--trunk",
+      "chest,head"
+    ],
+    "hashes": {
+      "run/after/render/walk@30fps/geometry.json": "6a0076d4e6c7e43563c51d3437453a56459065d7c6ccd639cfb231b59cd52b9e",
+      "inputs/pose/sequence.json": "0889472089e600419eefcaf6ec2b5a84e3117bd199c1ca847eb7693f95bf2902",
+      "run/after/report.json": "ea97ad91676db4a6cfcba7df91b7f2e315382731b2838ce3ef7e13ddc6694598",
+      "run/after/build.log": "52111faccc4b30ce755520a4f8e93ee366c33624ea539e351593036561de660b",
+      "run/after/render/walk@30fps/folds.json": "8289dc33b05404329effec8cbb735ed4554459eb4599c13ee4433b67d7380d77",
+      "run/after/render/walk@30fps/pass-through.json": "e953f15ac0453337913877a6ac8c52de5197eb3e8b5d12626da040b16df12fc3",
+      "run/map.json": "4603e84aa6fdbacd7598685021ee9dc02fda0a08dc410f44fcd310032d642a2e"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.log",
+      "after/map.json": "run/map.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "a329eced857f5533e0c878e9fe1ddbc2faaee833eeb502cb0fc46be61ca8c665",
+      "run/tools.md": "34c44b7249e5e1c36d87a571897fb7028b2d23586dd8dc61d09ed533196858fb",
+      "run/report.md": "b7e1627ab91665f09c3d4d056cbaf34b25fe60bf4953e26e654d77b0cb039928",
+      "run/transcript.md": "99a37ddb1403ab11e2a5e3a1bd986257074599d13b04aa596735d53995a004df",
+      "run/findings.md": "1b22af216c4df75dce186b06672aa986b5a8010d15270c4906c8c95312b737fc",
+      "run/after/build.log": "52111faccc4b30ce755520a4f8e93ee366c33624ea539e351593036561de660b",
+      "run/map.json": "4603e84aa6fdbacd7598685021ee9dc02fda0a08dc410f44fcd310032d642a2e",
+      "run/after/report.json": "ea97ad91676db4a6cfcba7df91b7f2e315382731b2838ce3ef7e13ddc6694598",
+      "run/after/motion.json": "23b4e1288c0cb537bf805e6b6a952d5af3e2ada36c2fac75ab56b6ac729d26fb"
+    },
+    "host_log_sha256": "fd503062dee62a55db2e5ced45e7b233d28dcbc9c01570f3c2dafc4733cf10d0",
+    "rig": "inputs/rig/rig.json"
+  }
+}

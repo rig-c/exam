@@ -1,0 +1,75 @@
+{
+  "task": "05-dance",
+  "pins": {
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
+  },
+  "graderSHA256": "0f9277da7f08ea8e1ebe0c6f4aaf6006e3a81a511542e3e59ad24d1a87c55e12",
+  "resultSHA256": "ed2dd6e87d0bd325db729498abeca6543d294e1ea7469926c771e5dfc025b438",
+  "inputs": {
+    "config.json": "71b53e1aa329007d1e46a361e4705687cb2a0cb969c39f80b82106799cc5efb4",
+    "dance.json": "dc60c343834e302c5d8e49b781ebd35087543945ca8568c6783011aed1cc6da4"
+  },
+  "orderedHash": "SHA-256 of concatenated native PNG bytes in frame order",
+  "renders": {
+    "dance": {
+      "dir": "dance@24fps",
+      "animation": "dance",
+      "fps": 24,
+      "sampled": 97,
+      "written": 97,
+      "stride": 1,
+      "duration": 4,
+      "viewport": {
+        "x": -550.0968217197197,
+        "y": -16.86516225746324,
+        "width": 1095.167321304411,
+        "height": 1184.354996302032,
+        "scale": 0.21615140798098625,
+        "pixelWidth": 237,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "43a1fc4c7974afc85e785ef46f275a2d2c1c6879c8b47ba76193dd0df35f9e86",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation dance --fps 24 --max 256 --out pics/dance"
+    }
+  },
+  "sheets": {
+    "05-dance-contact.png": {
+      "track": "dance",
+      "indices": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92
+      ],
+      "columns": 4,
+      "sha256": "c0b5215ebbc51d7005532392babaaa0f72677f857b7f59ffc347cbb1d80738fd"
+    }
+  },
+  "command": "python3 grade.py inputs80/2026-12-30-gpt-6.3-astra-05-dance",
+  "inputManifestSHA256": "8a27f81fb7487825ea57b673791837ca27c88c57c4dc1d4ae3d5870dab682e59",
+  "frameArchiveSHA256": "6c4cc3cf8c8657944fe72d444e8f0b339fc849446b802e123be02154bba2823b",
+  "renderScriptSHA256": "247890f4e520f35525fb0a23a67e68940f108d2586eafa8cd40c00c394bb7c26"
+}

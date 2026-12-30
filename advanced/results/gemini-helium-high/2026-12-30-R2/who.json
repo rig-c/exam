@@ -1,0 +1,86 @@
+{
+  "model": "gemini-helium-high",
+  "host": "Antigravity Desktop (session opened by the proctor through agent-bridge)",
+  "how": "Helium High panel assignment.",
+  "round": "R2",
+  "edition": "0.21",
+  "started": "2026-12-30T05:10:55Z",
+  "finished": "2026-12-30T05:18:24Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.41,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": null,
+  "tokens_read_from": "No comparable total filed. Session metadata lacks timestamps and does not establish retry coverage.",
+  "notes": [
+    "The row uses the assigned model. Session usage records multiple models and lists `gemini-4-helium` last. It does not identify which model produced each step."
+  ],
+  "files": [
+    "Final map from `run/map.json`, build output from `run/after/build.log`, rig from `inputs/rig/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R2",
+      "--geometry",
+      "run/after/render/run@30fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.log",
+      "--folds",
+      "run/after/render/run@30fps/folds.json",
+      "--passthrough",
+      "run/after/render/run@30fps/pass-through.json",
+      "--map",
+      "run/map.json",
+      "--cycle",
+      "20",
+      "--feet",
+      "foot_l,foot_r",
+      "--hip",
+      "hip",
+      "--trunk",
+      "hip,chest,head"
+    ],
+    "hashes": {
+      "run/after/render/run@30fps/geometry.json": "00e3fea049b9daf58115f3ae206da5536e194294d56cc6706c66f835f831d3ee",
+      "inputs/pose/sequence.json": "b2c353adab2a4f62baa56ccd7cc7b7e708e6bea9d6dcfdbe0431db99aff61c84",
+      "run/after/report.json": "85b8c4586eb2df63a6649350783154a23d32c6e222ded4dd476bb76c578f3ce4",
+      "run/after/build.log": "643123cc2ec2bcac83ba8afbbb22059dc9e6d4613e2d427a5089b907d9c157a4",
+      "run/after/render/run@30fps/folds.json": "e95a0bf0bb002260532acb4d4373a51de36082ae23ab0098b5233028b6420fda",
+      "run/after/render/run@30fps/pass-through.json": "c3c5544ec59bbdeb09736ef0557a60e848dff8af63ffcce6dda7887600c755f4",
+      "run/map.json": "614197273223d4ac6a48c6afd2fc05ff1eab20d7a381083db7de715ba07c2c14"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.log",
+      "after/map.json": "run/map.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "7e2e9df0cc6a5a19a40e80d95f2233b487c1388aff06d3c8632d75eabf7f4abf",
+      "run/tools.md": "3afd8398d77bb99f53d413bcd192405aaba0591076ad4448cdc5476cbccdbcb8",
+      "run/report.md": "91e80e644304a86296c815d5e0510cd4658274056b3ca65ae5d8e6e8a5e528b9",
+      "run/transcript.md": "03ed5bda14d6d7869e9e6cc98a21665d757e0e41ca26dfae8f41db96158e870a",
+      "run/findings.md": "039b35115d23ffde64c7d079a73d0d096e57daefc268e5ecb8a2b96db6d4e4ce",
+      "run/after/build.log": "643123cc2ec2bcac83ba8afbbb22059dc9e6d4613e2d427a5089b907d9c157a4",
+      "run/map.json": "614197273223d4ac6a48c6afd2fc05ff1eab20d7a381083db7de715ba07c2c14",
+      "run/after/report.json": "85b8c4586eb2df63a6649350783154a23d32c6e222ded4dd476bb76c578f3ce4",
+      "run/after/motion.json": "97ce1f8c4c25ca46d1bfada60fdfa205a7d5319dc392747747e724c925a6cfec"
+    },
+    "host_log_sha256": "1fdc625504ca3bcb9b7a9bcb50609d2b2c2f5d3a462af2ecf16141e4c6be94e3",
+    "rig": "inputs/rig/rig.json"
+  }
+}
