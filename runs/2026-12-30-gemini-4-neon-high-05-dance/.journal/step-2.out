@@ -1,0 +1,8 @@
+rigc render
+  ..    skeleton /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/out/check/build/skeleton.json
+  ..    atlas    /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/out/check/build/skeleton.atlas
+  ..    poser    rigc core — /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/out/check/build/skeleton.model.json
+  ..    217x256px at 6 fps, 1 set(s) -> /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/work_render
+  ..    physics: none in this rig — it declares no physics constraint, so no frame steps one
+  ..    dance            25 frame(s), 4.000s + contact.png -> /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/work_render/dance@6fps
+rigc: wrote /Users/firejune/Library/Caches/rig-lanes/exam-2026-12-30-gemini-4-neon-high/exam-gemini-4-neon-high/runs/2026-12-30-gemini-4-neon-high-05-dance/work_render/frames.json
