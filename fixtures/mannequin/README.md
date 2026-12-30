@@ -39,8 +39,8 @@ The rig is in `out/rig/rig.json` and `out/rig/motion.json`, the gated Spine data
 
 **Tools.** Built with `@rig-c/parts` 1.49.1 and the `rig-c` it installs, 2.64.1 (`@rig-c/core` 2.64.1), and
 measured again on the versions the root `package.json` pins for Round 4 (`@rig-c/parts` 1.58.0, `rig-c`
-2.67.2): the same exit and the same check line. Round 6 pins `@rig-c/parts` 1.73.1 and `rig-c`
-2.80.0; its author validation rebuilds the supplied idle and a copied dance with passing checks.
+2.67.2): the same exit and the same check line. Round 6 pins `@rig-c/parts` 2.81.2 and `rig-c`
+3.14.0; its author validation rebuilds the supplied idle and a copied dance with passing checks.
 The historical bar-count line above is not a claim about the current check inventory. Rig px = painting px × 0.5 (832×1216).
 
 ## The joints

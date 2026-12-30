@@ -2,8 +2,8 @@
   "name": "rig-c-exam-advanced",
   "private": true,
   "dependencies": {
-    "rig-c": "2.80.0",
-    "@rig-c/pose": "1.5.2",
-    "@rig-c/parts": "1.73.1"
+    "rig-c": "3.14.0",
+    "@rig-c/pose": "1.7.0",
+    "@rig-c/parts": "2.81.2"
   }
 }
