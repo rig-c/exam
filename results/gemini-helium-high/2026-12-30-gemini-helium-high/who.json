@@ -1,6 +1,6 @@
 {
-  "model": "Gemini Helium High",
-  "short": "Gemini Helium High",
+  "model": "gemini-helium-high",
+  "short": "Gemini Helium (High)",
   "counts": "independent",
   "how": "Antigravity, platform default (High)",
   "minutes": 34.0,
@@ -233,5 +233,12 @@
     "01-build/.journal/step-6.out",
     "01-build/.journal/step-3.out",
     "02-move/.journal/step-1.out"
-  ]
+  ],
+  "judge": {
+    "letter": "C",
+    "score": 9,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
 }

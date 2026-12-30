@@ -1,6 +1,6 @@
 {
-  "model": "Gemini 4 Carbon Medium",
-  "short": "Gemini 4 Carbon Medium",
+  "model": "gemini-4-carbon-medium",
+  "short": "Gemini 4 Carbon (Medium)",
   "counts": "independent",
   "how": "Antigravity, platform default (Medium)",
   "minutes": 62.5,
@@ -218,5 +218,12 @@
     "03-correct/.journal/step-1.out",
     "04-soft/.journal/step-4.out",
     "05-dance/.journal/step-1.out"
-  ]
+  ],
+  "judge": {
+    "letter": "B",
+    "score": 6,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
 }

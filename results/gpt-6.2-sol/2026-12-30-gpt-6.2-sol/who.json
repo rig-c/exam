@@ -1,6 +1,6 @@
 {
-  "model": "GPT-6.2 Sol",
-  "short": "GPT-6.2 Sol",
+  "model": "gpt-6.2-sol",
+  "short": "gpt-6.2-sol",
   "counts": "independent",
   "how": "Codex, platform default, medium in both turn_context records, despite low in default metadata",
   "minutes": 19.3,
@@ -193,5 +193,12 @@
   "redacted_views": [
     "01-build/.journal/step-1.out",
     "01-build/.journal/step-3.out"
-  ]
+  ],
+  "judge": {
+    "letter": "E",
+    "score": 4,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
 }

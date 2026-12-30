@@ -1,6 +1,6 @@
 {
-  "model": "Gemini 4 Neon High",
-  "short": "Gemini 4 Neon High",
+  "model": "gemini-4-neon-high",
+  "short": "Gemini 4 Neon (High)",
   "counts": "independent",
   "how": "Antigravity, platform default (High)",
   "minutes": 37.5,
@@ -219,5 +219,12 @@
     "05-dance/transcript.md",
     "05-dance/.journal/step-1.out",
     "05-dance/.journal/step-2.out"
-  ]
+  ],
+  "judge": {
+    "letter": "D",
+    "score": 8,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
 }

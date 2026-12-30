@@ -1,6 +1,6 @@
 {
-  "model": "GPT-6.3 Astra",
-  "short": "GPT-6.3 Astra",
+  "model": "gpt-6.3-astra",
+  "short": "gpt-6.3-astra",
   "counts": "independent",
   "how": "Codex, platform default, medium in both turn_context records",
   "minutes": 15.9,
@@ -194,5 +194,12 @@
     ]
   },
   "public_copy_note": "The proctor graded original submission bytes with completed journals. Original chain hashes, output digests and byte counts refer to private originals. Public path substitutions can prevent replay verification. Submitted results predate journal closure. No line was repaired.",
-  "redacted_views": []
+  "redacted_views": [],
+  "judge": {
+    "letter": "A",
+    "score": 5,
+    "of": 10,
+    "judged": "2026-12-30",
+    "how": "one person, clips A to E in one sitting, the model behind each letter not known until every score was in; the scale given: 3 reads as grotesque, 5 as flailing, above that it looks like dancing"
+  }
 }
