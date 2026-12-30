@@ -1,0 +1,2 @@
+  FAIL  CONFIG_FIELD_PRESENT: config.key — is absent and required (see rig-parts guide CONFIG_FIELD_PRESENT)
+refused: 1 problem(s)
