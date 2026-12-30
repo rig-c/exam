@@ -1,0 +1,68 @@
+# Journal — gemini-helium-high, walk (Advanced R1), 2026-12-30
+
+## Entry 1
+
+1. **Read:** `PROMPT.md` ("Set up": `npm install`) and `package.json` (`rig-c: 3.14.0`, `@rig-c/pose: 1.7.0`, `@rig-c/parts: 2.81.2`).
+2. **Expect:** `npm install` exits 0 and creates `node_modules/` with the three pinned packages and their CLI binaries and docs.
+3. **Chose / turned down:** Run `npm install` rather than `bun install` because `package-lock.json` is already present in the package directory.
+4. **Happened:** Exited 0 in 24s (`added 7 packages, and audited 8 packages in 22s`, `found 0 vulnerabilities`). Matched expectation. Next: read the READMEs and docs of `rig-c`, `@rig-c/pose`, and `@rig-c/parts` and check `rigc guide` and CLI help.
+
+## Entry 2
+
+1. **Read:** `run/pose-REFERENCE.md` (`## The map: rig-pose-map/1`) and `inputs/rig/rig.json` bone hierarchy (`hip`, `chest`, `neck`, `head`, `eye_r`, `eye_l`, `sleeve_r0/1`, `sleeve_l0/1`, `leg_r0/1`, `leg_l0/1`, `foot_r`, `foot_l`). Sequence measurements show `shoulders` length varies 7.30% (median 144.28 px vs rig 152.00 px, scale ~1.053) while `hip->neck` varies 13.12% (median 203.31 px vs rig 360.00 px, scale ~1.771); rig leg length L ≈ 485.2, sequence Ls = 426.70 (ratio 1.137).
+2. **Expect:** Writing `run/baseline/map.json` creates a valid `rig-pose-map/1` file mapping trunk, head, arms, legs, and hip translation scaled by the shoulders pair.
+3. **Chose / turned down:** Used `shoulders` (`r_shoulder`, `l_shoulder` → `sleeve_r0`, `sleeve_l0`) for `translate.scale`, and `bend: "free"` on arms and legs because the sequence is front-facing and `leg_r1`/`leg_l1` setup bends are 0.18°/0.28° (< 0.5°). Turned down `hip->neck` for `translate.scale` (exceeds 13.04% spread and gives scale ~1.77 vs leg ratio 1.137) and `reach: true` on `trunk` (adds lever jitter when hip does not rotate).
+4. **Happened:** Wrote `run/baseline/map.json` cleanly. Matches expectation. Next: run baseline `rig-pose retarget` with default flags (no `--leg-scale`, `--plant-feet`, or `--stance`) to establish the "before" row figures.
+
+## Entry 3
+
+1. **Read:** `rig-pose retarget --help` and `PROBLEM.md` ("1. Put it on", "2. Measure").
+2. **Expect:** `rig-pose retarget --rig inputs/rig --map run/baseline/map.json --sequence inputs/pose/sequence.json --out run/baseline/motion.json --animation walk --build run/baseline/build --report run/baseline/report.json` exits 0, passes the gate with every bone landed, prints `TRAVEL` warning because `travel: in-place` and `--plant-feet` is off, and writes motion, report, and build.
+3. **Chose / turned down:** Run baseline with no optional leg/foot flags first so we have an honest "before" measurement against `tools/grade.py` before fixing anything. Turned down jumping straight to `--plant-feet --leg-scale --stance` without measuring the unmodified retarget first.
+4. **Happened:** Exited 0 in 21s; gate green (53 assertions: 21 passed, 0 failed, 17 skipped, 15 not in profile), every bone landed (worst aim 0.00123°, hip origin 0.000585 units), jitter 1.00× on all bones, no mesh folds. Printed `SCALE outside both bands` (`1.05348`, leg `1.13419–1.23535`, hip `0.98453–1.02835`), `TRAVEL` (hip drift `-2.23` units, not closed), `FEET` lowest ankle vertical range `0.0600` leg lengths, and `FEET support: ankle height — vertical speed contradicts it on 42 of 224 frame(s) (18.8 %, past 5 %) but the ground moves under 0.01 leg lengths a frame`. Matched expectation. Next: run `rigc build` and `rigc render --fps 30 --max 512 --geometry --folds --pass-through bottomwear:thigh_r,bottomwear:thigh_l` on baseline and grade it.
+
+## Entry 4
+
+1. **Read:** `PROBLEM.md` ("2. Measure", "Pass table"), `rigc build --help`, `rigc render --help`, and `tools/grade.py` header.
+2. **Expect:** `rigc build` writes `run/baseline/build-check/` and stdout `run/baseline/build.stdout.txt`; `rigc render` writes `geometry.json`, `folds.json`, `pass-through.json`, and 30 fps frames; `tools/grade.py` runs all 10 R1 rows and fails on foot/floor/slide/loop rows (because `--plant-feet`, `--leg-scale`, `--stance` are off).
+3. **Chose / turned down:** Run `rigc build` explicitly (not retarget's stdout, per `grade.py`) and render with `--animation walk --fps 30 --max 512` (so evidence frames are clear and geometry matches the 30 fps sequence). Also pass `--pass-through bottomwear:thigh_r,bottomwear:thigh_l` directly as `PROBLEM.md` specifies.
+4. **Happened:** Exited 0 in 1m34s; `rigc build` passed 21/21 assertions (`physicsConstraints=44`), `rigc render` wrote 225 frames (`walk@30fps/`, `0 of 6 mesh(es) fold`, `0 of 2 pair(s) pass through`). Matches expectation (minor surprise: render writes 225 frames including endpoint t=7.467s while sequence has 224 frames). Next: run `tools/grade.py --round R1` on baseline to see exact before figures.
+
+## Entry 5
+
+1. **Read:** Baseline `run/baseline/grade.txt` (7 pass, 3 fail: `support-foot` 0.0330 > 0.01, `two-feet` lifted 168/168 within 0.01 and median lift ratio -0.010 vs 0.85–1.15, `slide` 0.00552 > 0.005), `run/baseline/retarget.log` `FEET segment` lines (`leg_r1` min 0.4511, `leg_l1` min 0.7196, `leg_r0` min 0.8496, `leg_l0` min 0.8816), and `run/pose-REFERENCE.md` (`### The legs: foreshortening and planted feet`).
+2. **Expect:** Running `rig-pose retarget` with `--plant-feet --leg-scale 0.45,1.05` (no `--stance` yet) fixes `support-foot`, `two-feet` (lifted frames and lift ratio), and `slide`, keeps `shin-scale` 5th percentile >= 0.4 (since raw min is 0.4511), and keeps `folds`, `pass-through`, `floor`, `jitter`, and `loop` passing.
+3. **Chose / turned down:** Chose `--leg-scale 0.45,1.05` rather than the card's `0.8,1.05` because `leg_r1` drops to 0.4511 and `leg_l1` to 0.7196; clamping at 0.8 would prevent the swing foot from lifting. Turned down adding `--stance` on this run because baseline two-foot height diff was already 0.0074 (<= 0.02) and we want to isolate the effect of `--plant-feet --leg-scale 0.45,1.05`. Also kept the `shoulders` scale map for now to check the lift ratio before deciding whether to adjust `translate.scale`.
+4. **Happened:** Exited 0 in 1m52s; gate green, no frames clamped on `--leg-scale 0.45,1.05`, no mesh folds, jitter 0.96×–1.00×, `FEET` lowest ankle vertical range dropped from `0.0600` to `0.0050` leg lengths (worst span vertical range `0.0000`). Note: `SHEAR` reports `foot_r` sheared up to 13.35° (world y axis 0.467..1.009) and `foot_l` 9.03° because `foot_*` inherits `noRotationOrReflection` from scaled `leg_*1`; `leg_r1`/`leg_l1` also shear up to 1.94°/2.58° from scaled thighs (`noScale` suggested in log). Matched expectation. Next: build, render at 30 fps, and grade `run/after/`.
+
+## Entry 6
+
+1. **Read:** `PROBLEM.md` ("Pass table", "2. Measure") and `run/after/retarget.log`.
+2. **Expect:** `rigc build` passes, `rigc render` writes 30 fps frames + `geometry.json` + `folds.json` + `pass-through.json` with 0 folds and 0 pass-through, and `tools/grade.py` passes all or nearly all of the 10 R1 rows (checking especially `two-feet` lift ratio and `shin-scale` 5th percentile and `loop`).
+3. **Chose / turned down:** Run full `rigc build` + `rigc render --max 512` + `tools/grade.py` on `run/after/`. Kept `inputs/rig/rig.json` unmodified for this measurement pass before evaluating whether `noScale` on shins/feet is helpful or necessary.
+4. **Happened:** `WTF?:` Expected all 10 rows or near-all to pass; 9 passed and 1 failed (`two-feet`): two-foot frames max height diff `0.0209` at frame 203 (cycle frame 11) against bar `<= 0.02` (only `0.0009` over!). Lifted frames jumped from `168/168` failing to `0/168` (lowest lift `0.0256`, median rig/seq lift `0.913`), `support-foot` dropped `0.0330 -> 0.0045`, `slide` dropped `0.00552 -> 0.00002`, `shin-scale` p5 `0.631` (>= 0.4), `folds` 0, `pass-through` 0, `loop` 0.0000. Inspecting `geometry.json` against `sequence.json` revealed why frame 11/203 missed by `0.0091`: the sequence has hip tilt (`+3.00°` at f11, `-3.47°` at f26) producing `-(l_hip.y - r_hip.y)/Ls = +0.0104` at f11 and `-0.0116` at f26, matching the rig-vs-sequence foot height error to ~0.001 leg lengths because our map had no `pelvis` chain. Next: add the `pelvis` chain (`bones: ["hip"]`, `joints: ["r_hip", "l_hip"]`, `aim: ["leg_r0>leg_l0"]`) in `run/after/map.json` and re-run retarget/build/render/grade.
+
+## Entry 7
+
+1. **Read:** `run/pose-REFERENCE.md` (`## The map: rig-pose-map/1` — `pelvis` example `{ "name": "pelvis", "bones": ["hip"], "joints": ["r_hip", "l_hip"], "aim": ["leg_r0>leg_l0"] }`) and our frame-by-frame hip-tilt correlation measurement (`f11`: err `+0.0091` vs hip_dy `+0.0104`; `f25`: `-0.0075` vs `-0.0076`; `f26`: `-0.0119` vs `-0.0116`).
+2. **Expect:** Adding the `pelvis` chain brings `two-feet` two-foot-frame max height diff well under `0.02` (expected ~`0.005–0.012`), keeps lifted frames `0/168` and lift ratio in `0.85–1.15`, and passes all 10 R1 rows (checking carefully whether `hip` rotation affects `folds`, `pass-through`, `jitter`, or `trunk`).
+3. **Chose / turned down:** Added `pelvis` chain on `hip` rather than jumping to `--stance 0.025`, because the root cause is missing hip tilt (which also fixes lifted frames and matches the stick figure more faithfully), and because `f11`–`f12` is only 2 frames (0.067 s < `--stance`'s 0.1 s minimum run) so `--stance` would likely absorb `f11` anyway. Kept `reach` off on `trunk` initially (Wait: `pelvis` tilts `±3.5°`, let's check `jitter` and `trunk` angle first).
+4. **Happened:** `WTF?:` Expected all 10 rows to pass; `two-feet` did drop dramatically (`0.0209 -> 0.0130`, f11 now `0.0118` matching `seq_dy +0.0118` exactly, lift ratio `0.913 -> 0.938`), and `folds`/`pass-through`/`jitter`/`loop`/`slide`/`floor`/`shin-scale`/`gate` all passed — BUT `support-foot` rose from `0.0045` to `0.0130` at frame 27 (`[bar <= 0.01]`). Why: with `pelvis` restored, the rig matched `seq_dy` at f27 (`+0.0130` vs `+0.0148`), so the free left foot accurately dipped `0.0130` below the right foot, which was still marked support because `retarget`'s 0.02/0.1s switch waits until f28. Next: add `--stance 0.025` (0.0234 Ls, well below the 0.04 lifted-foot bar; f24–27 is 4 frames = 0.133 s >= 0.1 s) so both feet plant cleanly on f24–27 and `support-foot` drops to ~0.0000.
+
+## Entry 8
+
+1. **Read:** `run/after/grade.txt` (9 pass, 1 fail: `support-foot` 0.0130 at frame 27), our cycle-0 table showing f24–27 are 4 consecutive frames within `0.015 Ls` (`0.016` FEET leg lengths), and `run/pose-REFERENCE.md` (`### The legs: foreshortening and planted feet` — `--stance`).
+2. **Expect:** Running `rig-pose retarget` with `--plant-feet --leg-scale 0.45,1.05 --stance 0.025` on `run/after/map.json` (with `pelvis`) plants both feet on f24–27 (and its repeats), bringing `support-foot` down to `~0.0000` (bar `<= 0.01`), keeping `two-feet` passing (two-foot `<= 0.012`, lifted `0/168`, lift ratio `~0.94`), and passing all 10 of 10 R1 rows.
+3. **Chose / turned down:** Chose `--stance 0.025` (0.025 × 0.9353 = `0.0234 Ls`) rather than `0.07` (the card's dance value, which would plant lifted walk frames above `0.04 Ls`) or removing `pelvis` (without `pelvis`, `f11` failed `two-feet` at `0.0209`). Also considered `--trunk chest,head` vs `--trunk hip,chest,head`; will check both in `grade.py` since `pelvis` is part of the trunk.
+4. **Happened:** Exited 0 in 34s; `RESULT PASS (10 pass, 0 fail, 0 skip of 10 rows)`. `support-foot` dropped `0.0130 -> 0.0000`, `two-feet` two-foot frames dropped `0.0130 -> 0.0000` (over all 35 frames!), lifted frames stayed `0 of 168` (`lowest lift 0.0231`), median rig/sequence lift `0.938`, `slide` `0.00003`, `floor` `0.0000`, `shin-scale` p5 `0.631` (min `0.451`), `jitter` limbs `0.989×` / trunk+head `1.000×`, `folds` `0`, `pass-through` `0`, `loop` `0.0000° / 0.0000`. Matched expectation. Next: verify `grade.py` with `--trunk chest,head` as well, generate side-by-side evidence frames (`stick.mp4` vs baseline vs after), visually inspect them (checking foot shear at f5/f165 and f19/f83 and f11/f27), and finish `findings.md`, `report.md`, `tools.md`, and the closing timestamp.
+
+## At the end
+
+- **Where I guessed:**
+  - `run/baseline/map.json`: chose `r_shoulder`/`l_shoulder` for `translate.scale` after checking segment spreads and leg ratios in `sequence.json` and `rig.json` (the `REFERENCE.md` example used `mid_hip`/`neck`, which would have been 1.77× instead of 1.053×).
+  - `run/after/retarget` attempt 1: chose `--leg-scale 0.45,1.05` from the measured `leg_r1` minimum `0.4511` (`FEET segment` printed it, so the lower bound was data-driven; the upper bound `1.05` was copied from the card/help because max was `1.0089`).
+  - `run/after/retarget` attempt 3: chose `--stance 0.025` (0.0234 Ls) to sit strictly between the two-foot bar (`0.02 Ls`) and the lifted-foot bar (`0.04 Ls`). No doc gave a walk-specific `--stance` figure.
+  - `model` name in the journal header: inferred `gemini-helium-high` from the workspace directory name `adv-2026-12-30-R1-gemini-helium-high` because the prompt text arrived with no literal `<MODEL>` replacement.
+- **What I could not find:**
+  - Local `docs/REFERENCE.md` inside `node_modules/@rig-c/pose/` (neither README nor `--help` holds the full `rig-pose-map/1` schema; had to fetch `docs/REFERENCE.md` from GitHub tag `v1.7.0`).
+  - Clear guidance on whether `foot_r`/`foot_l` should use `inherit: "onlyTranslation"` to avoid vertical squashing (`world y 0.467`) under `leg_*1` `scalex` while keeping the ankle origin pinned, and whether `--trunk` for `grade.py` should include `hip` when a `pelvis` chain is mapped (verified both pass 10/10).

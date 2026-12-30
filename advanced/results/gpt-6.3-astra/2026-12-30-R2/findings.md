@@ -1,0 +1,3 @@
+Sheet NN starts at frame 4 × NN. Read across then down, each group stick / baseline / after. Sheet 02 shows the right shoe moving under the skirt around frames 9–11. Bone clearance does not establish visible shoe separation. Only the proctor has the original film.
+
+The width trial with a 0.95 minimum cleared the cloth and pelvis rows but lost airborne clearance (-0.0136 L) and raised median lift to 1.315. At 0.40, lift was 1.058 but matrix p5 fell just below the bar. At 0.41 both passed. See widthtest, low and after grade.txt. Width and physics changed together, so the cloth improvement is not an isolated inertia measurement.

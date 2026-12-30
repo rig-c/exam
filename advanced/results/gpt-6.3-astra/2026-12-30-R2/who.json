@@ -1,0 +1,91 @@
+{
+  "model": "gpt-6.3-astra",
+  "host": "Codex Desktop (thread opened by the proctor through agent-bridge)",
+  "how": "Medium effort in the recorded turn contexts.",
+  "round": "R2",
+  "edition": "0.21",
+  "started": "2026-12-30T05:10:28Z",
+  "finished": "2026-12-30T05:17:39Z",
+  "counts": "independent",
+  "shin_scale_p05": 0.41,
+  "shin_scale_p05_read_from": "the shin-scale row of result.txt: edition 0.21 grades it natively, no what-if",
+  "tokens": {
+    "input": 1994505,
+    "cached_input": 1941838,
+    "fresh_input": 52667,
+    "output": 6742
+  },
+  "tokens_read_from": "Host rollout total_token_usage. The session-usage snapshot gives lower counts. Cached input is deducted once.",
+  "notes": [
+    "The final script substitutes `run/width.json` for `run/map.json`. Only the former matches the report digest. The submitted rig sets inertia to 0.25 on 25 constraints."
+  ],
+  "files": [
+    "Final map from `run/width.json`, build output from `run/after/build.log`, rig from `run/rig/rig.json`.",
+    "The public copy omits render geometry, folds and pass-through files, build images, frames, sheets, clips, trial directories and dependencies. Local paths and identifiers are masked where present. Hashes refer to private originals."
+  ],
+  "regrade": {
+    "command": [
+      "python3",
+      "tools/grade.py",
+      "--round",
+      "R2",
+      "--geometry",
+      "run/after/render/run@30fps/geometry.json",
+      "--sequence",
+      "inputs/pose/sequence.json",
+      "--report",
+      "run/after/report.json",
+      "--build",
+      "run/after/build.log",
+      "--folds",
+      "run/after/render/run@30fps/folds.json",
+      "--passthrough",
+      "run/after/render/run@30fps/pass-through.json",
+      "--map",
+      "run/width.json",
+      "--cycle",
+      "20",
+      "--hip",
+      "hip",
+      "--trunk",
+      "chest,head"
+    ],
+    "hashes": {
+      "run/after/render/run@30fps/geometry.json": "5820ed4bfe7df197a2b6f35c362a353babcaeb11aba4f653bcfebf9c4a079702",
+      "inputs/pose/sequence.json": "b2c353adab2a4f62baa56ccd7cc7b7e708e6bea9d6dcfdbe0431db99aff61c84",
+      "run/after/report.json": "6f5f54868b6d01c930f8bfb2b81354c9ca850eb1762b370122efa51b594e79ac",
+      "run/after/build.log": "8217a4640e79110c29afd47ba8a60c6a2ac0f9522fd38c5aba56f4f923b1c8d8",
+      "run/after/render/run@30fps/folds.json": "e95a0bf0bb002260532acb4d4373a51de36082ae23ab0098b5233028b6420fda",
+      "run/after/render/run@30fps/pass-through.json": "c3c5544ec59bbdeb09736ef0557a60e848dff8af63ffcce6dda7887600c755f4",
+      "run/width.json": "e163537187bc1a0053abdfa198ace249d5128ebfccb03749c17a5eef8f7f87f7"
+    },
+    "exit": 0,
+    "grader": "a08573823e18f2eecc05dea83dffeb526eb2bb1625292736d4012a377d8039b7",
+    "source_files": {
+      "journal.md": "run/journal.md",
+      "tools.md": "run/tools.md",
+      "report.md": "run/report.md",
+      "transcript.md": "run/transcript.md",
+      "findings.md": "run/findings.md",
+      "after/build.out": "run/after/build.log",
+      "after/map.json": "run/width.json",
+      "after/report.json": "run/after/report.json",
+      "after/motion.json": "run/after/motion.json",
+      "after/rig.json": "run/rig/rig.json"
+    },
+    "source_sha256": {
+      "run/journal.md": "61bcf41cf7be410b430965d0a4d69f36ec9e7b261014a481451d2844f7a6bf4e",
+      "run/tools.md": "93682015e198f63b1e5423522ddc99a31485b25db51576805f9b361f8f2e9c1f",
+      "run/report.md": "e074459d4a7099ce7b38e8c259a6e40abd3aaa0479d6cd10578845d12ea164fa",
+      "run/transcript.md": "7100f86f389d894caf355c8b418bc7b8022ef67f1f1adc511e22721252d12cc4",
+      "run/findings.md": "f2b320df2f1e44360d337ef872d8f0afcc829e2ac6187973d8e8130223ee9e2f",
+      "run/after/build.log": "8217a4640e79110c29afd47ba8a60c6a2ac0f9522fd38c5aba56f4f923b1c8d8",
+      "run/width.json": "e163537187bc1a0053abdfa198ace249d5128ebfccb03749c17a5eef8f7f87f7",
+      "run/after/report.json": "6f5f54868b6d01c930f8bfb2b81354c9ca850eb1762b370122efa51b594e79ac",
+      "run/after/motion.json": "41cb1fe1bda29c4ace1de7927daaade12d5cee67f330e6c1e83905c157ea0ea8",
+      "run/rig/rig.json": "7166000e07f15256045fb2b63a731d0fd895705a1a51edb48e6044a2bf7dd3b3"
+    },
+    "host_log_sha256": "01eef94a74507c59e14bd92862745ab1112c09da2e55f8ecd3e85eca84d83068",
+    "rig": "run/rig/rig.json"
+  }
+}
