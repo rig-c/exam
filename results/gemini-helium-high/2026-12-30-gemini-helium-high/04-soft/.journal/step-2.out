@@ -1,0 +1,2 @@
+  FAIL  PARTS_FILE_PRESENT: runs/2026-12-30-gemini-helium-high-01-build/out/rig/parts.json — no such file; --parts names the directory holding parts.json and parts/ (work/rig from assemble --out work, or out from build --out out) (see rig-parts guide PARTS_FILE_PRESENT)
+refused: 1 problem(s)

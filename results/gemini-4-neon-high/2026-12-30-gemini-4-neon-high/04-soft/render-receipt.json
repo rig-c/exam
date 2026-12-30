@@ -1,0 +1,143 @@
+{
+  "task": "04-soft",
+  "pins": {
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
+  },
+  "graderSHA256": "0f9277da7f08ea8e1ebe0c6f4aaf6006e3a81a511542e3e59ad24d1a87c55e12",
+  "resultSHA256": "bdfb629b84e3a9c632aa1017b2fa780c495540ef6996675b4430efd156a6a33c",
+  "inputs": {
+    "config.json": "c0963de6379a3ccc80815cf11bb6fffc9fbce9d735bd10c5ac43706b7c72f2fa",
+    "hop.json": "866f2b61df9b04ff4a74e47a7c2f73c01058a48ec85225535bd8b84acb85cc4b"
+  },
+  "orderedHash": "SHA-256 of concatenated native PNG bytes in frame order",
+  "renders": {
+    "control": {
+      "dir": "hop@30fps",
+      "animation": "hop",
+      "fps": 30,
+      "sampled": 31,
+      "written": 31,
+      "stride": 1,
+      "duration": 1,
+      "viewport": {
+        "x": -350.7647216159166,
+        "y": 31.24000007682377,
+        "width": 715.1729389014913,
+        "height": 1208.519997925758,
+        "scale": 0.21182934534752038,
+        "pixelWidth": 151,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "9631b2f68a1435229d9471cedbf3d41eecd4abf75df14681e80981679b77608b",
+      "candidate": "out_without_physics/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out_without_physics/check/build --animation hop --fps 30 --max 256 --out pics/control"
+    },
+    "hop": {
+      "dir": "hop@30fps",
+      "animation": "hop",
+      "fps": 30,
+      "sampled": 31,
+      "written": 31,
+      "stride": 1,
+      "duration": 1,
+      "physics": {
+        "stepped": 2,
+        "fps": 30
+      },
+      "viewport": {
+        "x": -350.7647216159166,
+        "y": 31.24000007682377,
+        "width": 715.1729389014913,
+        "height": 1208.519997925758,
+        "scale": 0.21182934534752038,
+        "pixelWidth": 151,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "1f4cd7e88d973964d0b0646fa673da977ffabc6bbc614aec03d699f16b1cd21f",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation hop --fps 30 --max 256 --out pics/hop"
+    },
+    "idle": {
+      "dir": "idle",
+      "animation": "idle",
+      "fps": 12,
+      "sampled": 41,
+      "written": 41,
+      "stride": 1,
+      "duration": 3.333333333333333,
+      "physics": {
+        "stepped": 2,
+        "fps": 12
+      },
+      "viewport": {
+        "x": -350.7647216159166,
+        "y": 31.24000007682377,
+        "width": 715.1729389014913,
+        "height": 1208.519997925758,
+        "scale": 0.21182934534752038,
+        "pixelWidth": 151,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "5c0f9714edec4cf855829c062ed5881ec61356f196cba26be9146558924d3f8e",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation idle --fps 12 --max 256 --out pics/idle"
+    }
+  },
+  "sheets": {
+    "04-soft-hop-contact.png": {
+      "track": "hop",
+      "indices": [
+        0,
+        4,
+        9,
+        13,
+        17,
+        21,
+        26,
+        30
+      ],
+      "columns": 4,
+      "sha256": "b278d48dd0b1ed1ad1af21d8d425dbf47d9dc400355d03c903191d50164173d4"
+    },
+    "04-soft-idle-contact.png": {
+      "track": "idle",
+      "indices": [
+        0,
+        4,
+        7,
+        11,
+        15,
+        18,
+        22,
+        25,
+        29,
+        33,
+        36,
+        40
+      ],
+      "columns": 4,
+      "sha256": "b1d9b2b0164379543d8e2d2d5da3418d0c229b4ac42c30dcfbda9b4fcb37590e"
+    },
+    "04-soft-hop-physics-pair.png": {
+      "columns": [
+        "hop",
+        "control"
+      ],
+      "rows": [
+        12,
+        14,
+        16
+      ],
+      "framing": "Each build fitted separately. Compare the garment shape, not absolute pixel position.",
+      "sha256": "b2236435a1e6098c5d16fe93c103796c09174755ad5a332af97534ac3649eb67"
+    }
+  },
+  "command": "python3 grade.py inputs80/2026-12-30-gemini-4-neon-high-04-soft",
+  "inputManifestSHA256": "cce95a11f53ed46574ebfbce5ddc6ab5c27ab7347921848faf94ca9504931805",
+  "frameArchiveSHA256": "39ee5040ab6a8fce67bb3a7c81b2ebfd8f2bda17b5f442f2795857526db18a10",
+  "renderScriptSHA256": "f184314f82d941a6c70a082dbc865e56f1d4c76a2ed6f57f9f5751c6af8f692c"
+}

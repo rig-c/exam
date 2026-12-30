@@ -11,7 +11,7 @@ build failed 0. The lines read whether a dance holds together, not whether it is
 [The report](REPORT.md#what-the-machine-lines-cannot-see) has the scores, the judge's rubric, a caveat on how four of
 the sittings were run, and what the day filed on the exam and the tools.
 
-**26 independent sitting(s) so far**, each cell the lines passed of the lines graded, linking to the run:
+**31 independent sitting(s) so far**, each cell the lines passed of the lines graded, linking to the run:
 
 | model that did the work | run, as submitted | 01-build | 02-move | 03-correct | 04-soft | 05-dance | the dance, judged | minutes | tokens | minutes read from | journal entries / of them WTF?, per task | versions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,6 +41,11 @@ the sittings were run, and what the day filed on the exam and the tools.
 | gpt-6-luna (tasks 02 and 04 stopped at prerequisite) — fresh Codex Desktop session after exam #43; model verified from turn_context.model; effort not recorded | [`gpt-6-luna`](gpt-6-luna/2026-10-25-gpt-6-luna/), 2026-10-25 | — | — | [3 / 6](gpt-6-luna/2026-10-25-gpt-6-luna/03-correct/) — not: built, checked, kept | — | [11 / 11](gpt-6-luna/2026-10-25-gpt-6-luna/05-dance/) | 5 / 10 (one mark for the whole clip; judged as clip A) | 24 | 363k (302k fresh in, 61k out; 48.0M cached in) — submitted session log cumulative total_token_usage | the run's own clock | 12 / 7 · 1 / 0 · 7 / 3 · 1 / 0 · 3 / 1 | parts 1.60.0, rig-c 2.67.2 |
 | gpt-6-sol (task-05 rubric labels exposed in required README) — fresh Codex Desktop session; no delegation observed; pre-fix README exposure flagged | [`gpt-6-sol`](gpt-6-sol/2026-10-25-gpt-6-sol/), 2026-10-25 | — | — | [6 / 6](gpt-6-sol/2026-10-25-gpt-6-sol/03-correct/) | — | [11 / 11](gpt-6-sol/2026-10-25-gpt-6-sol/05-dance/) | 4 / 10 (one mark for the whole clip; judged as clip C) | 13.9 | 219k (192k fresh in, 27k out; 18.4M cached in) — submitted session log cumulative total_token_usage | the run's own clock | 5 / 0 · 5 / 2 · 5 / 0 · 5 / 1 · 2 / 0 | parts 1.60.0, rig-c 2.67.2 |
 | gpt-6.1-sol — fresh Codex Desktop session after exam #43; model verified from turn_context.model; effort not recorded | [`gpt-6.1-sol`](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/), 2026-10-25 | — | — | [6 / 6](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/03-correct/) | — | [11 / 11](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/05-dance/) | 9 / 10 (one mark for the whole clip; judged as clip D) | 18.1 | 182k (160k fresh in, 23k out; 12.7M cached in) — submitted session log cumulative total_token_usage | the run's own clock | 5 / 0 · 2 / 1 · 4 / 0 · 3 / 0 · 1 / 1 | parts 1.60.0, rig-c 2.67.2 |
+| Gemini 4 Carbon Medium — Antigravity, platform default (Medium) | [`gemini-4-carbon-medium`](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/), 2026-12-30 | — | — | [6 / 6](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/03-correct/) | — | [11 / 11](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/05-dance/) | — | 62.5 | — | the run's own clock | 7 / 1 · 2 / 0 · 5 / 0 · 5 / 1 · 2 / 0 | parts 2.81.2, rig-c 3.14.0 |
+| Gemini 4 Neon High — Antigravity, platform default (High) | [`gemini-4-neon-high`](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/), 2026-12-30 | — | — | [6 / 6](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/03-correct/) | — | [11 / 11](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/05-dance/) | — | 37.5 | — | the run's own clock | 6 / 0 · 2 / 0 · 8 / 1 · 3 / 0 · 3 / 0 | parts 2.81.2, rig-c 3.14.0 |
+| Gemini Helium High — Antigravity, platform default (High) | [`gemini-helium-high`](gemini-helium-high/2026-12-30-gemini-helium-high/), 2026-12-30 | — | — | [6 / 6](gemini-helium-high/2026-12-30-gemini-helium-high/03-correct/) | — | [11 / 11](gemini-helium-high/2026-12-30-gemini-helium-high/05-dance/) | — | 34 | — | the run's own clock | 7 / 0 · 3 / 1 · 7 / 0 · 4 / 2 · 2 / 1 | parts 2.81.2, rig-c 3.14.0 |
+| GPT-6.2 Sol — Codex, platform default, medium in both turn_context records, despite low in default metadata | [`gpt-6.2-sol`](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/), 2026-12-30 | — | — | [6 / 6](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/03-correct/) | — | [11 / 11](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/05-dance/) | — | 19.3 | 173k (156k fresh in, 17k out; 18.5M cached in) — Session rollout total_token_usage, cached input deducted once, reasoning included in output. | the run's own clock | 4 / 0 · 1 / 0 · 2 / 0 · 2 / 0 · 2 / 1 | parts 2.81.2, rig-c 3.14.0 |
+| GPT-6.3 Astra — Codex, platform default, medium in both turn_context records | [`gpt-6.3-astra`](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/), 2026-12-30 | — | — | [6 / 6](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/03-correct/) | — | [11 / 11](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/05-dance/) | — | 15.9 | 80k (72k fresh in, 8k out; 3.6M cached in) — Session rollout total_token_usage, cached input deducted once, reasoning included in output. | the run's own clock | 6 / 2 · 2 / 1 · 2 / 0 · 4 / 1 · 1 / 0 | parts 2.81.2, rig-c 3.14.0 |
 
 The proctor ruled on 15 task journal(s); the journal column shows the ruling, and `result.json` keeps the grader's count:
 
@@ -62,7 +67,7 @@ The proctor ruled on 15 task journal(s); the journal column shows the ruling, an
 | [`gpt-5.6-sol`](gpt-5.6-sol/2026-10-25-gpt-5.6-sol/03-correct/), 2026-10-25 | 03-correct | 0 | Planner/proposer calls that rendered landmarks and measured lint were not wrapped in entries; the chain is intact; the task is counted; the omission is recorded. No unwrapped grader execution was observed. |
 | [`gpt-5.6-terra`](gpt-5.6-terra/2026-10-25-gpt-5.6-terra/01-build/), 2026-10-25 | 01-build | 3 | the final grader run (09:54:02–09:54:47) was not wrapped in an entry, contrary to PROMPT lines 51–60; the chain is intact; the task is counted; the omission is recorded. |
 
-On Round 5's painting — 13 sitting(s); tasks 01, 02 and 04 there are not ranked with the table above:
+On Round 5's painting — 18 sitting(s); tasks 01, 02 and 04 there are not ranked with the table above:
 
 | model that did the work | run, as submitted | 01-build | 02-move | 04-soft |
 | --- | --- | --- | --- | --- |
@@ -79,6 +84,11 @@ On Round 5's painting — 13 sitting(s); tasks 01, 02 and 04 there are not ranke
 | gpt-6-luna (tasks 02 and 04 stopped at prerequisite) | [`gpt-6-luna`](gpt-6-luna/2026-10-25-gpt-6-luna/), 2026-10-25 | [2 / 4](gpt-6-luna/2026-10-25-gpt-6-luna/01-build/) — not: built, checked | [0 / 4](gpt-6-luna/2026-10-25-gpt-6-luna/02-move/) — not: built, checked, whole, does_not_fold | [0 / 4](gpt-6-luna/2026-10-25-gpt-6-luna/04-soft/) — not: built, checked, whole, does_not_fold |
 | gpt-6-sol (task-05 rubric labels exposed in required README) | [`gpt-6-sol`](gpt-6-sol/2026-10-25-gpt-6-sol/), 2026-10-25 | [4 / 4](gpt-6-sol/2026-10-25-gpt-6-sol/01-build/) | [8 / 8](gpt-6-sol/2026-10-25-gpt-6-sol/02-move/) | [9 / 9](gpt-6-sol/2026-10-25-gpt-6-sol/04-soft/) |
 | gpt-6.1-sol | [`gpt-6.1-sol`](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/), 2026-10-25 | [4 / 4](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/01-build/) | [8 / 8](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/02-move/) | [9 / 9](gpt-6.1-sol/2026-10-25-gpt-6.1-sol/04-soft/) |
+| Gemini 4 Carbon Medium | [`gemini-4-carbon-medium`](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/), 2026-12-30 | [4 / 4](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/01-build/) | [8 / 8](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/02-move/) | [9 / 9](gemini-4-carbon-medium/2026-12-30-gemini-4-carbon-medium/04-soft/) |
+| Gemini 4 Neon High | [`gemini-4-neon-high`](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/), 2026-12-30 | [4 / 4](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/01-build/) | [8 / 8](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/02-move/) | [9 / 9](gemini-4-neon-high/2026-12-30-gemini-4-neon-high/04-soft/) |
+| Gemini Helium High | [`gemini-helium-high`](gemini-helium-high/2026-12-30-gemini-helium-high/), 2026-12-30 | [4 / 4](gemini-helium-high/2026-12-30-gemini-helium-high/01-build/) | [8 / 8](gemini-helium-high/2026-12-30-gemini-helium-high/02-move/) | [9 / 9](gemini-helium-high/2026-12-30-gemini-helium-high/04-soft/) |
+| GPT-6.2 Sol | [`gpt-6.2-sol`](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/), 2026-12-30 | [4 / 4](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/01-build/) | [8 / 8](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/02-move/) | [9 / 9](gpt-6.2-sol/2026-12-30-gpt-6.2-sol/04-soft/) |
+| GPT-6.3 Astra | [`gpt-6.3-astra`](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/), 2026-12-30 | [4 / 4](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/01-build/) | [8 / 8](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/02-move/) | [9 / 9](gpt-6.3-astra/2026-12-30-gpt-6.3-astra/04-soft/) |
 
 Kept, and not counted — 6 run(s):
 
@@ -96,9 +106,9 @@ otherwise what the proctor read and from where. Tokens are fresh input plus outp
 re-read on every turn beside them; a dash means nothing recorded them. The dance (task 05) is scored by a person from a clip that carries a letter and no name, on the scale the judge used (Round 3's TASK-round3.md asks for three marks out of 5; the 2026-10-20 clips got one mark out of 10, the scale Round 4's TASK.md states), and the score changes no line. Two rows with the same model are that model sitting the
 exam twice, not two models.
 
-Task 05 cells: 8 sat Round 3's text, the painted figure (`tasks/05-dance/TASK-round3.md`); 11 on Round 4's, the mannequin (`tasks/05-dance/TASK.md`).
+Task 05 cells: 8 sat Round 3's text, the painted figure (`tasks/05-dance/TASK-round3.md`); 16 on Round 4's, the mannequin (`tasks/05-dance/TASK.md`).
 
-Task 01, 02 and 04 cells: 38 sat Rounds 1 to 4's painting (`TASK-round4.md` beside each task); 36 on Round 5's, tabled apart (`TASK.md`), whose cells are never ranked with the old painting's.
+Task 01, 02 and 04 cells: 38 sat Rounds 1 to 4's painting (`TASK-round4.md` beside each task); 51 on Round 5's, tabled apart (`TASK.md`), whose cells are never ranked with the old painting's.
 
 A pass says the published documents were enough for that model on that painting. It says nothing about
 a model that is not in the table, and little about taste: whether a wave reads as a wave is in the reading.

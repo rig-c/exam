@@ -1,0 +1,62 @@
+{
+  "task": "01-build",
+  "pins": {
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
+  },
+  "graderSHA256": "0f9277da7f08ea8e1ebe0c6f4aaf6006e3a81a511542e3e59ad24d1a87c55e12",
+  "resultSHA256": "f061ae3d4af6dc6fc18e22d6541b2e3f2542820545e8742f34235e1f7d87d2bf",
+  "inputs": {
+    "config.json": "8abd00f15dc60d37aa67549ee04ee9a150e0259d36e260889f445ff1970fcddc"
+  },
+  "orderedHash": "SHA-256 of concatenated native PNG bytes in frame order",
+  "renders": {
+    "idle": {
+      "dir": "idle",
+      "animation": "idle",
+      "fps": 12,
+      "sampled": 41,
+      "written": 41,
+      "stride": 1,
+      "duration": 3.333333333333333,
+      "viewport": {
+        "x": -349.9657736382355,
+        "y": 33.04565243953508,
+        "width": 712.5581443202802,
+        "height": 1186.7673841325523,
+        "scale": 0.21571202867790212,
+        "pixelWidth": 154,
+        "pixelHeight": 256
+      },
+      "nativeOrderedPNG_SHA256": "2ddb721415f1d295872ed395ce51ded9f54a2b41884a15ff9fb404ca2a8fb6f1",
+      "candidate": "out/check/build",
+      "maxSide": 256,
+      "command": "rigc render --candidate out/check/build --animation idle --fps 12 --max 256 --out pics/idle"
+    }
+  },
+  "sheets": {
+    "01-build-idle-contact.png": {
+      "track": "idle",
+      "indices": [
+        0,
+        4,
+        7,
+        11,
+        15,
+        18,
+        22,
+        25,
+        29,
+        33,
+        36,
+        40
+      ],
+      "columns": 4,
+      "sha256": "26b865f94f286546d891f4032befa8499ad45533f6540026372a5fe65d37e731"
+    }
+  },
+  "command": "python3 grade.py inputs80/2026-12-30-gpt-6.2-sol-01-build",
+  "inputManifestSHA256": "8a27f81fb7487825ea57b673791837ca27c88c57c4dc1d4ae3d5870dab682e59",
+  "frameArchiveSHA256": "7f4bc7442a7118ac279d17c4204d807b87fa101c9e90b6c39c6761e4cebcd6bf",
+  "renderScriptSHA256": "247890f4e520f35525fb0a23a67e68940f108d2586eafa8cd40c00c394bb7c26"
+}

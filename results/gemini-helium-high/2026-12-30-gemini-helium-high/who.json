@@ -1,0 +1,237 @@
+{
+  "model": "Gemini Helium High",
+  "short": "Gemini Helium High",
+  "counts": "independent",
+  "how": "Antigravity, platform default (High)",
+  "minutes": 34.0,
+  "minutes_read_from": "Sum of transcript task intervals rounded separately to 0.1 min, including any overlap.",
+  "tokens": null,
+  "tokens_read_from": "Antigravity session usage lacks timestamps and retry coverage is unknown. No comparable total reported.",
+  "journal_rulings": {},
+  "journal_audit": {
+    "01-build": {
+      "verify": "journal: chain intact, 7 entries, 0 WTF",
+      "started": "2026-12-30T03:33:25Z",
+      "finished": "2026-12-30T03:40:09Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 7,
+          "entry": 7,
+          "start": "2026-12-30T03:38:24Z",
+          "end": "2026-12-30T03:39:58Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 84,
+          "host_request": "2026-12-30T03:38:22Z"
+        }
+      ],
+      "chain_sha256": "36ebde9444e3714ba5b6e661e682bdfc98501117f8923104d642338a62659ac5",
+      "submitted_result_sha256": "d086c5627505ef9385258004377572a6cd9c3707195927eeb1f5d4dc7d0bef46",
+      "submitted_sha256": {
+        "config.json": "6a5f1dc2ac7aed0e02e851af4a4ebc02bcf9e2c2ec2524c1736e9b0b77b52d7b",
+        "journal.md": "1fd83854b92d23347b045fd8b4f0bfb51ca1b0044d4250161eac72df80b62572",
+        "transcript.md": "78d252cab7dac04a8c989597f09614402c79d8212174796053e12e740fc20cb3",
+        ".journal/step-6.out": "4bb2b90a7c9050cbf8af7f597c9d427b52670139f5344a2eeb2e8a9e6866a6f8",
+        ".journal/step-7.out": "50b9af36b93b5c270c4f4bec80b9494e579c9082dd9bbaf27f611f828100f562",
+        ".journal/step-5.out": "f85c5bc8af1b345fb1a43873a8696f68ae4730c579f3efefc4df3ce649ae5b77",
+        ".journal/step-4.out": "f462fd148cc1437f449f5196dca27af7909be9f3ff8d0bf7982d9aba934266cb",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "0e5e75f92f5ff77d6e16f09503ae60e2f9ee83c91e5989c36e0b4321600af4dc",
+        ".journal/step-3.out": "e5fa44b5732942df51678b18c2cdc1cb770ef79efb634384ef5f0c023bdffd5a",
+        ".journal/chain.jsonl": "36ebde9444e3714ba5b6e661e682bdfc98501117f8923104d642338a62659ac5",
+        ".journal/step-2.out": "8ef39ef722cac1b1f32ab8e7c7bcbf5ff5dd2650c23fe7f2bd26576485e1dc28"
+      }
+    },
+    "02-move": {
+      "verify": "journal: chain intact, 3 entries, 1 WTF",
+      "started": "2026-12-30T03:40:09Z",
+      "finished": "2026-12-30T03:45:22Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T03:42:25Z",
+          "end": "2026-12-30T03:43:49Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 116,
+          "host_request": "2026-12-30T03:42:23Z"
+        },
+        {
+          "step": 3,
+          "entry": 3,
+          "start": "2026-12-30T03:44:15Z",
+          "end": "2026-12-30T03:45:11Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 129,
+          "host_request": "2026-12-30T03:44:10Z"
+        }
+      ],
+      "chain_sha256": "ad21e43e47837ec6485f1868341de20ae5d7b1ef0c709fdc933dbc1ff7bb0070",
+      "submitted_result_sha256": "6014dbb4a53df564bed3486a89d246103e38ed14a02003908328dfb38c2d8e24",
+      "submitted_sha256": {
+        "animations.json": "96ec0b73190fd99a9fdc3aef415ce9d8d1533eed2a6019f78df6eabe181a1210",
+        "config.json": "c7a2976cfd08563ad83453511d6eeaa977870c7e3b871a15bae317830f1b6ed6",
+        "journal.md": "5c2112caf3b7f9675a33fac80420f8c4c8a44ec7a3fcaac9ffd7f458de1c3a5e",
+        "transcript.md": "a355f8aa9aa7d84c636e92946da4990ab32d0088ddf0f73c6611d3689119df5f",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "5edf399e2a383d5cbf1af62bc0e92171f8338b8653be48fcb7cec8bd0fbcacb7",
+        ".journal/step-3.out": "dd7500af5cb0e486b0fb7ca6b84092f5ea5ec3c598c8d0738a3c142d0fad6706",
+        ".journal/chain.jsonl": "ad21e43e47837ec6485f1868341de20ae5d7b1ef0c709fdc933dbc1ff7bb0070",
+        ".journal/step-2.out": "6ee24c79d41862a3e906f9c694e82b95db630d47e9a98638ffabc3696f88c299"
+      }
+    },
+    "03-correct": {
+      "verify": "journal: chain intact, 7 entries, 0 WTF",
+      "started": "2026-12-30T03:45:23Z",
+      "finished": "2026-12-30T03:53:03Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 1,
+          "entry": 1,
+          "start": "2026-12-30T03:45:39Z",
+          "end": "2026-12-30T03:46:41Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 148,
+          "host_request": "2026-12-30T03:45:36Z"
+        },
+        {
+          "step": 7,
+          "entry": 7,
+          "start": "2026-12-30T03:49:59Z",
+          "end": "2026-12-30T03:52:51Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 206,
+          "host_request": "2026-12-30T03:49:56Z"
+        }
+      ],
+      "chain_sha256": "9dd98c04f2948822cd9ed4104c692de40f5c6c6067a2643e15974aa42a70981c",
+      "submitted_result_sha256": "9d060eb8220bee3a001427c92e4aa648624e19d83121530de913f0221f7454ea",
+      "submitted_sha256": {
+        "config.json": "92b73ae31773dcd38841df2cd2d2592c2a10b31ffdc7488bfc38ddf8b22e34da",
+        "journal.md": "f41e40fd396f5f66dd4e1074030f02e131591d2b378a049a9960d3ee7faa55fa",
+        "transcript.md": "bfdbe08b52845a36e3e02d6e53a34b8e3a5f7392137d8f7600f531854cfb9887",
+        ".journal/step-6.out": "71c2d267e1f079ebabf14e6949201a3f71079fc41cca72a4adfd3d1ed2592555",
+        ".journal/step-7.out": "362d527c3602b2636dd33848a2aadc6306bef55847cb5cdaaa8ef48ec797359e",
+        ".journal/step-5.out": "aa6e8ded3fd49f8fd16e272743690ad5b7d769040a9ce01944f34e2b71a81546",
+        ".journal/step-4.out": "e8d5ad4d4ce0b50df18ca665608c27b3bd9caf0ca2e77d78e30e936ef0f8ae8a",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "3bed4750060f8d5d972066b6ba9aaaf7794025e7a6ea1835ce7a7f9c2c677b65",
+        ".journal/step-3.out": "71c2d267e1f079ebabf14e6949201a3f71079fc41cca72a4adfd3d1ed2592555",
+        ".journal/chain.jsonl": "9dd98c04f2948822cd9ed4104c692de40f5c6c6067a2643e15974aa42a70981c",
+        ".journal/step-2.out": "4f538c9b2a6ede1184afc63c431ca71dfcbc464315f4093e2063b5712b6404a1"
+      }
+    },
+    "04-soft": {
+      "verify": "journal: chain intact, 4 entries, 2 WTF",
+      "started": "2026-12-30T03:53:03Z",
+      "finished": "2026-12-30T03:58:31Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 4,
+          "entry": 4,
+          "start": "2026-12-30T03:54:26Z",
+          "end": "2026-12-30T03:58:20Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 248,
+          "host_request": "2026-12-30T03:54:22Z"
+        }
+      ],
+      "chain_sha256": "0e0473ca3af7abaefa32ac4c28d0382fbe304667989afe7a46ca9900955c53a1",
+      "submitted_result_sha256": "40a44a3717df7cc102ef06b054b81aedeb9ba386b20291e9f917630c34972c00",
+      "submitted_sha256": {
+        "config.json": "5fd0b663c91945d5718cb46537284cbb771166ff8fc281a3e9de722ca2bbbcee",
+        "journal.md": "c3aecb08a1cf8686545db36a9506ac2554cf6698c86f80db2eb7f2594bf05b68",
+        "transcript.md": "5375c7de7692524109da14b0c3b2fc2ff276a04e7bc39311da3ccc1fe7fb24e0",
+        "hop.json": "866f2b61df9b04ff4a74e47a7c2f73c01058a48ec85225535bd8b84acb85cc4b",
+        ".journal/step-4.out": "b6248e80cab0727b0f7a3f7e04cbfe6914756bea3ba8a8be7f2114cf138d3929",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "e824b8aca15a56cbcf065243ae6f73119fcf2019332b15c7e22e6458c6e0c6bd",
+        ".journal/step-3.out": "ba7361ec74bdd28e96ea68c8db5ee4cd5ff1704c7ed4f405781bdb7e41efa39f",
+        ".journal/chain.jsonl": "0e0473ca3af7abaefa32ac4c28d0382fbe304667989afe7a46ca9900955c53a1",
+        ".journal/step-2.out": "64ecd10cfc6d35a5a952bc9ba8d2513cfafc70bca6c6a68a672abf0f2ab0e54f"
+      }
+    },
+    "05-dance": {
+      "verify": "journal: chain intact, 2 entries, 1 WTF",
+      "started": "2026-12-30T03:58:31Z",
+      "finished": "2026-12-30T04:07:28Z",
+      "overlap_with_previous_seconds": 0,
+      "grader_steps": [
+        {
+          "step": 1,
+          "entry": 1,
+          "start": "2026-12-30T03:59:17Z",
+          "end": "2026-12-30T04:03:36Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 269,
+          "host_request": "2026-12-30T03:59:12Z"
+        },
+        {
+          "step": 2,
+          "entry": 2,
+          "start": "2026-12-30T04:03:58Z",
+          "end": "2026-12-30T04:07:14Z",
+          "outside_entry": false,
+          "before_start": false,
+          "after_finish": false,
+          "host_line": 280,
+          "host_request": "2026-12-30T04:03:54Z"
+        }
+      ],
+      "chain_sha256": "f8253fd9df73fce6835c9eb7d7aeb28659eadb6828ae21afb6a2e497375eacb0",
+      "submitted_result_sha256": "c19c3b88b9ef06972e51b994bc0d6004f3842e9265149e3abe4eaddf43ce21e8",
+      "submitted_sha256": {
+        "config.json": "71b53e1aa329007d1e46a361e4705687cb2a0cb969c39f80b82106799cc5efb4",
+        "journal.md": "cae068337fba7d3907136cddcd843d7d4dba5dd353a24d09b12c5fb57ba84477",
+        "transcript.md": "544c8a3a0d084af45cb410661f6c05fab1868885e09a34368ec036ed93ae0f8a",
+        "dance.json": "eb6ff4c50ecc8d77a02977228cd7e6ff0d77c63427fc362792caa8547582cee0",
+        "tools.md": "e8cf2abb1d1c744b87d2e29f818e0ddc20d0cf27853350637d54b59dca3a6475",
+        ".journal/lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        ".journal/step-1.out": "a50134727cd58e70dff361b0bf6e633d7dc4e2b4b3ed510c9a27dd0790f0f46b",
+        ".journal/chain.jsonl": "f8253fd9df73fce6835c9eb7d7aeb28659eadb6828ae21afb6a2e497375eacb0",
+        ".journal/step-2.out": "4f07c531b9ee8300d77c9e4e6cdde25fcba62f9c3e480ee18aae2335e28a4a86"
+      }
+    }
+  },
+  "host_context": {
+    "source": "Post-sitting host audit",
+    "model": "gemini-helium-high",
+    "source_sha256": "692cdbb2d86ae5a9aa1fadbd109664cbe8169eced66352db768cbb43588d7a38",
+    "submission": "3a981d486f9bbbe28cd659439d3f9dd186af68e5",
+    "first_call": "Injected context unavailable in the supplied audit. No clean-context finding.",
+    "coverage": "Partial. Matched 8 visible journal wrapper requests by task and order. Clock flags use recorded step boundaries. Truncated snippets cannot exclude unlogged commands. Keyword hits alone do not establish reads of other results.",
+    "grade_keyword_lines": [
+      84,
+      116,
+      129,
+      148,
+      206,
+      248,
+      269,
+      280
+    ]
+  },
+  "public_copy_note": "The proctor graded original submission bytes with completed journals. Original chain hashes, output digests and byte counts refer to private originals. Public path substitutions can prevent replay verification. Submitted results predate journal closure. No line was repaired.",
+  "redacted_views": [
+    "01-build/.journal/step-6.out",
+    "01-build/.journal/step-3.out",
+    "02-move/.journal/step-1.out"
+  ]
+}

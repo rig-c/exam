@@ -1,0 +1,51 @@
+rig-parts layers: ComfyUI wrapper form, tasks/01-build/inputs/layers/head/layers.json
+  canvas 1024x1024, 29 layer(s), back to front
+  order  name        group  left,top   right,bottom  size       opaque_px  depth   translucent  background  area    drawn(a>8)_left,top  drawn(a>8)_right,bottom  drawn(a>8)_size  opaque(a>=250)_left,top  opaque(a>=250)_right,bottom  opaque(a>=250)_size
+  0      neckwear    body   0,0        1024,1024     1024x1024  73         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  1      bottomwear  body   0,0        1024,1024     1024x1024  74         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  2      legwear     body   0,0        1024,1024     1024x1024  76         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  3      footwear    body   0,0        1024,1024     1024x1024  79         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  4      tail        body   0,0        1024,1024     1024x1024  80         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  5      wings       body   0,0        1024,1024     1024x1024  77         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  6      objects     body   0,0        1024,1024     1024x1024  74         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  7      eyewear     head   0,0        1024,1024     1024x1024  77         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  8      earwear     head   0,0        1024,1024     1024x1024  80         1.0000  100.0%       0.0%        0.000x  0,0                  1024,1024                1024x1024        none                     none                         none
+  9      handwear-r  body   1009,1009  1020,1022     11x13      59         1.0000  100.0%       0.0%        0.000x  1009,1009            1020,1022                11x13            none                     none                         none
+  10     handwear-l  body   1014,1019  1018,1022     4x3        11         1.0000  100.0%       0.0%        0.000x  1014,1019            1018,1022                4x3              none                     none                         none
+  11     back hair   body   0,0        1024,1024     1024x1024  312716     0.9531  3.1%         0.0%        0.804x  0,0                  1024,1024                1024x1024        189,60                   837,1000                     648x940
+  12     headwear    head   0,0        1024,1024     1024x1024  7984       0.8750  10.8%        0.0%        0.018x  0,0                  1024,1024                1024x1024        402,148                  567,215                      165x67
+  13     topwear     body   0,0        1024,1024     1024x1024  115436     0.8125  1.6%         49.0%       0.315x  0,0                  1024,1024                1024x1024        139,817                  918,1024                     779x207
+  14     neck        body   0,0        1024,1024     1024x1024  41545      0.7930  3.4%         0.0%        0.096x  0,0                  1024,1024                1024x1024        412,691                  655,940                      243x249
+  15     ears-r      head   278,574    396,697       118x123    9800       0.5586  7.8%         5.8%        0.023x  278,574              396,697                  118x123          284,578                  391,693                      107x115
+  16     ears-l      head   643,518    760,658       117x140    10737      0.5586  7.7%         6.5%        0.025x  643,518              760,658                  117x140          647,522                  755,653                      108x131
+  17     face        head   0,0        1024,1024     1024x1024  149442     0.5273  2.2%         25.5%       0.346x  0,0                  1024,1024                1024x1024        306,313                  704,787                      398x474
+  18     nose        head   0,0        1024,1024     1024x1024  1076       0.5039  58.7%        16.6%       0.002x  0,0                  1024,1024                1024x1024        none                     none                         none
+  19     eyewhite-r  head   349,539    449,600       100x61     4317       0.4746  9.6%         78.9%       0.010x  349,539              449,600                  100x61           352,542                  445,597                      93x55
+  20     eyewhite-l  head   573,527    681,577       108x50     3896       0.4746  10.2%        8.4%        0.009x  573,527              681,577                  108x50           576,531                  678,574                      102x43
+  21     mouth       head   0,0        1024,1024     1024x1024  1202       0.4688  36.9%        39.5%       0.003x  0,0                  1024,1024                1024x1024        489,678                  569,699                      80x21
+  22     irides-r    head   384,543    445,595       61x52      2516       0.4219  13.6%        0.0%        0.006x  384,543              445,595                  61x52            388,547                  438,590                      50x43
+  23     irides-l    head   580,521    642,569       62x48      2413       0.4180  13.3%        0.0%        0.006x  580,521              642,569                  62x48            585,525                  638,565                      53x40
+  24     eyebrow-l   head   546,454    668,474       122x20     873        0.3320  51.1%        0.0%        0.002x  546,454              668,474                  122x20           none                     none                         none
+  25     eyelash-r   head   330,521    450,604       120x83     2587       0.2930  39.6%        0.0%        0.006x  330,521              450,604                  120x83           344,537                  443,590                      99x53
+  26     eyebrow-r   head   339,461    465,508       126x47     1198       0.2734  51.7%        0.0%        0.003x  339,461              465,508                  126x47           375,477                  394,484                      19x7
+  27     eyelash-l   head   562,507    706,574       144x67     3534       0.2539  31.5%        0.0%        0.008x  562,507              706,574                  144x67           571,511                  690,560                      119x49
+  28     front hair  body   0,0        1024,1024     1024x1024  195324     0.0918  5.8%         0.0%        0.480x  0,0                  1024,1024                1024x1024        250,177                  772,1023                     522x846
+  29 layer(s): 29 with opaque pixels, 0 with none
+  source-alpha boxes: drawn(a>8), opaque(a>=250); legacy opaque_px remains alpha > 8; INPUT-CANVAS px; right/bottom exclusive
+  layer "neckwear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "bottomwear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "legwear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "footwear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "tail": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "wings": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "objects": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "eyewear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "earwear": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "handwear-r": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "handwear-l": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "nose": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  layer "eyebrow-l": no opaque(a>=250) box (no pixels with alpha >= 250); drawn(a>8) box is present
+  body-group union [opaque(a>=250)]: 139,60 to 918,1024; size 779x964; height 964 INPUT-CANVAS px; source alpha >= 250 only, not an owned/eroded core or anatomical height
+  body-group union [drawn(a>8)]: 0,0 to 1024,1024; size 1024x1024; height 1024 INPUT-CANVAS px; source alpha > 8 only; not an anatomical height
+  body-group population: drawn group=body (includes hair/head/wings/objects; excludes face/headwear, author and hidden art); before cleanup, resampling or painting registration
+  0 WARN line(s)
