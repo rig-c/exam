@@ -4,8 +4,8 @@
   "draft": "inputs/draft.json",
   "draft_sha256": "6932ba524a864964ccf7d475ee26deefc53f77b12592eb83daf8c29396efa558",
   "packages": {
-    "@rig-c/parts": "1.73.1",
-    "rig-c": "2.80.0"
+    "@rig-c/parts": "2.81.2",
+    "rig-c": "3.14.0"
   },
   "source_sha256": {
     "SHA256": "dcfcb7d7c6cc7c2fd0e73771895fdac1decc805f1188bad020249d3b75d5af76",
